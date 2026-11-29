@@ -256,7 +256,7 @@
           "type": "collapsible_tab",
           "settings": {
             "heading": "Shipping and Delivery",
-            "content": "<ul><li>Orders are processed and delivered within <strong>7 business days</strong>.</li><li>Delivery times depend on the <strong>shipping partner</strong> selected.</li><li>We work with <strong>trusted couriers</strong> to ensure safe and timely delivery.</li><li>Tracking details will be shared once your order is dispatched.</li><li>For questions, reach us at <a><strong>wecare@timberkala.com</strong></a>.</li></ul>",
+            "content": "<p><strong>This piece is expected to dispatch 30–35 days after you place your order. Courier transit time is additional.</strong></p><ul><li>Delivery times depend on the <strong>shipping partner</strong> selected.</li><li>We work with <strong>trusted couriers</strong> to ensure safe and timely delivery.</li><li>Tracking details will be shared once your order is dispatched.</li><li>For questions, reach us at <a><strong>wecare@timberkala.com</strong></a>.</li></ul>",
             "page": "",
             "icon": "truck"
           }
