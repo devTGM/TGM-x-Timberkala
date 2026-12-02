@@ -501,7 +501,7 @@
           <circle cx="18.5" cy="18.5" r="2.5"></circle>
         </svg>
         <span id="HMCartShippingText" class="hm-cart-shipping__text">
-          <strong>100% FREE Pan-India Delivery</strong> on all orders!
+          <strong>Insured Pan-India Delivery</strong> (4–7 business days)
         </span>
       </div>
     </div>
@@ -514,7 +514,7 @@
       </div>
       <div class="hm-cart-price-row">
         <span>Pan-India Delivery</span>
-        <span style="color: #15803d; font-weight: 700;">FREE</span>
+        <span style="color: #6b5344; font-weight: 600;">Calculated at checkout</span>
       </div>
       <div class="hm-cart-price-row hm-cart-price-row--final">
         <span>Estimated Total</span>
@@ -522,7 +522,7 @@
       </div>
     </div>
 
-    <p class="hm-cart-subtotal__tax">Inclusive of all taxes · 100% Free Pan-India Delivery on all orders</p>
+    <p class="hm-cart-subtotal__tax">Inclusive of all taxes · Shipping calculated at checkout</p>
 
     <!-- Action Buttons -->
     <div class="hm-cart-actions">
@@ -675,9 +675,9 @@
         finalAmountEl.textContent = formatINR(rawTotal);
       }
 
-      // Free Shipping: 100% Free Pan-India Delivery on all orders
+      // Insured Pan-India Delivery
       if (shippingText) {
-        shippingText.innerHTML = '<strong>100% FREE Pan-India Delivery</strong> on all orders!';
+        shippingText.innerHTML = '<strong>Insured Pan-India Delivery</strong> (4–7 business days)';
       }
 
       // Update Header Cart Bubbles across the page
