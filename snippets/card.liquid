@@ -52,11 +52,12 @@
               | image_url: width: 1000
               | image_tag:
                 loading: loading,
-                sizes: '(min-width: 1000px) 620px, 100vw',
+                sizes: '(min-width: 1000px) 620px, 50vw',
                 width: null,
                 widths: '375, 750, 1000, 1440',
                 alt: card_alt,
-                class: card_classes
+                class: card_classes,
+                decoding: 'async'
             }}
           {% elsif img %}
             {% assign is_video_exist = false %}
@@ -81,10 +82,11 @@
                   {% if img.width >= 1440 %}{{ img | image_url: width: 1440 }} 1440w, {% endif %}
                   {{ img | image_url: width: 1000 }} 1000w
                 "
-                sizes="(min-width: 1000px) 620px, 100vw"
-                src="{{ img | image_url: width: 1000 }}"
+                sizes="(min-width: 1000px) 620px, 50vw"
+                src="{{ img | image_url: width: 750 }}"
                 alt="{{ alt }}"
                 loading="{{ loading }}"
+                decoding="async"
                 width="{{ img.width }}"
                 height="{{ img.height }}"
               >
@@ -98,10 +100,11 @@
                   {% if img.width >= 1440 %}{{ img | image_url: width: 1440 }} 1440w, {% endif %}
                   {{ img | image_url: width: 1000 }} 1000w
                 "
-                sizes="(min-width: 1000px) 620px, 100vw"
-                src="{{ img | image_url: width: 1000 }}"
+                sizes="(min-width: 1000px) 620px, 50vw"
+                src="{{ img | image_url: width: 750 }}"
                 alt="{{ alt }}"
                 loading="{{ loading }}"
+                decoding="async"
                 width="{{ img.width }}"
                 height="{{ img.height }}"
               >
@@ -117,10 +120,11 @@
                   {% if img_hover.width >= 1440 %}{{ img_hover | image_url: width: 1440 }} 1440w, {% endif %}
                   {{ img_hover | image_url: width: 1000 }} 1000w
                 "
-                sizes="(min-width: 1000px) 620px, 100vw"
-                src="{{ img_hover | image_url: width: 1000 }}"
+                sizes="(min-width: 1000px) 620px, 50vw"
+                src="{{ img_hover | image_url: width: 750 }}"
                 alt="{{ alt }}"
-                loading="{{ loading }}"
+                loading="lazy"
+                decoding="async"
                 width="{{ img_hover.width }}"
                 height="{{ img_hover.height }}"
               >

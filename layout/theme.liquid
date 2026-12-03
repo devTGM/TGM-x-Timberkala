@@ -20,7 +20,7 @@
 
 <script> window.Shopflo = { ...(window.Shopflo ?? {}), autoOnboarding: true} </script>
 
-<script src='https://d24sh1msnqkirc.cloudfront.net/shopflo.bundle.js' async></script>
+<script src='https://d24sh1msnqkirc.cloudfront.net/shopflo.bundle.js' defer></script>
 
 	<!-- Added by AVADA SEO Suite -->
 	{% include 'avada-seo' %}
@@ -40,10 +40,11 @@
       <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
     {%- endunless -%}
 
-    <!-- Concept (Inova) Design System Typography: Jost -->
+    <!-- Concept (Inova) Design System Typography: Jost (non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 
     <title>
       {%- if template.name == 'index' -%}
@@ -83,11 +84,15 @@
       {%- endif -%}
     {%- endcapture -%}
     <meta name="description" content="{{ meta_desc | strip | strip_newlines }}">
-<script src='https://bridge.shopflo.com/js/shopflo.bundle.js' async></script>
+<script src='https://bridge.shopflo.com/js/shopflo.bundle.js' defer></script>
     {% render 'meta-tags' %}
 
-    {{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag: preload: true }}
-    {{ 'swiper.css' | asset_url | stylesheet_tag: preload: true }}
+    <link rel="stylesheet" href="{{ 'swiper-bundle.min.css' | asset_url }}" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="{{ 'swiper.css' | asset_url }}" media="print" onload="this.media='all'">
+    <noscript>
+      {{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag }}
+      {{ 'swiper.css' | asset_url | stylesheet_tag }}
+    </noscript>
 
     {{ 'settings.css' | asset_url | stylesheet_tag }}
     {{ 'critical.css' | asset_url | stylesheet_tag }}
@@ -1855,15 +1860,6 @@
     {%- endunless -%}
     {%- unless settings.type_headings_font.system? -%}
       <link rel="preload" as="font" href="{{ settings.type_headings_font | font_url }}" type="font/woff2" crossorigin>
-    {%- endunless -%}
-    {%- unless settings.type_navigation_font.system? -%}
-      <link rel="preload" as="font" href="{{ settings.type_navigation_font | font_url }}" type="font/woff2" crossorigin>
-    {%- endunless -%}
-    {%- unless settings.type_buttons_font.system? -%}
-      <link rel="preload" as="font" href="{{ settings.type_buttons_font | font_url }}" type="font/woff2" crossorigin>
-    {%- endunless -%}
-    {%- unless settings.type_price_font.system? -%}
-      <link rel="preload" as="font" href="{{ settings.type_price_font | font_url }}" type="font/woff2" crossorigin>
     {%- endunless -%}
     {% comment %}
       {%- unless settings.type_breadcrumbs_font.system? -%}

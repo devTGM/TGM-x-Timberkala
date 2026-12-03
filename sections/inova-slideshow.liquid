@@ -97,16 +97,17 @@
           {%- else -%}
             <picture class="inova-media-picture">
               {%- if block.settings.mobile_image != blank -%}
-                <source media="(max-width: 767px)" srcset="{{ block.settings.mobile_image | image_url: width: 1000 }}">
+                <source media="(max-width: 767px)" srcset="{{ block.settings.mobile_image | image_url: width: 500 }} 500w, {{ block.settings.mobile_image | image_url: width: 800 }} 800w" sizes="100vw">
               {%- else -%}
                 <source media="(max-width: 767px)" srcset="{{ 'timberkala-mobile-banner.webp' | asset_url }}">
               {%- endif -%}
               {%- if block.settings.image != blank -%}
                 <img
                   class="inova-media-element"
-                  src="{{ block.settings.image | image_url: width: 2200 }}"
+                  src="{{ block.settings.image | image_url: width: 1800 }}"
                   alt="{{ block.settings.heading | default: 'Timberkala' | escape }}"
                   loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+                  decoding="{% if forloop.first %}sync{% else %}async{% endif %}"
                   fetchpriority="{% if forloop.first %}high{% else %}low{% endif %}"
                 >
               {%- else -%}
