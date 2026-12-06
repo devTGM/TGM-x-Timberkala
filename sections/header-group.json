@@ -82,6 +82,7 @@
         },
         "image_ease": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Frame_33_1.jpg",
             "mobile_image": "shopify://shop_images/Frame_32.jpg",
@@ -90,6 +91,19 @@
             "heading": "",
             "button_label": "",
             "button_link": "shopify://collections/all",
+            "video_url": ""
+          }
+        },
+        "image_cP7hLc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.desktop_1.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_1.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Playful Lines and Elegant Comfort",
+            "button_label": "Shop sofas",
+            "button_link": "",
             "video_url": ""
           }
         },
@@ -110,6 +124,7 @@
         "video_comfort",
         "image_playful",
         "image_ease",
+        "image_cP7hLc",
         "image_smaller"
       ],
       "settings": {
