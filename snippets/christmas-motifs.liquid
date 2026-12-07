@@ -1,42 +1,44 @@
 {%- comment -%}
-  Timberkala Luxury Holiday Editorial — Christmas Theme
-  Cohesive palette: Deep Pine (#163826), Cranberry Crimson (#8c1d18), Antique Gold (#c9a24d), Warm Ivory (#fdfaf2)
-  - Keeps brand logo completely clean & unobstructed
-  - Frames the top header with delicate twinkling warm fairy lights & pine corner boughs
-  - Elevates Floating Dock, Sale Ribbons, Collection Dividers, CTA Buttons & Footer
-  - Soft atmospheric snowfall deferred after load (zero LCP / TBT impact)
+  Timberkala Couture Holiday Theme — Luxury Christmas Edition
+  - Ornate 6-point crystalline snowflakes (crisp frost white & champagne gold)
+  - Antique-gold Santa & Reindeer sleigh gliding across the Hero sky
+  - Sculpted gradient-shaded Santa Claus & Pine Wreath crest on Floating Dock + Hero corner seal
+  - Warm bokeh fairy-light swags & botanical pine/velvet-bow corner boughs on Header
+  - Cranberry-burgundy & antique-gold sale ribbons, botanical collection crests, and footer warmth
 {%- endcomment -%}
 
 <style>
-  /* ── 1. Announcement Bar & Header Holiday Framing ── */
+  /* ── 1. Announcement Bar & Header Couture Holiday Framing ── */
   [id*="__announcement-bar"],
   .topbar-section,
   .wt-announcement,
   .wt-announcement__container {
-    background: linear-gradient(90deg, #132d1f 0%, #1d442e 50%, #132d1f 100%) !important;
-    border-bottom: 1px solid rgba(201, 162, 77, 0.4) !important;
+    background: linear-gradient(90deg, #10261a 0%, #193b27 50%, #10261a 100%) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.5) !important;
   }
 
   .wt-announcement__text,
   .wt-announcement__body {
-    color: #fdf6e6 !important;
+    color: #fdf5e4 !important;
+    letter-spacing: 0.06em !important;
   }
 
   #header,
   .wt-header--inline,
   .wt-header--inova {
     position: relative !important;
-    border-bottom: 1px solid rgba(196, 154, 78, 0.35) !important;
-    background: linear-gradient(180deg, #fffdf9 0%, #ffffff 100%) !important;
+    border-bottom: 1px solid rgba(201, 162, 77, 0.45) !important;
+    background: linear-gradient(180deg, #fffcf6 0%, #ffffff 100%) !important;
+    box-shadow: 0 4px 20px rgba(22, 48, 32, 0.05) !important;
   }
 
-  /* Draped Fairy Lights Garland along top edge of Header */
+  /* Lush Top Garland & Warm Bokeh Fairy Lights */
   .tk-holiday-garland {
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
-    height: 22px;
+    height: 30px;
     border-top-left-radius: inherit;
     border-top-right-radius: inherit;
     pointer-events: none;
@@ -46,51 +48,169 @@
 
   .tk-holiday-garland__lights {
     width: 100%;
-    height: 22px;
+    height: 30px;
     display: block;
   }
 
   .tk-bulb-glow {
-    animation: tk-holiday-twinkle 3.6s ease-in-out infinite;
+    animation: tk-holiday-twinkle 3.8s ease-in-out infinite;
     transform-box: fill-box;
     transform-origin: center;
   }
-  .tk-bulb-glow--b { animation-delay: 0.9s; animation-duration: 4.1s; }
-  .tk-bulb-glow--c { animation-delay: 1.8s; animation-duration: 3.3s; }
-  .tk-bulb-glow--d { animation-delay: 2.6s; animation-duration: 4.4s; }
+  .tk-bulb-glow--b { animation-delay: 0.95s; animation-duration: 4.3s; }
+  .tk-bulb-glow--c { animation-delay: 1.9s; animation-duration: 3.4s; }
+  .tk-bulb-glow--d { animation-delay: 2.8s; animation-duration: 4.6s; }
 
   @keyframes tk-holiday-twinkle {
-    0%, 100% { opacity: 0.55; transform: scale(0.92); }
-    50% { opacity: 1; transform: scale(1.14); }
+    0%, 100% { opacity: 0.48; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.18); }
   }
 
   .tk-holiday-bough {
     position: absolute;
     top: 0;
-    width: 96px;
+    width: 132px;
     height: auto;
     pointer-events: none;
     z-index: 121;
-    opacity: 0.9;
+    filter: drop-shadow(0 2px 6px rgba(15, 35, 22, 0.22));
   }
   .tk-holiday-bough--left { left: 0; }
   .tk-holiday-bough--right { right: 0; transform: scaleX(-1); }
 
   @media (max-width: 989px) {
-    .tk-holiday-garland { height: 16px; }
-    .tk-holiday-garland__lights { height: 16px; }
-    .tk-holiday-bough { width: 54px; opacity: 0.85; }
+    .tk-holiday-garland { height: 22px; }
+    .tk-holiday-garland__lights { height: 22px; }
+    .tk-holiday-bough { width: 72px; }
   }
 
-  /* ── 2. Luxury Cranberry & Gold Floating Dock (Desktop) ── */
+  /* ── 2. Hero Sky: Gold Santa & Reindeer Sleigh + Warm Holiday Vignette ── */
+  .inova-slideshow-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 4;
+    background: radial-gradient(ellipse at 50% 0%, rgba(255, 223, 145, 0.14) 0%, transparent 55%),
+                linear-gradient(180deg, rgba(16, 38, 26, 0.22) 0%, transparent 25%, transparent 78%, rgba(16, 38, 26, 0.22) 100%);
+  }
+
+  .tk-xmas-sleigh-track {
+    position: absolute;
+    top: 12%;
+    left: 0;
+    right: 0;
+    height: 46px;
+    pointer-events: none;
+    z-index: 6;
+    overflow: hidden;
+  }
+
+  .tk-xmas-sleigh {
+    position: absolute;
+    top: 2px;
+    left: -260px;
+    width: 220px;
+    height: 42px;
+    opacity: 0.92;
+    filter: drop-shadow(0 2px 10px rgba(255, 220, 130, 0.55));
+    animation: tk-sleigh-glide 24s linear infinite;
+    will-change: transform;
+  }
+
+  @keyframes tk-sleigh-glide {
+    0% { transform: translate3d(-40px, 6px, 0) rotate(-1deg); opacity: 0; }
+    6% { opacity: 0.92; }
+    50% { transform: translate3d(calc(50vw + 80px), -6px, 0) rotate(1deg); }
+    92% { opacity: 0.92; }
+    100% { transform: translate3d(calc(100vw + 280px), 4px, 0) rotate(-1deg); opacity: 0; }
+  }
+
+  @media (max-width: 767px) {
+    .tk-xmas-sleigh-track { top: 8%; height: 34px; }
+    .tk-xmas-sleigh { width: 155px; height: 30px; animation-duration: 18s; }
+  }
+
+  /* Crafted Santa & Holly Holiday Seal on Hero (Desktop & Mobile) */
+  .tk-xmas-santa-crest {
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+    z-index: 7;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px 6px 7px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(20, 48, 32, 0.88), rgba(13, 32, 21, 0.92));
+    border: 1px solid rgba(212, 175, 55, 0.65);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 238, 190, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    pointer-events: none;
+  }
+
+  .tk-xmas-santa-crest__svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.3));
+  }
+
+  .tk-xmas-santa-crest__text {
+    font-family: 'Jost', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #faeed4;
+    white-space: nowrap;
+  }
+
+  .tk-xmas-santa-crest__text em {
+    color: #e9c36a;
+    font-style: normal;
+  }
+
+  @media (max-width: 767px) {
+    .tk-xmas-santa-crest {
+      bottom: 12px;
+      right: 12px;
+      padding: 4px 10px 4px 5px;
+      gap: 6px;
+    }
+    .tk-xmas-santa-crest__svg {
+      width: 22px;
+      height: 22px;
+    }
+    .tk-xmas-santa-crest__text {
+      font-size: 9px;
+      letter-spacing: 0.1em;
+    }
+  }
+
+  /* ── 3. Floating Dock: Sculpted Santa & Pine Crest + Couture Crimson Pill ── */
   #inova-floating-dock.inova-floating-dock {
-    background: linear-gradient(180deg, #fffdf8 0%, #f6efe0 100%) !important;
-    border: 1.5px solid rgba(196, 154, 78, 0.55) !important;
-    box-shadow: 0 12px 34px rgba(22, 56, 38, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.7) inset !important;
+    overflow: visible !important;
+    background: linear-gradient(180deg, #fffdf9 0%, #f5ecda 100%) !important;
+    border: 1.5px solid rgba(201, 162, 77, 0.62) !important;
+    box-shadow: 0 14px 38px rgba(18, 46, 30, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.75) inset !important;
+  }
+
+  .tk-xmas-dock-santa {
+    position: absolute;
+    top: -26px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    height: 44px;
+    pointer-events: none;
+    z-index: 99;
+    filter: drop-shadow(0 3px 8px rgba(20, 32, 22, 0.28));
   }
 
   #inova-floating-dock .inova-dock-icon {
-    color: #193c28 !important;
+    color: #173a27 !important;
   }
 
   #inova-floating-dock .inova-dock-icon:hover {
@@ -99,17 +219,17 @@
   }
 
   #inova-floating-dock .inova-dock-pill {
-    background: linear-gradient(180deg, #8f1d19 0%, #68120f 100%) !important;
-    border: 1px solid rgba(212, 175, 55, 0.65) !important;
-    box-shadow: 0 4px 12px rgba(104, 18, 15, 0.25) !important;
+    background: linear-gradient(180deg, #961e1a 0%, #66100d 100%) !important;
+    border: 1px solid rgba(226, 189, 102, 0.72) !important;
+    box-shadow: 0 4px 14px rgba(102, 16, 13, 0.28), inset 0 1px 0 rgba(255, 232, 178, 0.25) !important;
   }
 
   #inova-floating-dock .inova-dock-pill:hover {
-    background: linear-gradient(180deg, #1b432c 0%, #122e1e 100%) !important;
+    background: linear-gradient(180deg, #1b432c 0%, #102a1b 100%) !important;
   }
 
   #inova-floating-dock .inova-dock-pill__text {
-    color: #fbf0d9 !important;
+    color: #fcf1d8 !important;
     font-weight: 600 !important;
   }
 
@@ -117,122 +237,228 @@
     content: "✦";
     display: block;
     font-size: 10px;
-    color: #ebd089;
+    color: #f0cf7b;
     margin-bottom: 4px;
     line-height: 1;
   }
 
-  /* Floating Sound Button (Mobile & Desktop) */
+  /* Floating Sound Button */
   .tk-sound-btn {
-    background: linear-gradient(145deg, #1b432c, #122d1e) !important;
-    color: #f7e6c4 !important;
-    border: 1.5px solid rgba(201, 162, 77, 0.7) !important;
-    box-shadow: 0 6px 20px rgba(18, 45, 30, 0.28) !important;
+    background: linear-gradient(145deg, #193f2a, #102a1b) !important;
+    color: #faecd0 !important;
+    border: 1.5px solid rgba(212, 175, 55, 0.75) !important;
+    box-shadow: 0 6px 22px rgba(16, 42, 27, 0.3) !important;
   }
 
   .tk-sound-btn .tk-svg-note {
-    stroke: #f7e6c4 !important;
+    stroke: #faecd0 !important;
   }
 
-  /* ── 3. Product Card Holiday Borders & Cranberry Ribbon Sale Badges ── */
+  /* ── 4. Luxury Cranberry & Antique-Gold Ribbon Badges & Card Borders ── */
   .card__badges .card__badge--sale,
   .card__badges--item.card__badge--sale {
-    background: linear-gradient(135deg, #941c18 0%, #68110e 100%) !important;
-    color: #fff6e5 !important;
-    border: 1px solid rgba(212, 175, 55, 0.68) !important;
-    box-shadow: 0 3px 10px rgba(104, 17, 14, 0.24) !important;
+    background: linear-gradient(135deg, #941c18 0%, #63100d 100%) !important;
+    color: #fff6e6 !important;
+    border: 1px solid rgba(226, 189, 102, 0.72) !important;
+    box-shadow: 0 3px 10px rgba(99, 16, 13, 0.26), inset 0 1px 0 rgba(255, 235, 190, 0.22) !important;
     letter-spacing: 0.06em !important;
   }
 
   .card__picture-container,
   .inova-bento-card {
-    box-shadow: 0 0 0 1px rgba(196, 154, 78, 0.24) !important;
+    box-shadow: 0 4px 18px rgba(26, 20, 14, 0.06), 0 0 0 1px rgba(201, 162, 77, 0.32) !important;
   }
 
-  /* ── 4. Editorial Collection Headings & Holiday Hairline Divider ── */
+  /* ── 5. Ornate Metallic Gold Botanical Divider Under Headings ── */
   html body .wt-featured-collection .headline h2.headline__title::after,
   html body .wt-featured-collection .headline h2::after,
   html body .collection__title .hero__title::after {
     content: "" !important;
     display: block !important;
-    width: 160px !important;
-    height: 16px !important;
+    width: 210px !important;
+    height: 20px !important;
     margin: 10px auto 0 !important;
-    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 16'%3E%3Cline x1='4' y1='8' x2='62' y2='8' stroke='%23c49a4e' stroke-width='1.1' opacity='0.72'/%3E%3Cline x1='98' y1='8' x2='156' y2='8' stroke='%23c49a4e' stroke-width='1.1' opacity='0.72'/%3E%3Cpath d='M80 1 L82 6 L87 8 L82 10 L80 15 L78 10 L73 8 L78 6 Z' fill='%238c1d18'/%3E%3Ccircle cx='68' cy='8' r='1.8' fill='%231d442e'/%3E%3Ccircle cx='92' cy='8' r='1.8' fill='%231d442e'/%3E%3C/svg%3E") center / contain no-repeat !important;
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 210 20'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23c49a4e' stop-opacity='0'/%3E%3Cstop offset='50%25' stop-color='%23c49a4e' stop-opacity='0.95'/%3E%3Cstop offset='100%25' stop-color='%23c49a4e' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cline x1='8' y1='10' x2='82' y2='10' stroke='url(%23g)' stroke-width='1.2'/%3E%3Cline x1='128' y1='10' x2='202' y2='10' stroke='url(%23g)' stroke-width='1.2'/%3E%3Cpath d='M105 2 L107 7.5 L112.5 5.5 L108.5 10 L112.5 14.5 L107 12.5 L105 18 L103 12.5 L97.5 14.5 L101.5 10 L97.5 5.5 L103 7.5 Z' fill='%23b8923f'/%3E%3Ccircle cx='105' cy='10' r='2' fill='%238c1d18'/%3E%3Ccircle cx='88' cy='10' r='2' fill='%231d442e'/%3E%3Ccircle cx='122' cy='10' r='2' fill='%231d442e'/%3E%3C/svg%3E") center / contain no-repeat !important;
   }
 
-  /* Bento Section CTA & Buttons */
+  /* CTA Buttons */
   .inova-view-all-btn {
-    background: #163826 !important;
+    background: linear-gradient(135deg, #1a412b, #112c1d) !important;
     color: #fdf6e6 !important;
-    border: 1px solid rgba(201, 162, 77, 0.55) !important;
-    transition: background-color 0.25s ease, transform 0.2s ease !important;
+    border: 1px solid rgba(212, 175, 55, 0.62) !important;
+    box-shadow: 0 4px 14px rgba(17, 44, 29, 0.2) !important;
   }
 
   .inova-view-all-btn:hover {
-    background: #8c1d18 !important;
+    background: linear-gradient(135deg, #941c18, #6b110e) !important;
     color: #ffffff !important;
   }
 
-  /* ── 5. Footer Evergreen & Gold Accent ── */
+  /* ── 6. Footer Evergreen & Gold Accent ── */
   .inova-footer {
-    border-top: 2px solid rgba(201, 162, 77, 0.5) !important;
-    background-image: radial-gradient(ellipse at 50% 0%, rgba(25, 65, 43, 0.42), transparent 60%) !important;
+    border-top: 2px solid rgba(212, 175, 55, 0.58) !important;
+    background-image: radial-gradient(ellipse at 50% 0%, rgba(25, 65, 43, 0.48), transparent 62%) !important;
   }
 
-  /* ── 6. Atmospheric Winter Snowfall (Soft Glowing Depth Orbs) ── */
+  /* ── 7. Ornate Crystalline Snowflakes (3 Crisp Crystal Geometries) ── */
   .tk-xmas-snow-layer {
     position: fixed;
     inset: 0;
     pointer-events: none;
-    z-index: 35;
+    z-index: 36;
     overflow: hidden;
   }
 
-  .tk-snow-orb {
+  .tk-crystal-flake {
     position: absolute;
-    top: -16px;
-    border-radius: 50%;
+    top: -36px;
     will-change: transform, opacity;
-    animation: tk-snow-drift linear infinite;
+    animation: tk-crystal-fall linear infinite;
+    filter: drop-shadow(0 1px 4px rgba(20, 14, 8, 0.22)) drop-shadow(0 0 6px rgba(255, 250, 235, 0.45));
   }
 
-  @keyframes tk-snow-drift {
+  .tk-crystal-flake svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @keyframes tk-crystal-fall {
     0% {
-      transform: translate3d(0, -18px, 0);
+      transform: translate3d(0, -36px, 0) rotate(0deg);
       opacity: 0;
     }
-    12% {
-      opacity: var(--tk-orb-alpha, 0.55);
+    10% {
+      opacity: var(--tk-flake-alpha, 0.78);
     }
     50% {
-      transform: translate3d(var(--tk-orb-sway, 18px), 52vh, 0);
+      transform: translate3d(var(--tk-flake-sway, 26px), 52vh, 0) rotate(var(--tk-flake-rot-mid, 140deg));
     }
     88% {
-      opacity: var(--tk-orb-alpha, 0.55);
+      opacity: var(--tk-flake-alpha, 0.78);
     }
     100% {
-      transform: translate3d(calc(var(--tk-orb-sway, 18px) * -0.6), 106vh, 0);
+      transform: translate3d(calc(var(--tk-flake-sway, 26px) * -0.55), 108vh, 0) rotate(var(--tk-flake-rot-end, 300deg));
       opacity: 0;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .tk-xmas-snow-layer,
+    .tk-xmas-sleigh {
+      display: none !important;
+    }
     .tk-bulb-glow {
       animation: none !important;
     }
-    .tk-xmas-snow-layer {
-      display: none !important;
-    }
   }
 </style>
+
+<!-- Inline SVG Sprite for 3 Ornate Crystalline Snowflakes + Sculpted Santa Crest -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+  <defs>
+    <!-- Crystal 1: Intricate 6-Arm Dendrite Frost Snowflake (Ivory + Gold Core) -->
+    <symbol id="tk-crystal-1" viewBox="0 0 48 48">
+      <g stroke="#ffffff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <line x1="24" y1="3" x2="24" y2="45"/>
+        <line x1="5.8" y1="13.5" x2="42.2" y2="34.5"/>
+        <line x1="42.2" y1="13.5" x2="5.8" y2="34.5"/>
+        <!-- Outer chevrons on each of 6 tips -->
+        <polyline points="20,8 24,12 28,8"/><polyline points="20,40 24,36 28,40"/>
+        <polyline points="8.5,19 13.5,17.8 12.2,12.8"/><polyline points="39.5,29 34.5,30.2 35.8,35.2"/>
+        <polyline points="35.8,12.8 34.5,17.8 39.5,19"/><polyline points="12.2,35.2 13.5,30.2 8.5,29"/>
+        <!-- Inner crystal hexagon -->
+        <polygon points="24,17 30,20.5 30,27.5 24,31 18,27.5 18,20.5" stroke="#f5dfa4" stroke-width="1.2"/>
+      </g>
+      <circle cx="24" cy="24" r="2.2" fill="#f7e2a8"/>
+    </symbol>
+
+    <!-- Crystal 2: Delicate Champagne-Gold Starburst Ice Crystal -->
+    <symbol id="tk-crystal-2" viewBox="0 0 48 48">
+      <g stroke="#faecc4" stroke-width="1.6" stroke-linecap="round" fill="none">
+        <line x1="24" y1="4" x2="24" y2="44"/>
+        <line x1="4" y1="24" x2="44" y2="24"/>
+        <line x1="10" y1="10" x2="38" y2="38"/>
+        <line x1="38" y1="10" x2="10" y2="38"/>
+        <polyline points="20.5,9 24,12.5 27.5,9"/><polyline points="20.5,39 24,35.5 27.5,39"/>
+        <polyline points="9,20.5 12.5,24 9,27.5"/><polyline points="39,20.5 35.5,24 39,27.5"/>
+      </g>
+      <circle cx="24" cy="24" r="3" fill="#ffffff" opacity="0.9"/>
+      <circle cx="24" cy="24" r="1.4" fill="#d4af37"/>
+    </symbol>
+
+    <!-- Crystal 3: Geometric Faceted Frosted Flake -->
+    <symbol id="tk-crystal-3" viewBox="0 0 48 48">
+      <g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" fill="none">
+        <line x1="24" y1="5" x2="24" y2="43"/>
+        <line x1="7.5" y1="14.5" x2="40.5" y2="33.5"/>
+        <line x1="40.5" y1="14.5" x2="7.5" y2="33.5"/>
+        <polyline points="21,11 24,14 27,11"/><polyline points="21,37 24,34 27,37"/>
+        <circle cx="24" cy="5" r="1.5" fill="#fff"/>
+        <circle cx="24" cy="43" r="1.5" fill="#fff"/>
+        <circle cx="7.5" cy="14.5" r="1.5" fill="#fff"/>
+        <circle cx="40.5" cy="33.5" r="1.5" fill="#fff"/>
+        <circle cx="40.5" cy="14.5" r="1.5" fill="#fff"/>
+        <circle cx="7.5" cy="33.5" r="1.5" fill="#fff"/>
+      </g>
+      <circle cx="24" cy="24" r="2.2" fill="#f5dfa4"/>
+    </symbol>
+
+    <!-- Sculpted Velvet & Gold Santa Claus Portrait Medallion -->
+    <symbol id="tk-sculpted-santa" viewBox="0 0 64 64">
+      <defs>
+        <radialGradient id="tkSantaBg" cx="38%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#225237"/>
+          <stop offset="100%" stop-color="#102a1b"/>
+        </radialGradient>
+        <linearGradient id="tkSantaCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#cf3028"/>
+          <stop offset="100%" stop-color="#7c130f"/>
+        </linearGradient>
+        <linearGradient id="tkSantaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f9e5a0"/>
+          <stop offset="50%" stop-color="#d4af37"/>
+          <stop offset="100%" stop-color="#8c671e"/>
+        </linearGradient>
+        <linearGradient id="tkSantaBeard" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#eadfce"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Medallion Ring -->
+      <circle cx="32" cy="32" r="29" fill="url(#tkSantaBg)" stroke="url(#tkSantaGold)" stroke-width="2.4"/>
+      <circle cx="32" cy="32" r="25.5" fill="none" stroke="rgba(255,240,195,0.28)" stroke-width="0.8"/>
+      <!-- Santa Shoulders -->
+      <path d="M14 53 C16 42 23 39 32 39 C41 39 48 42 50 53 A26 26 0 0 1 14 53 Z" fill="url(#tkSantaCoat)"/>
+      <rect x="29" y="42" width="6" height="12" fill="#fffaf0" opacity="0.92"/>
+      <!-- Santa Hat -->
+      <path d="M19 25 C21 12 33 8 44 14 C46 16 47 21 44 25 Z" fill="url(#tkSantaCoat)"/>
+      <circle cx="47" cy="20" r="3.6" fill="#fffaf0"/>
+      <!-- Face -->
+      <circle cx="32" cy="29" r="9.5" fill="#f7cbb0"/>
+      <!-- Rosy Cheeks -->
+      <circle cx="27" cy="30.5" r="2" fill="#e5887d" opacity="0.45"/>
+      <circle cx="37" cy="30.5" r="2" fill="#e5887d" opacity="0.45"/>
+      <!-- Sculpted Beard & Mustache -->
+      <path d="M21.5 29 C21.5 42 27.5 47.5 32 47.5 C36.5 47.5 42.5 42 42.5 29 C40 32.5 36.5 33 32 31.5 C27.5 33 24 32.5 21.5 29 Z" fill="url(#tkSantaBeard)"/>
+      <path d="M25 32.5 C28 30.5 31 32 32 33.5 C33 32 36 30.5 39 32.5 C37 35 33.5 35 32 34 C30.5 35 27 35 25 32.5 Z" fill="#ffffff"/>
+      <!-- Hat Fur Trim + Holly -->
+      <rect x="19" y="21.5" width="26" height="5.5" rx="2.7" fill="#fffaf0" stroke="#e5d7be" stroke-width="0.6"/>
+      <circle cx="22.5" cy="22" r="1.8" fill="#1e5631"/>
+      <circle cx="24.5" cy="20.5" r="1.4" fill="#c0392b"/>
+      <!-- Eyes & Nose -->
+      <circle cx="28.5" cy="28.5" r="1.15" fill="#2d1a0e"/>
+      <circle cx="35.5" cy="28.5" r="1.15" fill="#2d1a0e"/>
+      <circle cx="32" cy="30.5" r="1.8" fill="#d9534f"/>
+    </symbol>
+  </defs>
+</svg>
 
 <div class="tk-xmas-snow-layer" id="tkXmasSnowLayer" aria-hidden="true"></div>
 
 <script>
 (function() {
-  /* Inject delicate twinkling fairy lights & pine corner boughs into Header cleanly */
+  /* 1. Decorate Header with Warm Bokeh Fairy Lights & Corner Pine Boughs */
   function decorateHeaderGarland() {
     var headers = document.querySelectorAll('#header, .wt-header--inova, .wt-header--inline');
     headers.forEach(function(header) {
@@ -242,92 +468,187 @@
       wrap.className = 'tk-holiday-garland';
       wrap.setAttribute('aria-hidden', 'true');
 
-      /* Seamless repeating curved pine wire + warm fairy light bulbs */
-      var bulbs = '';
-      var step = 64;
+      var bulbs =
+        '<defs>' +
+          '<radialGradient id="tkAmberGlow"><stop offset="0%" stop-color="#fff8d6"/><stop offset="45%" stop-color="#ffd066" stop-opacity="0.7"/><stop offset="100%" stop-color="#ffd066" stop-opacity="0"/></radialGradient>' +
+          '<radialGradient id="tkRedGlow"><stop offset="0%" stop-color="#ffd6d4"/><stop offset="45%" stop-color="#cf362e" stop-opacity="0.6"/><stop offset="100%" stop-color="#cf362e" stop-opacity="0"/></radialGradient>' +
+        '</defs>';
+
+      var step = 76;
       var count = Math.ceil(1920 / step);
-      var colors = ['#ffdf85', '#c9362e', '#ffd275', '#3d9b60'];
       var phases = ['', 'tk-bulb-glow--b', 'tk-bulb-glow--c', 'tk-bulb-glow--d'];
 
       for (var i = 0; i < count; i++) {
         var x = i * step;
         var mx = x + step / 2;
-        var col = colors[i % colors.length];
         var ph = phases[i % phases.length];
+        var isRed = i % 3 === 1;
+        var glowUrl = isRed ? 'url(#tkRedGlow)' : 'url(#tkAmberGlow)';
+        var coreColor = isRed ? '#e04138' : '#ffe89e';
+
         bulbs +=
-          '<path d="M' + x + ',1 Q' + mx + ',11 ' + (x + step) + ',1" fill="none" stroke="#1f4931" stroke-width="1.3" opacity="0.72"/>' +
-          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="7.5" r="3.2" fill="' + col + '" opacity="0.28"/>' +
-          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="7.5" r="1.7" fill="' + col + '"/>';
+          '<path d="M' + x + ',1 Q' + mx + ',15 ' + (x + step) + ',1" fill="none" stroke="#183d28" stroke-width="1.6" opacity="0.82"/>' +
+          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="10" r="6.5" fill="' + glowUrl + '"/>' +
+          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="10" r="2.1" fill="' + coreColor + '"/>';
       }
 
       wrap.innerHTML =
-        '<svg class="tk-holiday-garland__lights" viewBox="0 0 1920 22" preserveAspectRatio="xMidYMin slice">' + bulbs + '</svg>' +
-        '<svg class="tk-holiday-bough tk-holiday-bough--left" viewBox="0 0 110 46">' +
-          '<path d="M0,0 L98,0 C72,11 45,16 18,36 C10,39 4,43 0,46 Z" fill="#173a27"/>' +
-          '<path d="M0,0 L74,0 C52,12 31,20 12,38 L0,42 Z" fill="#215237" opacity="0.92"/>' +
-          '<circle cx="20" cy="14" r="3.2" fill="#9e1b18"/><circle cx="26" cy="11" r="2.8" fill="#c9362e"/><circle cx="24" cy="18" r="2.6" fill="#d4af37"/>' +
-          '<circle cx="52" cy="7" r="2.5" fill="#d4af37"/>' +
+        '<svg class="tk-holiday-garland__lights" viewBox="0 0 1920 30" preserveAspectRatio="xMidYMin slice">' + bulbs + '</svg>' +
+        '<svg class="tk-holiday-bough tk-holiday-bough--left" viewBox="0 0 132 54">' +
+          '<path d="M0,0 L122,0 C90,14 56,22 22,44 C12,48 5,51 0,54 Z" fill="#133120"/>' +
+          '<path d="M0,0 L94,0 C66,14 38,24 14,46 L0,50 Z" fill="#1d4930" opacity="0.94"/>' +
+          '<path d="M0,0 L64,0 C44,11 26,20 10,36 L0,40 Z" fill="#276240" opacity="0.85"/>' +
+          '<circle cx="24" cy="18" r="4" fill="#9e1b18"/><circle cx="32" cy="14" r="3.4" fill="#cc322b"/><circle cx="28" cy="24" r="3.2" fill="#d4af37"/>' +
+          '<circle cx="62" cy="10" r="3.2" fill="#d4af37"/><circle cx="86" cy="7" r="2.6" fill="#cc322b"/>' +
         '</svg>' +
-        '<svg class="tk-holiday-bough tk-holiday-bough--right" viewBox="0 0 110 46">' +
-          '<path d="M0,0 L98,0 C72,11 45,16 18,36 C10,39 4,43 0,46 Z" fill="#173a27"/>' +
-          '<path d="M0,0 L74,0 C52,12 31,20 12,38 L0,42 Z" fill="#215237" opacity="0.92"/>' +
-          '<circle cx="20" cy="14" r="3.2" fill="#9e1b18"/><circle cx="26" cy="11" r="2.8" fill="#c9362e"/><circle cx="24" cy="18" r="2.6" fill="#d4af37"/>' +
-          '<circle cx="52" cy="7" r="2.5" fill="#d4af37"/>' +
+        '<svg class="tk-holiday-bough tk-holiday-bough--right" viewBox="0 0 132 54">' +
+          '<path d="M0,0 L122,0 C90,14 56,22 22,44 C12,48 5,51 0,54 Z" fill="#133120"/>' +
+          '<path d="M0,0 L94,0 C66,14 38,24 14,46 L0,50 Z" fill="#1d4930" opacity="0.94"/>' +
+          '<path d="M0,0 L64,0 C44,11 26,20 10,36 L0,40 Z" fill="#276240" opacity="0.85"/>' +
+          '<circle cx="24" cy="18" r="4" fill="#9e1b18"/><circle cx="32" cy="14" r="3.4" fill="#cc322b"/><circle cx="28" cy="24" r="3.2" fill="#d4af37"/>' +
+          '<circle cx="62" cy="10" r="3.2" fill="#d4af37"/><circle cx="86" cy="7" r="2.6" fill="#cc322b"/>' +
         '</svg>';
 
       header.insertBefore(wrap, header.firstChild);
     });
   }
 
-  /* Atmospheric depth-of-field snow orbs deferred after load */
-  function initSnow() {
+  /* 2. Decorate Hero Slideshow with Gold Santa Sleigh & Sculpted Santa Holiday Seal */
+  function decorateHeroSanta() {
+    var heroes = document.querySelectorAll('.inova-slideshow-wrapper');
+    heroes.forEach(function(hero) {
+      if (!hero.querySelector('.tk-xmas-sleigh-track')) {
+        var track = document.createElement('div');
+        track.className = 'tk-xmas-sleigh-track';
+        track.setAttribute('aria-hidden', 'true');
+        track.innerHTML =
+          '<svg class="tk-xmas-sleigh" viewBox="0 0 260 52" fill="none">' +
+            '<defs>' +
+              '<linearGradient id="tkSleighGold" x1="0%" y1="0%" x2="100%" y2="0%">' +
+                '<stop offset="0%" stop-color="#f8e39d" stop-opacity="0.35"/>' +
+                '<stop offset="45%" stop-color="#f7df94"/>' +
+                '<stop offset="100%" stop-color="#d4af37"/>' +
+              '</linearGradient>' +
+            '</defs>' +
+            '<!-- Stardust wake -->' +
+            '<circle cx="14" cy="36" r="1.4" fill="#ffebad" opacity="0.5"/>' +
+            '<circle cx="28" cy="33" r="1.8" fill="#ffebad" opacity="0.65"/>' +
+            '<circle cx="44" cy="38" r="1.3" fill="#ffebad" opacity="0.75"/>' +
+            '<path d="M56 32 L57 35 L60 36 L57 37 L56 40 L55 37 L52 36 L55 35 Z" fill="#ffe79e" opacity="0.85"/>' +
+            '<!-- Sleigh + Santa Silhouette -->' +
+            '<path d="M64 38 C76 42 98 42 110 38 L108 41 C96 44 76 44 62 41 Z" fill="url(#tkSleighGold)"/>' +
+            '<path d="M70 37 L70 25 C75 26 78 30 82 31 L98 31 L106 23 L109 25 L103 37 Z" fill="url(#tkSleighGold)"/>' +
+            '<circle cx="88" cy="21" r="4" fill="#ffe79e"/>' +
+            '<path d="M84 25 L93 25 L94 31 L83 31 Z" fill="url(#tkSleighGold)"/>' +
+            '<path d="M85 18 C86 13 91 12 94 15 L91 18 Z" fill="#d9483b"/>' +
+            '<!-- Reins -->' +
+            '<path d="M98 28 Q145 33 215 22" stroke="#f7df94" stroke-width="0.9" opacity="0.75"/>' +
+            '<!-- Lead Reindeer 1 -->' +
+            '<path d="M135 32 Q144 26 155 27 L160 20 L165 19 L163 24 L158 31 L162 39 L159 39 L154 33 L142 34 L137 40 L134 39 L138 34 Z" fill="url(#tkSleighGold)"/>' +
+            '<path d="M161 19 L159 13 M161 16 L164 14 M163 19 L167 13" stroke="#ffe79e" stroke-width="1.2" stroke-linecap="round"/>' +
+            '<!-- Lead Reindeer 2 -->' +
+            '<path d="M174 28 Q183 22 194 23 L199 16 L204 15 L202 20 L197 27 L201 35 L198 35 L193 29 L181 30 L176 36 L173 35 L177 30 Z" fill="url(#tkSleighGold)"/>' +
+            '<path d="M200 15 L198 9 M200 12 L203 10 M202 15 L206 9" stroke="#ffe79e" stroke-width="1.2" stroke-linecap="round"/>' +
+            '<!-- Front Rudolph -->' +
+            '<path d="M214 23 Q223 17 234 18 L239 11 L244 10 L242 15 L237 22 L241 30 L238 30 L233 24 L221 25 L216 31 L213 30 L217 25 Z" fill="url(#tkSleighGold)"/>' +
+            '<path d="M240 10 L238 4 M240 7 L243 5 M242 10 L246 4" stroke="#ffe79e" stroke-width="1.2" stroke-linecap="round"/>' +
+            '<circle cx="245" cy="11" r="1.8" fill="#e03a32"/>' +
+          '</svg>';
+        hero.appendChild(track);
+      }
+
+      if (!hero.querySelector('.tk-xmas-santa-crest')) {
+        var crest = document.createElement('div');
+        crest.className = 'tk-xmas-santa-crest';
+        crest.setAttribute('aria-hidden', 'true');
+        crest.innerHTML =
+          '<svg class="tk-xmas-santa-crest__svg" viewBox="0 0 64 64"><use xlink:href="#tk-sculpted-santa" href="#tk-sculpted-santa"/></svg>' +
+          '<span class="tk-xmas-santa-crest__text"><em>✦</em> Holiday Edition</span>';
+        hero.appendChild(crest);
+      }
+    });
+  }
+
+  /* 3. Crown Desktop Floating Dock with Sculpted Santa Medallion */
+  function decorateFloatingDock() {
+    var dock = document.getElementById('inova-floating-dock');
+    if (dock && !dock.querySelector('.tk-xmas-dock-santa')) {
+      var santa = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      santa.setAttribute('class', 'tk-xmas-dock-santa');
+      santa.setAttribute('viewBox', '0 0 64 64');
+      santa.setAttribute('aria-hidden', 'true');
+      var use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+      use.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#tk-sculpted-santa');
+      use.setAttribute('href', '#tk-sculpted-santa');
+      santa.appendChild(use);
+      dock.insertBefore(santa, dock.firstChild);
+    }
+  }
+
+  /* 4. Ornate 6-Point Crystalline Snowfall */
+  function initCrystalSnow() {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var layer = document.getElementById('tkXmasSnowLayer');
     if (!layer || layer.dataset.init) return;
     layer.dataset.init = '1';
 
     var isMobile = window.innerWidth < 768;
-    var count = isMobile ? 16 : 28;
+    var count = isMobile ? 14 : 24;
+    var crystals = ['tk-crystal-1', 'tk-crystal-2', 'tk-crystal-3'];
     var frag = document.createDocumentFragment();
+    var svgNS = 'http://www.w3.org/2000/svg';
 
     for (var i = 0; i < count; i++) {
-      var orb = document.createElement('span');
-      orb.className = 'tk-snow-orb';
-      var size = (i % 5 === 0) ? (isMobile ? 6 : 8) : (isMobile ? 3 + (i % 3) : 4 + (i % 4));
-      var duration = 12 + (i % 7) * 1.8;
-      var delay = -(i * 1.1);
-      var left = 2 + ((i * 96) / count);
-      var sway = (i % 2 === 0 ? 1 : -1) * (14 + (i % 4) * 6);
-      var isGold = i % 4 === 0;
+      var id = crystals[i % crystals.length];
+      var wrap = document.createElement('div');
+      wrap.className = 'tk-crystal-flake';
 
-      orb.style.width = size + 'px';
-      orb.style.height = size + 'px';
-      orb.style.left = left.toFixed(1) + '%';
-      orb.style.background = isGold
-        ? 'radial-gradient(circle, rgba(255, 224, 145, 0.95) 0%, rgba(212, 175, 55, 0.15) 70%, transparent 100%)'
-        : 'radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(255, 252, 244, 0.2) 70%, transparent 100%)';
-      orb.style.boxShadow = isGold ? '0 0 8px rgba(255, 215, 115, 0.55)' : '0 0 6px rgba(255, 255, 255, 0.45)';
-      orb.style.animationDuration = duration.toFixed(1) + 's';
-      orb.style.animationDelay = delay.toFixed(1) + 's';
-      orb.style.setProperty('--tk-orb-alpha', (size >= 6 ? 0.5 : 0.72));
-      orb.style.setProperty('--tk-orb-sway', sway + 'px');
+      var size = isMobile ? 14 + (i % 10) : 16 + (i % 13);
+      var duration = 12 + (i % 6) * 2.1;
+      var delay = -(i * 1.4);
+      var left = 2 + ((i * 95) / count);
+      var sway = (i % 2 === 0 ? 1 : -1) * (18 + (i % 4) * 8);
+      var rotMid = (i % 2 === 0 ? 1 : -1) * (90 + (i % 3) * 30);
+      var rotEnd = (i % 2 === 0 ? 1 : -1) * (200 + (i % 3) * 45);
 
-      frag.appendChild(orb);
+      wrap.style.width = size + 'px';
+      wrap.style.height = size + 'px';
+      wrap.style.left = left.toFixed(1) + '%';
+      wrap.style.animationDuration = duration.toFixed(1) + 's';
+      wrap.style.animationDelay = delay.toFixed(1) + 's';
+      wrap.style.setProperty('--tk-flake-alpha', size >= 22 ? '0.82' : '0.62');
+      wrap.style.setProperty('--tk-flake-sway', sway + 'px');
+      wrap.style.setProperty('--tk-flake-rot-mid', rotMid + 'deg');
+      wrap.style.setProperty('--tk-flake-rot-end', rotEnd + 'deg');
+
+      var svg = document.createElementNS(svgNS, 'svg');
+      var use = document.createElementNS(svgNS, 'use');
+      use.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#' + id);
+      use.setAttribute('href', '#' + id);
+      svg.appendChild(use);
+      wrap.appendChild(svg);
+      frag.appendChild(wrap);
     }
     layer.appendChild(frag);
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', decorateHeaderGarland);
-  } else {
+  function runImmediate() {
     decorateHeaderGarland();
+    decorateHeroSanta();
+    decorateFloatingDock();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runImmediate);
+  } else {
+    runImmediate();
   }
 
   function scheduleSnow() {
     if ('requestIdleCallback' in window) {
-      requestIdleCallback(initSnow, { timeout: 1800 });
+      requestIdleCallback(initCrystalSnow, { timeout: 1500 });
     } else {
-      setTimeout(initSnow, 900);
+      setTimeout(initCrystalSnow, 800);
     }
   }
 
