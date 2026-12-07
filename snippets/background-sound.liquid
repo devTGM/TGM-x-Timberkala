@@ -239,7 +239,6 @@
   <audio
     id="timberkala-audio"
     autoplay
-    loop
     preload="auto"
     playsinline
     webkit-playsinline
@@ -280,8 +279,8 @@
 
     <!-- Tooltip -->
     <span class="tk-sound-tooltip" id="timberkala-sound-tooltip">
-      <span class="tk-sound-tooltip__text">Ambience</span>
-      <span class="tk-sound-tooltip__status">Click to Unmute ♫</span>
+      <span class="tk-sound-tooltip__text">Jingle Bells</span>
+      <span class="tk-sound-tooltip__status">Click to Play ♫</span>
     </span>
   </button>
 </div>
@@ -297,7 +296,9 @@
     const targetVolume = parseFloat(widget.dataset.volume) || 0.35;
 
     const SESSION_MUTED_KEY = 'tk_user_muted';
+    const SESSION_FINISHED_KEY = 'tk_jingle_finished';
     const STORAGE_KEY_TIME = 'tk_sound_time';
+    const MAX_DURATION_SEC = 14.5;
 
     // Clear any obsolete permanent mute from earlier tests
     try {
@@ -314,15 +315,15 @@
       if (playing) {
         btn.classList.remove('tk-sound-btn--muted');
         btn.classList.add('tk-sound-btn--playing');
-        btn.setAttribute('aria-label', 'Mute background sound');
-        btn.setAttribute('title', 'Background Sound: Playing (Click to mute)');
+        btn.setAttribute('aria-label', 'Mute Jingle Bells');
+        btn.setAttribute('title', 'Jingle Bells: Playing (Click to mute)');
         if (tooltipStatus) tooltipStatus.textContent = 'Playing ♫';
       } else {
         btn.classList.remove('tk-sound-btn--playing');
         btn.classList.add('tk-sound-btn--muted');
-        btn.setAttribute('aria-label', 'Unmute background sound');
-        btn.setAttribute('title', 'Background Sound: Muted (Click to unmute)');
-        if (tooltipStatus) tooltipStatus.textContent = 'Click to Unmute ♫';
+        btn.setAttribute('aria-label', 'Play Jingle Bells');
+        btn.setAttribute('title', 'Jingle Bells (14s): Click to play');
+        if (tooltipStatus) tooltipStatus.textContent = 'Click to Play ♫';
       }
     }
 
@@ -359,10 +360,13 @@
 
     function unmuteSound() {
       sessionStorage.removeItem(SESSION_MUTED_KEY);
+      sessionStorage.removeItem(SESSION_FINISHED_KEY);
       audio.muted = false;
       const savedTime = parseFloat(sessionStorage.getItem(STORAGE_KEY_TIME));
-      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0) {
+      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_DURATION_SEC - 0.5) {
         try { audio.currentTime = savedTime; } catch(e) {}
+      } else {
+        try { audio.currentTime = 0; } catch(e) {}
       }
       fadeIn();
       audio.play().then(function() {
@@ -372,6 +376,24 @@
       });
       setButtonState(true);
     }
+
+    function finishJingle() {
+      sessionStorage.setItem(SESSION_FINISHED_KEY, 'true');
+      sessionStorage.removeItem(STORAGE_KEY_TIME);
+      try {
+        audio.pause();
+        audio.currentTime = 0;
+      } catch(e) {}
+      audio.muted = true;
+      setButtonState(false);
+    }
+
+    audio.addEventListener('ended', finishJingle);
+    audio.addEventListener('timeupdate', function() {
+      if (!audio.muted && !audio.paused && audio.currentTime >= MAX_DURATION_SEC) {
+        finishJingle();
+      }
+    });
 
     function muteSound() {
       sessionStorage.setItem(SESSION_MUTED_KEY, 'true');
@@ -396,16 +418,24 @@
 
     // Save playback position periodically for cross-page continuity
     setInterval(function() {
-      if (!audio.paused) {
+      if (!audio.paused && !audio.muted && audio.currentTime < MAX_DURATION_SEC) {
         sessionStorage.setItem(STORAGE_KEY_TIME, audio.currentTime);
       }
     }, 1000);
 
-    // ── Aggressive Auto-Play on page load ──
+    // ── Play Jingle Bells (10-15s only) on page load ──
     function startAutoPlayback() {
-      // Restore playback timestamp if available
+      // Do not auto-restart once the 14s Jingle Bells clip has finished this session
+      if (sessionStorage.getItem(SESSION_FINISHED_KEY) === 'true') {
+        audio.muted = true;
+        audio.volume = 0;
+        setButtonState(false);
+        return;
+      }
+
+      // Restore playback timestamp if available within clip duration
       const savedTime = parseFloat(sessionStorage.getItem(STORAGE_KEY_TIME));
-      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0) {
+      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_DURATION_SEC - 0.5) {
         try { audio.currentTime = savedTime; } catch(e) {}
       }
 
@@ -413,7 +443,6 @@
       if (sessionStorage.getItem(SESSION_MUTED_KEY) === 'true') {
         audio.muted = true;
         audio.volume = 0;
-        audio.play().catch(function() {});
         setButtonState(false);
         return;
       }
