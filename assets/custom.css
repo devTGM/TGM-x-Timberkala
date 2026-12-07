@@ -2127,16 +2127,35 @@ body {
   .wt-header .wt-header__logo__text,
   .wt-header--inline .wt-header__body--inline .wt-header__logo__text {
     font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-size: clamp(19px, 1.72vw, 25px) !important;
+    font-size: clamp(20px, 1.78vw, 26px) !important;
     font-weight: 700 !important;
-    letter-spacing: 0.14em !important;
+    letter-spacing: 0 !important;
     line-height: 1.05 !important;
     text-transform: uppercase !important;
     color: var(--header-text-color, #1a1a1a) !important;
     white-space: nowrap !important;
-    display: inline-block !important;
+    display: inline-flex !important;
+    align-items: baseline !important;
+    justify-content: center !important;
     text-align: center !important;
     -webkit-font-smoothing: antialiased;
+  }
+
+  .wt-header__logo__text .tk-wordmark-latin {
+    font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    text-transform: uppercase !important;
+  }
+
+  .wt-header__logo__text .tk-wordmark-devanagari {
+    font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    font-size: 1.04em !important;
+    line-height: 1 !important;
+    margin-left: -0.06em !important;
   }
 
   .wt-header--inline .wt-header__body--inline .wt-header__logo__img {
@@ -6594,15 +6613,36 @@ search-drawer[results] .inova-search__quick-chips {
   .wt-header .wt-header__logo__text,
   .wt-header--inline .wt-header__logo__text {
     font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-size: 16.5px !important;
+    font-size: 17.5px !important;
     font-weight: 700 !important;
-    letter-spacing: 0.12em !important;
+    letter-spacing: 0 !important;
     line-height: 1.05 !important;
     text-transform: uppercase !important;
     color: var(--header-text-color, #1a1a1a) !important;
     white-space: nowrap !important;
-    display: inline-block !important;
+    display: inline-flex !important;
+    align-items: baseline !important;
+    justify-content: center !important;
     text-align: center !important;
+  }
+
+  .wt-header .wt-header__logo__text .tk-wordmark-latin,
+  .wt-header--inline .wt-header__logo__text .tk-wordmark-latin {
+    font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.11em !important;
+    text-transform: uppercase !important;
+  }
+
+  .wt-header .wt-header__logo__text .tk-wordmark-devanagari,
+  .wt-header--inline .wt-header__logo__text .tk-wordmark-devanagari {
+    font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Devanagari Sangam MN', sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    font-size: 1.04em !important;
+    line-height: 1 !important;
+    margin-left: -0.04em !important;
   }
 }
 
