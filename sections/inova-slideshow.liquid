@@ -26,10 +26,21 @@
 {%- endunless -%}
 
 {%- if template.name == 'index' -%}
+{%- assign first_block = section.blocks.first -%}
+{%- assign desktop_banner_ratio = '1024 / 473' -%}
+{%- assign mobile_banner_ratio = '656 / 1024' -%}
+{%- if first_block.settings.image != blank and first_block.settings.image.aspect_ratio != blank -%}
+  {%- assign desktop_banner_ratio = first_block.settings.image.aspect_ratio -%}
+{%- endif -%}
+{%- if first_block.settings.mobile_image != blank and first_block.settings.mobile_image.aspect_ratio != blank -%}
+  {%- assign mobile_banner_ratio = first_block.settings.mobile_image.aspect_ratio -%}
+{%- elsif first_block.settings.image != blank and first_block.settings.image.aspect_ratio != blank -%}
+  {%- assign mobile_banner_ratio = first_block.settings.image.aspect_ratio -%}
+{%- endif -%}
 <div
   id="inova-slideshow-{{ section.id }}"
   class="inova-slideshow-wrapper desktop-height--{{ section.settings.desktop_height_mode | default: 'banner_ratio' }} mobile-height--{{ section.settings.mobile_height_mode | default: 'banner_ratio' }}"
-  style="--desktop-height: {{ section.settings.desktop_height | default: 600 }}px;"
+  style="--desktop-height: {{ section.settings.desktop_height | default: 600 }}px; --desktop-banner-ratio: {{ desktop_banner_ratio }}; --mobile-banner-ratio: {{ mobile_banner_ratio }};"
   data-autoplay="{{ section.settings.autoplay }}"
   data-autoplay-speed="{{ section.settings.autoplay_speed | default: 5 }}"
 >
@@ -657,13 +668,13 @@ body.template-index .hero-section.hero-scrolled,
     display: none !important;
   }
 
-  /* Lock to exact user desktop banner size: 1024 x 473 (aspect-ratio 1024/473) */
+  /* Lock to exact desktop banner aspect ratio without cropping */
   .inova-slideshow-wrapper.desktop-height--banner_ratio {
     width: 100% !important;
     height: auto !important;
     min-height: 0 !important;
     max-height: none !important;
-    aspect-ratio: 1024 / 473 !important;
+    aspect-ratio: var(--desktop-banner-ratio, 1024 / 473) !important;
     position: relative !important;
     overflow: hidden !important;
   }
@@ -719,15 +730,23 @@ body.template-index .hero-section.hero-scrolled,
    MOBILE SCREEN PERFECTION (EXACT 656 x 1024 BANNER SIZE)
    ========================================================================== */
 @media (max-width: 767px) {
-  /* Lock to exact user mobile banner size: 656 x 1024 (aspect-ratio 41:64) */
+  /* Lock to exact mobile banner aspect ratio so mobile banners are never cut */
   .inova-slideshow-wrapper.mobile-height--banner_ratio {
     width: 100% !important;
     height: auto !important;
     min-height: 0 !important;
     max-height: none !important;
-    aspect-ratio: 656 / 1024 !important;
+    aspect-ratio: var(--mobile-banner-ratio, 656 / 1024) !important;
     position: relative !important;
     overflow: hidden !important;
+  }
+
+  .mobile-height--banner_ratio .inova-media-element,
+  .mobile-height--banner_ratio .inova-media-picture img,
+  .mobile-height--banner_ratio .inova-slide-media img {
+    object-fit: contain !important;
+    transform: none !important;
+    transition: none !important;
   }
 
   @supports not (aspect-ratio: 656 / 1024) {
