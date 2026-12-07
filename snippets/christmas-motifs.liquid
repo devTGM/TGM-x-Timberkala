@@ -605,12 +605,42 @@
     layer.appendChild(frag);
   }
 
+  function applyTimberkalaWordmark() {
+    if (document.head && !document.querySelector('link[href*="Noto+Sans+Devanagari"]')) {
+      var fontLink = document.createElement('link');
+      fontLink.rel = 'stylesheet';
+      fontLink.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700&display=swap';
+      document.head.appendChild(fontLink);
+    }
+
+    var nodes = document.querySelectorAll('.wt-header__logo__text, .wt-drawer__logo-text');
+    nodes.forEach(function(el) {
+      if (el.querySelector('.tk-wordmark-devanagari')) return;
+      var txt = (el.textContent || '').trim();
+      if (/timber|inova/i.test(txt)) {
+        el.setAttribute('aria-label', 'TIMBERकला');
+        el.innerHTML = '<span class="tk-wordmark-latin">TIMBER</span><span class="tk-wordmark-devanagari" lang="hi">कला</span>';
+      }
+    });
+
+    // Fallback for legacy option_3/option_4 text-only logo links
+    document.querySelectorAll('.wt-header__logo__link').forEach(function(link) {
+      if (link.querySelector('img, .wt-header__logo__text')) return;
+      var txt = (link.textContent || '').trim();
+      if (/timber/i.test(txt)) {
+        link.innerHTML = '<span class="wt-header__logo__text" aria-label="TIMBERकला"><span class="tk-wordmark-latin">TIMBER</span><span class="tk-wordmark-devanagari" lang="hi">कला</span></span>';
+      }
+    });
+  }
+
   function runImmediate() {
+    applyTimberkalaWordmark();
     decorateHeaderGarland();
     decorateHeroSanta();
     decorateFloatingDock();
   }
 
+  applyTimberkalaWordmark();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', runImmediate);
   } else {
