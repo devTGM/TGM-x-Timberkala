@@ -2016,7 +2016,7 @@ body {
 @media (min-width: 990px) {
   .wt-header--inline .wt-header__body--inline {
     display: grid !important;
-    grid-template-columns: 1fr auto 1fr !important;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
     align-items: center !important;
     gap: 16px !important;
     position: relative !important;
@@ -2055,16 +2055,16 @@ body {
     align-items: center !important;
     justify-content: flex-start !important;
     flex-wrap: nowrap !important;
-    gap: 16px !important;
+    gap: clamp(9px, 0.9vw, 18px) !important;
     list-style: none !important;
     margin: 0 !important;
     padding: 0 !important;
   }
 
   .wt-header--inline .wt-header__body--inline .wt-page-nav-mega__link {
-    font-size: 13px !important;
+    font-size: clamp(10px, 0.84vw, 13px) !important;
     font-weight: 500 !important;
-    letter-spacing: 0.8px !important;
+    letter-spacing: 0.04em !important;
     text-transform: uppercase !important;
     white-space: nowrap !important;
     padding: 4px 0 !important;
@@ -2121,6 +2121,22 @@ body {
     min-height: var(--logo-max-height-desk, 85px) !important;
     width: auto !important;
     margin: 0 !important;
+    text-decoration: none !important;
+  }
+
+  .wt-header .wt-header__logo__text,
+  .wt-header--inline .wt-header__body--inline .wt-header__logo__text {
+    font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    font-size: clamp(20px, 1.85vw, 27px) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.16em !important;
+    line-height: 1.05 !important;
+    text-transform: uppercase !important;
+    color: var(--header-text-color, #1a1a1a) !important;
+    white-space: nowrap !important;
+    display: inline-block !important;
+    text-align: center !important;
+    -webkit-font-smoothing: antialiased;
   }
 
   .wt-header--inline .wt-header__body--inline .wt-header__logo__img {
@@ -2191,13 +2207,18 @@ body {
 /* Medium Desktop Adjustment (990px - 1199px) */
 @media (min-width: 990px) and (max-width: 1199px) {
   .wt-header--inline .wt-header__body--inline .wt-page-nav-mega__list {
-    gap: 10px !important;
+    gap: 8px !important;
   }
   .wt-header--inline .wt-header__body--inline .wt-page-nav-mega__link {
-    font-size: 12px !important;
+    font-size: 9.8px !important;
+    letter-spacing: 0.02em !important;
   }
   .wt-header--inline .wt-header__body--inline .wt-header__col--left {
-    margin: 0 10px !important;
+    margin: 0 8px !important;
+  }
+  .wt-header--inline .wt-header__body--inline .wt-header__logo__text {
+    font-size: 19px !important;
+    letter-spacing: 0.14em !important;
   }
   .wt-header--inline .wt-header__body--inline .wt-header__search__field {
     width: 130px !important;
@@ -6562,11 +6583,26 @@ search-drawer[results] .inova-search__quick-chips {
     align-items: center !important;
     justify-content: center !important;
     text-align: center !important;
+    text-decoration: none !important;
     width: auto !important;
-    max-width: var(--logo-width-mobile, 145px) !important;
+    max-width: 100% !important;
     min-height: 32px !important;
     visibility: visible !important;
     opacity: 1 !important;
+  }
+
+  .wt-header .wt-header__logo__text,
+  .wt-header--inline .wt-header__logo__text {
+    font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    line-height: 1.05 !important;
+    text-transform: uppercase !important;
+    color: var(--header-text-color, #1a1a1a) !important;
+    white-space: nowrap !important;
+    display: inline-block !important;
+    text-align: center !important;
   }
 }
 
