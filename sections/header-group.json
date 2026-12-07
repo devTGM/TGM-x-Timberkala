@@ -82,6 +82,7 @@
         },
         "image_ease": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Frame_33_1.jpg",
             "mobile_image": "shopify://shop_images/Frame_32.jpg",
@@ -95,7 +96,6 @@
         },
         "image_cP7hLc": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_1.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_1.jpg",
@@ -109,7 +109,6 @@
         },
         "image_jkUWgw": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_2.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_2.jpg",
@@ -123,7 +122,6 @@
         },
         "image_9LtAEW": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_4.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_3.jpg",
@@ -137,7 +135,6 @@
         },
         "image_WK47rt": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_3.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_4.jpg",
@@ -151,7 +148,6 @@
         },
         "image_smaller": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "hide_overlay_mobile": false,
             "hide_overlay_desktop": false,
