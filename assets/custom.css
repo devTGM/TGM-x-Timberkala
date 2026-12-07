@@ -2018,12 +2018,12 @@ body {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
     align-items: center !important;
-    gap: 16px !important;
+    gap: 12px !important;
     position: relative !important;
     width: 100% !important;
     max-width: var(--header-max-width, 1440px) !important;
     margin: 0 auto !important;
-    padding: 8px calc(var(--gap, 8px) * 3) !important;
+    padding: 8px 20px !important;
     box-sizing: border-box !important;
   }
 
@@ -2055,16 +2055,16 @@ body {
     align-items: center !important;
     justify-content: flex-start !important;
     flex-wrap: nowrap !important;
-    gap: clamp(9px, 0.9vw, 18px) !important;
+    gap: clamp(8px, 0.78vw, 16px) !important;
     list-style: none !important;
     margin: 0 !important;
     padding: 0 !important;
   }
 
   .wt-header--inline .wt-header__body--inline .wt-page-nav-mega__link {
-    font-size: clamp(10px, 0.84vw, 13px) !important;
+    font-size: clamp(9.5px, 0.78vw, 12.5px) !important;
     font-weight: 500 !important;
-    letter-spacing: 0.04em !important;
+    letter-spacing: 0.025em !important;
     text-transform: uppercase !important;
     white-space: nowrap !important;
     padding: 4px 0 !important;
@@ -2127,9 +2127,9 @@ body {
   .wt-header .wt-header__logo__text,
   .wt-header--inline .wt-header__body--inline .wt-header__logo__text {
     font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-size: clamp(20px, 1.85vw, 27px) !important;
+    font-size: clamp(19px, 1.72vw, 25px) !important;
     font-weight: 700 !important;
-    letter-spacing: 0.16em !important;
+    letter-spacing: 0.14em !important;
     line-height: 1.05 !important;
     text-transform: uppercase !important;
     color: var(--header-text-color, #1a1a1a) !important;
@@ -2298,7 +2298,7 @@ body {
     display: flex !important;
     align-items: center !important;
     justify-content: flex-end !important;
-    gap: 12px !important;
+    gap: 10px !important;
     z-index: 5 !important;
     margin: 0 !important;
   }
@@ -6594,9 +6594,9 @@ search-drawer[results] .inova-search__quick-chips {
   .wt-header .wt-header__logo__text,
   .wt-header--inline .wt-header__logo__text {
     font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-size: 18px !important;
+    font-size: 16.5px !important;
     font-weight: 700 !important;
-    letter-spacing: 0.14em !important;
+    letter-spacing: 0.12em !important;
     line-height: 1.05 !important;
     text-transform: uppercase !important;
     color: var(--header-text-color, #1a1a1a) !important;
