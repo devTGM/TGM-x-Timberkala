@@ -890,6 +890,16 @@
           <div itemscope itemtype="http://schema.org/Organization" class="wt-header__logo inova-header__logo">
         {%- endif -%}
           <a href="{{ routes.root_url }}" class="wt-header__logo__link inova-logo__link">
+            <!-- Festive Christmas Santa Hat & Gold Star Glint -->
+            <svg class="tk-xmas-logo-hat" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M7 22 C8 10 18 5 29 9 L31 20 Z" fill="#b22923"/>
+              <path d="M7 22 C11 11 19 8 27 11" stroke="#d9483b" stroke-width="1.5" fill="none" opacity="0.6"/>
+              <circle cx="31" cy="11" r="3.6" fill="#fffaf0" stroke="#e6d6bc" stroke-width="0.6"/>
+              <rect x="4.5" y="19" width="24" height="6" rx="3" fill="#fffaf0" stroke="#e6d6bc" stroke-width="0.7"/>
+            </svg>
+            <svg class="tk-xmas-logo-star" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2 L14 9 L21 11 L14 13 L12 20 L10 13 L3 11 L10 9 Z" fill="#d4af37"/>
+            </svg>
             {%- if section.settings.logo != blank -%}
               {%- assign large_image_size = section.settings.large_screen_logo_width | default: 220 -%}
               {%- assign large_image_size_double = large_image_size | times: 2 -%}

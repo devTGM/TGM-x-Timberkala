@@ -185,6 +185,16 @@
   <!-- Left Floating Social & Promo Dock (Inova Signature - Visible on Desktop & Mobile, Floating All Over Home Page) -->
   {%- if section.settings.show_social_dock -%}
     <aside id="inova-floating-dock" class="inova-floating-dock {% if section.settings.show_social_dock_mobile == false %}mobile-dock-hidden{% endif %}" aria-label="Social and Discounts">
+      <!-- Festive Pine, Holly & Gold Bow Crown -->
+      <svg class="tk-xmas-dock-crown" viewBox="0 0 56 32" aria-hidden="true">
+        <path d="M28 16 C19 10 11 12 4 19 C11 20 19 19 28 16 Z" fill="#1e5631"/>
+        <path d="M28 16 C37 10 45 12 52 19 C45 20 37 19 28 16 Z" fill="#276e3e"/>
+        <path d="M28 15 L18 7 C15 11 18 15 28 15 Z" fill="#c0392b"/>
+        <path d="M28 15 L38 7 C41 11 38 15 28 15 Z" fill="#a8281c"/>
+        <circle cx="28" cy="15.5" r="3.2" fill="#d4af37"/>
+        <circle cx="23" cy="19" r="2.2" fill="#c0392b"/>
+        <circle cx="33" cy="19" r="2.2" fill="#c0392b"/>
+      </svg>
       <div class="inova-dock-socials">
         {%- assign fb_link = settings.social_facebook_link | default: 'https://facebook.com/Timberkala' -%}
         {%- assign ig_link = settings.social_instagram_link | default: 'https://instagram.com/timber.kala/' -%}
@@ -207,6 +217,14 @@
       </div>
 
       <a href="{{ section.settings.dock_discount_url | default: '/collections/all-products' }}" class="inova-dock-pill" aria-label="{{ section.settings.dock_discount_text | default: 'GET 15% OFF' }}">
+        <svg class="tk-xmas-dock-tree" viewBox="0 0 24 26" aria-hidden="true">
+          <rect x="10" y="21" width="4" height="4" rx="0.6" fill="#6b3e26"/>
+          <polygon points="12,8 4,21 20,21" fill="#1e5631"/>
+          <polygon points="12,4 6,14 18,14" fill="#276e3e"/>
+          <polygon points="12,0.5 13,2.7 15.3,3 13.6,4.5 14,6.8 12,5.6 10,6.8 10.4,4.5 8.7,3 11,2.7" fill="#d4af37"/>
+          <circle cx="10" cy="15" r="1.2" fill="#c0392b"/>
+          <circle cx="14.5" cy="18" r="1.2" fill="#f2c94c"/>
+        </svg>
         <span class="inova-dock-pill__text">{{ section.settings.dock_discount_text | default: 'GET 15% OFF' }}</span>
       </a>
     </aside>
