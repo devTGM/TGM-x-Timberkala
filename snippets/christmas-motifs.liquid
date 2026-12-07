@@ -23,65 +23,68 @@
     letter-spacing: 0.06em !important;
   }
 
-  #header,
-  .wt-header--inline,
-  .wt-header--inova {
+  #header.wt-header,
+  .page-header.wt-header--inline,
+  .page-header.wt-header--inova {
     position: relative !important;
+    padding-top: 42px !important;
     border-bottom: 1px solid rgba(201, 162, 77, 0.45) !important;
     background: linear-gradient(180deg, #fffcf6 0%, #ffffff 100%) !important;
     box-shadow: 0 4px 20px rgba(22, 48, 32, 0.05) !important;
   }
 
-  /* Lush Top Garland & Warm Bokeh Fairy Lights */
+  /* Lush Studio Pine & Gold Tinsel Garland */
   .tk-holiday-garland {
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
-    height: 30px;
+    height: 68px;
     border-top-left-radius: inherit;
     border-top-right-radius: inherit;
+    background-image: url("{{ 'timberkala-tinsel-garland.webp' | asset_url }}");
+    background-repeat: repeat-x;
+    background-position: top center;
+    background-size: auto 68px;
     pointer-events: none;
     z-index: 120;
     overflow: hidden;
   }
 
-  .tk-holiday-garland__lights {
-    width: 100%;
-    height: 30px;
-    display: block;
-  }
-
-  .tk-bulb-glow {
+  .tk-tinsel-spark {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 250, 224, 0.95) 0%, rgba(255, 214, 112, 0.45) 38%, rgba(255, 214, 112, 0) 72%);
+    border-radius: 50%;
     animation: tk-holiday-twinkle 3.8s ease-in-out infinite;
-    transform-box: fill-box;
-    transform-origin: center;
+    will-change: transform, opacity;
   }
-  .tk-bulb-glow--b { animation-delay: 0.95s; animation-duration: 4.3s; }
-  .tk-bulb-glow--c { animation-delay: 1.9s; animation-duration: 3.4s; }
-  .tk-bulb-glow--d { animation-delay: 2.8s; animation-duration: 4.6s; }
+  .tk-tinsel-spark--b { animation-delay: 0.95s; animation-duration: 4.3s; }
+  .tk-tinsel-spark--c { animation-delay: 1.9s; animation-duration: 3.4s; }
+  .tk-tinsel-spark--d { animation-delay: 2.8s; animation-duration: 4.6s; }
 
   @keyframes tk-holiday-twinkle {
-    0%, 100% { opacity: 0.48; transform: scale(0.9); }
-    50% { opacity: 1; transform: scale(1.18); }
+    0%, 100% { opacity: 0.25; transform: translate(-50%, -50%) scale(0.75); }
+    50% { opacity: 0.95; transform: translate(-50%, -50%) scale(1.25); }
   }
-
-  .tk-holiday-bough {
-    position: absolute;
-    top: 0;
-    width: 132px;
-    height: auto;
-    pointer-events: none;
-    z-index: 121;
-    filter: drop-shadow(0 2px 6px rgba(15, 35, 22, 0.22));
-  }
-  .tk-holiday-bough--left { left: 0; }
-  .tk-holiday-bough--right { right: 0; transform: scaleX(-1); }
 
   @media (max-width: 989px) {
-    .tk-holiday-garland { height: 22px; }
-    .tk-holiday-garland__lights { height: 22px; }
-    .tk-holiday-bough { width: 72px; }
+    #header.wt-header,
+    .page-header.wt-header--inline,
+    .page-header.wt-header--inova {
+      padding-top: 28px !important;
+    }
+    .tk-holiday-garland {
+      height: 44px;
+      background-size: auto 44px;
+    }
+    .tk-tinsel-spark {
+      width: 10px;
+      height: 10px;
+    }
   }
 
   /* ── 2. Hero Sky: Gold Santa & Reindeer Sleigh + Warm Holiday Vignette ── */
@@ -349,7 +352,7 @@
     .tk-xmas-sleigh {
       display: none !important;
     }
-    .tk-bulb-glow {
+    .tk-tinsel-spark {
       animation: none !important;
     }
   }
@@ -459,7 +462,7 @@
 
 <script>
 (function() {
-  /* 1. Decorate Header with Warm Bokeh Fairy Lights & Corner Pine Boughs */
+  /* 1. Decorate Header with Studio Pine & Gold Tinsel Garland */
   function decorateHeaderGarland() {
     var headers = document.querySelectorAll('#header, .wt-header--inova, .wt-header--inline');
     headers.forEach(function(header) {
@@ -469,47 +472,16 @@
       wrap.className = 'tk-holiday-garland';
       wrap.setAttribute('aria-hidden', 'true');
 
-      var bulbs =
-        '<defs>' +
-          '<radialGradient id="tkAmberGlow"><stop offset="0%" stop-color="#fff8d6"/><stop offset="45%" stop-color="#ffd066" stop-opacity="0.7"/><stop offset="100%" stop-color="#ffd066" stop-opacity="0"/></radialGradient>' +
-          '<radialGradient id="tkRedGlow"><stop offset="0%" stop-color="#ffd6d4"/><stop offset="45%" stop-color="#cf362e" stop-opacity="0.6"/><stop offset="100%" stop-color="#cf362e" stop-opacity="0"/></radialGradient>' +
-        '</defs>';
-
-      var step = 76;
-      var count = Math.ceil(1920 / step);
-      var phases = ['', 'tk-bulb-glow--b', 'tk-bulb-glow--c', 'tk-bulb-glow--d'];
-
-      for (var i = 0; i < count; i++) {
-        var x = i * step;
-        var mx = x + step / 2;
-        var ph = phases[i % phases.length];
-        var isRed = i % 3 === 1;
-        var glowUrl = isRed ? 'url(#tkRedGlow)' : 'url(#tkAmberGlow)';
-        var coreColor = isRed ? '#e04138' : '#ffe89e';
-
-        bulbs +=
-          '<path d="M' + x + ',1 Q' + mx + ',15 ' + (x + step) + ',1" fill="none" stroke="#183d28" stroke-width="1.6" opacity="0.82"/>' +
-          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="10" r="6.5" fill="' + glowUrl + '"/>' +
-          '<circle class="tk-bulb-glow ' + ph + '" cx="' + mx + '" cy="10" r="2.1" fill="' + coreColor + '"/>';
+      var mods = ['', 'tk-tinsel-spark--b', 'tk-tinsel-spark--c', 'tk-tinsel-spark--d'];
+      var sparks = '';
+      var swags = 16;
+      for (var i = 0; i < swags; i++) {
+        var leftPct = ((i + 0.5) / swags) * 100;
+        var topPct = (i % 3 === 1) ? 28 : ((i % 2 === 0) ? 16 : 23);
+        sparks += '<span class="tk-tinsel-spark ' + mods[i % 4] + '" style="left:' + leftPct.toFixed(2) + '%;top:' + topPct + '%;"></span>';
       }
 
-      wrap.innerHTML =
-        '<svg class="tk-holiday-garland__lights" viewBox="0 0 1920 30" preserveAspectRatio="xMidYMin slice">' + bulbs + '</svg>' +
-        '<svg class="tk-holiday-bough tk-holiday-bough--left" viewBox="0 0 132 54">' +
-          '<path d="M0,0 L122,0 C90,14 56,22 22,44 C12,48 5,51 0,54 Z" fill="#133120"/>' +
-          '<path d="M0,0 L94,0 C66,14 38,24 14,46 L0,50 Z" fill="#1d4930" opacity="0.94"/>' +
-          '<path d="M0,0 L64,0 C44,11 26,20 10,36 L0,40 Z" fill="#276240" opacity="0.85"/>' +
-          '<circle cx="24" cy="18" r="4" fill="#9e1b18"/><circle cx="32" cy="14" r="3.4" fill="#cc322b"/><circle cx="28" cy="24" r="3.2" fill="#d4af37"/>' +
-          '<circle cx="62" cy="10" r="3.2" fill="#d4af37"/><circle cx="86" cy="7" r="2.6" fill="#cc322b"/>' +
-        '</svg>' +
-        '<svg class="tk-holiday-bough tk-holiday-bough--right" viewBox="0 0 132 54">' +
-          '<path d="M0,0 L122,0 C90,14 56,22 22,44 C12,48 5,51 0,54 Z" fill="#133120"/>' +
-          '<path d="M0,0 L94,0 C66,14 38,24 14,46 L0,50 Z" fill="#1d4930" opacity="0.94"/>' +
-          '<path d="M0,0 L64,0 C44,11 26,20 10,36 L0,40 Z" fill="#276240" opacity="0.85"/>' +
-          '<circle cx="24" cy="18" r="4" fill="#9e1b18"/><circle cx="32" cy="14" r="3.4" fill="#cc322b"/><circle cx="28" cy="24" r="3.2" fill="#d4af37"/>' +
-          '<circle cx="62" cy="10" r="3.2" fill="#d4af37"/><circle cx="86" cy="7" r="2.6" fill="#cc322b"/>' +
-        '</svg>';
-
+      wrap.innerHTML = sparks;
       header.insertBefore(wrap, header.firstChild);
     });
   }
