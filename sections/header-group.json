@@ -170,7 +170,7 @@
         "image_smaller"
       ],
       "settings": {
-        "brand_watermark": "",
+        "brand_watermark": "TIMBERKALA",
         "show_brand_watermark": false,
         "show_social_dock": true,
         "dock_discount_text": "QUACKMAS DAY",
@@ -181,8 +181,8 @@
         "desktop_height_mode": "fullscreen",
         "desktop_height": 600,
         "mobile_height_mode": "banner_ratio",
-        "show_brand_watermark_mobile": false,
-        "show_social_dock_mobile": true
+        "show_brand_watermark_mobile": true,
+        "show_social_dock_mobile": false
       }
     },
     "header": {
@@ -434,7 +434,6 @@
         "header_bg_color": "#ffffff",
         "header_text_color": "#1a1a1a",
         "menu_hover_color": "#7b5454",
-        "logo": "shopify://shop_images/Timber_Kala_Logo_7b253cba-6ed5-4e44-b429-cb40810b296e.png",
         "large_screen_logo_width": 200,
         "large_screen_logo_max_height": 120,
         "mobile_screen_logo_width": 140,
