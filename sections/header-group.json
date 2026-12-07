@@ -109,7 +109,6 @@
         },
         "image_jkUWgw": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_2.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_2.jpg",
@@ -149,6 +148,7 @@
         },
         "image_smaller": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "hide_overlay_mobile": false,
             "hide_overlay_desktop": false,
