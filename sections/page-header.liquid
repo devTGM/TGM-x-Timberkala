@@ -804,7 +804,7 @@
   }
 {% endstyle %}
 
-{% if section.settings.layout == 'option_inova' or section.settings.layout == 'option_inline' or template == 'index' or section.settings.layout == 'option_1' or section.settings.layout == 'option_2' %}
+{% if section.settings.layout == 'option_inova' %}
   <!-- =========================================================================
        INOVA HEADER: MENU LEFT, LOGO CENTER, CURRENCY + ACTIONS RIGHT
        ========================================================================= -->
@@ -1456,7 +1456,7 @@
             loading="lazy"
           >
         {%- else -%}
-          <span class="wt-drawer__logo-text">{{ shop.name }}</span>
+          <span class="wt-drawer__logo-text" aria-label="TIMBERकला">TIMBERकला</span>
         {%- endif -%}
       </a>
       <div
@@ -1674,7 +1674,7 @@
       "min": 40,
       "max": 180,
       "step": 2,
-      "default": 85,
+      "default": 84,
       "unit": "px",
       "label": "Desktop Logo Height (Size)",
       "info": "Drag slider to make the centered logo smaller or larger on desktop"
