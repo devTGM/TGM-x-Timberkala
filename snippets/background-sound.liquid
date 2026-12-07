@@ -238,6 +238,7 @@
 <div id="timberkala-sound-widget" class="tk-sound-widget" data-volume="{{ sound_volume }}">
   <audio
     id="timberkala-audio"
+    loop
     autoplay
     preload="auto"
     playsinline
@@ -279,7 +280,7 @@
 
     <!-- Tooltip -->
     <span class="tk-sound-tooltip" id="timberkala-sound-tooltip">
-      <span class="tk-sound-tooltip__text">Jingle Bells</span>
+      <span class="tk-sound-tooltip__text">Holiday Music</span>
       <span class="tk-sound-tooltip__status">Click to Play ♫</span>
     </span>
   </button>
@@ -296,15 +297,15 @@
     const targetVolume = parseFloat(widget.dataset.volume) || 0.35;
 
     const SESSION_MUTED_KEY = 'tk_user_muted';
-    const SESSION_FINISHED_KEY = 'tk_jingle_finished';
     const STORAGE_KEY_TIME = 'tk_sound_time';
-    const MAX_DURATION_SEC = 14.5;
+    const MAX_CLIP_DURATION_SEC = 120;
 
-    // Clear any obsolete permanent mute from earlier tests
+    // Clear obsolete mute/finished flags from earlier clips
     try {
       if (localStorage.getItem('tk_sound_state') === 'muted') {
         localStorage.removeItem('tk_sound_state');
       }
+      sessionStorage.removeItem('tk_jingle_finished');
     } catch(e) {}
 
     let isPlaying = false;
@@ -315,14 +316,14 @@
       if (playing) {
         btn.classList.remove('tk-sound-btn--muted');
         btn.classList.add('tk-sound-btn--playing');
-        btn.setAttribute('aria-label', 'Mute Jingle Bells');
-        btn.setAttribute('title', 'Jingle Bells: Playing (Click to mute)');
+        btn.setAttribute('aria-label', 'Mute Holiday Music');
+        btn.setAttribute('title', 'Holiday Music: Playing (Click to mute)');
         if (tooltipStatus) tooltipStatus.textContent = 'Playing ♫';
       } else {
         btn.classList.remove('tk-sound-btn--playing');
         btn.classList.add('tk-sound-btn--muted');
-        btn.setAttribute('aria-label', 'Play Jingle Bells');
-        btn.setAttribute('title', 'Jingle Bells (14s): Click to play');
+        btn.setAttribute('aria-label', 'Play Holiday Music');
+        btn.setAttribute('title', 'Holiday Music: Click to play');
         if (tooltipStatus) tooltipStatus.textContent = 'Click to Play ♫';
       }
     }
@@ -360,10 +361,9 @@
 
     function unmuteSound() {
       sessionStorage.removeItem(SESSION_MUTED_KEY);
-      sessionStorage.removeItem(SESSION_FINISHED_KEY);
       audio.muted = false;
       const savedTime = parseFloat(sessionStorage.getItem(STORAGE_KEY_TIME));
-      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_DURATION_SEC - 0.5) {
+      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_CLIP_DURATION_SEC - 0.5) {
         try { audio.currentTime = savedTime; } catch(e) {}
       } else {
         try { audio.currentTime = 0; } catch(e) {}
@@ -376,24 +376,6 @@
       });
       setButtonState(true);
     }
-
-    function finishJingle() {
-      sessionStorage.setItem(SESSION_FINISHED_KEY, 'true');
-      sessionStorage.removeItem(STORAGE_KEY_TIME);
-      try {
-        audio.pause();
-        audio.currentTime = 0;
-      } catch(e) {}
-      audio.muted = true;
-      setButtonState(false);
-    }
-
-    audio.addEventListener('ended', finishJingle);
-    audio.addEventListener('timeupdate', function() {
-      if (!audio.muted && !audio.paused && audio.currentTime >= MAX_DURATION_SEC) {
-        finishJingle();
-      }
-    });
 
     function muteSound() {
       sessionStorage.setItem(SESSION_MUTED_KEY, 'true');
@@ -418,24 +400,16 @@
 
     // Save playback position periodically for cross-page continuity
     setInterval(function() {
-      if (!audio.paused && !audio.muted && audio.currentTime < MAX_DURATION_SEC) {
+      if (!audio.paused && !audio.muted && audio.currentTime < MAX_CLIP_DURATION_SEC) {
         sessionStorage.setItem(STORAGE_KEY_TIME, audio.currentTime);
       }
     }, 1000);
 
-    // ── Play Jingle Bells (10-15s only) on page load ──
+    // ── Play Cozy Holiday Instrumental (first 2 minutes, seamlessly looped) ──
     function startAutoPlayback() {
-      // Do not auto-restart once the 14s Jingle Bells clip has finished this session
-      if (sessionStorage.getItem(SESSION_FINISHED_KEY) === 'true') {
-        audio.muted = true;
-        audio.volume = 0;
-        setButtonState(false);
-        return;
-      }
-
-      // Restore playback timestamp if available within clip duration
+      // Restore playback timestamp if available within the 2-minute clip
       const savedTime = parseFloat(sessionStorage.getItem(STORAGE_KEY_TIME));
-      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_DURATION_SEC - 0.5) {
+      if (!isNaN(savedTime) && isFinite(savedTime) && savedTime > 0 && savedTime < MAX_CLIP_DURATION_SEC - 0.5) {
         try { audio.currentTime = savedTime; } catch(e) {}
       }
 
