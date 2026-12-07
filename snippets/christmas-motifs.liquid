@@ -37,6 +37,8 @@
     left: 0;
     right: 0;
     height: 22px;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
     pointer-events: none;
     z-index: 120;
     overflow: hidden;
@@ -148,17 +150,15 @@
   }
 
   /* ── 4. Editorial Collection Headings & Holiday Hairline Divider ── */
-  .wt-featured-collection .headline__title::after,
-  .collection__title .hero__title::after {
+  html body .wt-featured-collection .headline h2.headline__title::after,
+  html body .wt-featured-collection .headline h2::after,
+  html body .collection__title .hero__title::after {
     content: "" !important;
     display: block !important;
-    width: 150px !important;
-    height: 14px !important;
+    width: 160px !important;
+    height: 16px !important;
     margin: 10px auto 0 !important;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 14'%3E%3Cline x1='4' y1='7' x2='60' y2='7' stroke='%23c49a4e' stroke-width='1' opacity='0.65'/%3E%3Cline x1='90' y1='7' x2='146' y2='7' stroke='%23c49a4e' stroke-width='1' opacity='0.65'/%3E%3Cpath d='M75 1 L76.8 5.2 L81 7 L76.8 8.8 L75 13 L73.2 8.8 L69 7 L73.2 5.2 Z' fill='%238c1d18'/%3E%3Ccircle cx='65' cy='7' r='1.6' fill='%231d442e'/%3E%3Ccircle cx='85' cy='7' r='1.6' fill='%231d442e'/%3E%3C/svg%3E") !important;
-    background-size: contain !important;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 16'%3E%3Cline x1='4' y1='8' x2='62' y2='8' stroke='%23c49a4e' stroke-width='1.1' opacity='0.72'/%3E%3Cline x1='98' y1='8' x2='156' y2='8' stroke='%23c49a4e' stroke-width='1.1' opacity='0.72'/%3E%3Cpath d='M80 1 L82 6 L87 8 L82 10 L80 15 L78 10 L73 8 L78 6 Z' fill='%238c1d18'/%3E%3Ccircle cx='68' cy='8' r='1.8' fill='%231d442e'/%3E%3Ccircle cx='92' cy='8' r='1.8' fill='%231d442e'/%3E%3C/svg%3E") center / contain no-repeat !important;
   }
 
   /* Bento Section CTA & Buttons */
@@ -261,7 +261,7 @@
       }
 
       wrap.innerHTML =
-        '<svg class="tk-holiday-garland__lights" viewBox="0 0 1920 22" preserveAspectRatio="none">' + bulbs + '</svg>' +
+        '<svg class="tk-holiday-garland__lights" viewBox="0 0 1920 22" preserveAspectRatio="xMidYMin slice">' + bulbs + '</svg>' +
         '<svg class="tk-holiday-bough tk-holiday-bough--left" viewBox="0 0 110 46">' +
           '<path d="M0,0 L98,0 C72,11 45,16 18,36 C10,39 4,43 0,46 Z" fill="#173a27"/>' +
           '<path d="M0,0 L74,0 C52,12 31,20 12,38 L0,42 Z" fill="#215237" opacity="0.92"/>' +
