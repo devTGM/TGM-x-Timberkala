@@ -68,15 +68,14 @@
         },
         "image_playful": {
           "type": "image",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/DESKTOP.jpg",
-            "mobile_image": "shopify://shop_images/MOBILE_1.jpg",
+            "image": "shopify://shop_images/t.desktop_13.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_8.jpg",
             "hide_overlay_mobile": true,
             "hide_overlay_desktop": true,
             "heading": "",
             "button_label": "",
-            "button_link": "shopify://collections/all-products",
+            "button_link": "shopify://collections/quackmas-day",
             "video_url": ""
           }
         },
@@ -96,6 +95,7 @@
         },
         "image_cP7hLc": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_1.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_1.jpg",
@@ -109,6 +109,7 @@
         },
         "image_jkUWgw": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_2.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_2.jpg",
@@ -122,6 +123,7 @@
         },
         "image_9LtAEW": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_4.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_3.jpg",
@@ -135,6 +137,7 @@
         },
         "image_WK47rt": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_3.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_4.jpg",
