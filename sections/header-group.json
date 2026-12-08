@@ -81,7 +81,6 @@
         },
         "image_ease": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_10.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_5.jpg",
