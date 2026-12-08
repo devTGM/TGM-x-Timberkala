@@ -757,7 +757,12 @@
       checkoutBtn.addEventListener('click', function(e) {
         e.preventDefault();
         if (typeof window.handleFloCheckoutBtn === 'function') {
-          window.handleFloCheckoutBtn();
+          closePopup();
+          try {
+            window.handleFloCheckoutBtn();
+          } catch (err) {
+            window.location.href = '/checkout';
+          }
         } else {
           window.location.href = '/checkout';
         }
@@ -769,7 +774,11 @@
         if (typeof window.handleFloCartBtn === 'function') {
           e.preventDefault();
           closePopup();
-          window.handleFloCartBtn();
+          try {
+            window.handleFloCartBtn();
+          } catch (err) {
+            window.location.href = viewBagBtn.getAttribute('href') || '/cart';
+          }
         }
       });
     }
