@@ -506,11 +506,30 @@
       </div>
     </div>
 
+    <!-- Christmas Promo Badge -->
+    <div class="hm-cart-promo">
+      <div class="hm-cart-promo__header">
+        <span class="hm-cart-promo__code">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+            <line x1="7" y1="7" x2="7.01" y2="7"/>
+          </svg>
+          XMAS10
+        </span>
+        <span class="hm-cart-promo__status">✓ 10% OFF XMAS OFFER</span>
+      </div>
+      <p class="hm-cart-promo__desc">Christmas Special: 10% off is applied in Shopflo cart &amp; checkout.</p>
+    </div>
+
     <!-- Pricing Breakdown Table -->
     <div class="hm-cart-price-breakdown">
       <div class="hm-cart-price-row">
         <span id="HMCartSubtotalCount">Bag Total (1 item)</span>
         <span id="HMCartSubtotalAmount">₹0</span>
+      </div>
+      <div class="hm-cart-price-row hm-cart-price-row--discount">
+        <span>Christmas Savings (XMAS10 · 10% OFF)</span>
+        <span id="HMCartDiscountAmount">-₹0</span>
       </div>
       <div class="hm-cart-price-row">
         <span>Pan-India Delivery</span>
@@ -520,6 +539,11 @@
         <span>Estimated Total</span>
         <span id="HMCartFinalAmount">₹0</span>
       </div>
+    </div>
+
+    <!-- Savings Pill -->
+    <div class="hm-cart-savings-badge" id="HMCartSavingsBadge">
+      You save <strong id="HMCartSavingsAmount">₹0</strong> with code <strong>XMAS10</strong>!
     </div>
 
     <p class="hm-cart-subtotal__tax">Inclusive of all taxes · Shipping calculated at checkout</p>
@@ -549,6 +573,7 @@
     var closeBtn = document.getElementById('HMCartCloseBtn');
     var continueBtn = document.getElementById('HMCartContinueBtn');
     var checkoutBtn = document.getElementById('HMCartCheckoutBtn');
+    var viewBagBtn = document.getElementById('HMCartViewBagBtn');
 
     var productImg = document.getElementById('HMCartProductImg');
     var productTitle = document.getElementById('HMCartProductTitle');
@@ -560,7 +585,11 @@
     var shippingText = document.getElementById('HMCartShippingText');
     var subtotalCount = document.getElementById('HMCartSubtotalCount');
     var subtotalAmount = document.getElementById('HMCartSubtotalAmount');
+    var discountAmountEl = document.getElementById('HMCartDiscountAmount');
     var finalAmountEl = document.getElementById('HMCartFinalAmount');
+    var savingsAmountEl = document.getElementById('HMCartSavingsAmount');
+
+    var DISCOUNT_RATE = 0.10; // XMAS10: 10% OFF display in popup
 
     function ensureBodyPlacement() {
       if (overlay && overlay.parentElement !== document.body) {
@@ -577,14 +606,18 @@
       ensureBodyPlacement();
     }
 
-    function formatINR(paiseOrRupees) {
-      var num = typeof paiseOrRupees === 'number' ? paiseOrRupees : parseInt(paiseOrRupees, 10) || 0;
-      var rupees = num > 9999 ? Math.round(num / 100) : num;
+    function formatRupees(rupees) {
+      var val = Math.round(typeof rupees === 'number' ? rupees : parseFloat(rupees) || 0);
       try {
-        return '₹' + rupees.toLocaleString('en-IN');
+        return '₹' + val.toLocaleString('en-IN');
       } catch (e) {
-        return '₹' + rupees;
+        return '₹' + val;
       }
+    }
+
+    function formatINR(paise) {
+      var num = typeof paise === 'number' ? paise : parseFloat(paise) || 0;
+      return formatRupees(num / 100);
     }
 
     function openPopup(itemData) {
@@ -623,6 +656,15 @@
 
         var qtyVal = itemData.quantity || 1;
         if (productQty) productQty.textContent = 'Qty: ' + qtyVal;
+
+        if (priceVal > 0) {
+          updateCartState({
+            item_count: qtyVal,
+            total_price: priceVal * qtyVal,
+            original_total_price: priceVal * qtyVal,
+            total_discount: 0
+          });
+        }
       }
 
       // 2. Refresh Cart State Asynchronously (/cart.js)
@@ -663,16 +705,29 @@
       if (!cart) return;
 
       var count = cart.item_count || 1;
-      var rawTotal = cart.total_price || 0;
+      var basePaise = (cart.original_total_price && cart.total_discount > 0)
+        ? cart.original_total_price
+        : (cart.total_price || 0);
+      var baseRupees = Math.round(basePaise / 100);
+      var discountRupees = (cart.total_discount && cart.total_discount > 0)
+        ? Math.round(cart.total_discount / 100)
+        : Math.round(baseRupees * DISCOUNT_RATE);
+      var finalRupees = Math.max(0, baseRupees - discountRupees);
 
       if (subtotalCount) {
         subtotalCount.textContent = 'Bag Total (' + count + (count === 1 ? ' item)' : ' items)');
       }
       if (subtotalAmount) {
-        subtotalAmount.textContent = formatINR(rawTotal);
+        subtotalAmount.textContent = formatRupees(baseRupees);
+      }
+      if (discountAmountEl) {
+        discountAmountEl.textContent = '-' + formatRupees(discountRupees);
       }
       if (finalAmountEl) {
-        finalAmountEl.textContent = formatINR(rawTotal);
+        finalAmountEl.textContent = formatRupees(finalRupees);
+      }
+      if (savingsAmountEl) {
+        savingsAmountEl.textContent = formatRupees(discountRupees);
       }
 
       // Insured Pan-India Delivery
@@ -705,6 +760,16 @@
           window.handleFloCheckoutBtn();
         } else {
           window.location.href = '/checkout';
+        }
+      });
+    }
+
+    if (viewBagBtn) {
+      viewBagBtn.addEventListener('click', function(e) {
+        if (typeof window.handleFloCartBtn === 'function') {
+          e.preventDefault();
+          closePopup();
+          window.handleFloCartBtn();
         }
       });
     }
