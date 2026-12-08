@@ -43,6 +43,11 @@
     <!-- Concept (Inova) Design System Typography: Jost & Devanagari Brand Wordmark (non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="{{ 'timberkala-tinsel-garland.webp' | asset_url }}" fetchpriority="high">
+    {% if template.name == 'product' %}
+      <link rel="modulepreload" href="{{ 'gallery.js' | asset_url }}">
+      <link rel="modulepreload" href="{{ 'swiper-bundle.esm.browser.min.js' | asset_url }}">
+    {% endif %}
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Devanagari:wght@600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet"></noscript>
 
@@ -114,6 +119,86 @@
     <script src="{{ 'drawer-select.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'model_element.js' | asset_url }}" defer="defer"></script>
     <script type="module" src="{{ 'gallery.js' | asset_url }}" defer="defer"></script>
+
+    <!-- Zero-flicker critical header garland, PDP gallery paint, and instant dual-script wordmark -->
+    <style>
+      #header.wt-header,
+      .page-header.wt-header--inline,
+      .page-header.wt-header--inova {
+        position: relative !important;
+        padding-top: 42px !important;
+      }
+      #header.wt-header::before,
+      .page-header.wt-header--inline::before,
+      .page-header.wt-header--inova::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 68px;
+        border-top-left-radius: inherit;
+        border-top-right-radius: inherit;
+        background-image: url("{{ 'timberkala-tinsel-garland.webp' | asset_url }}");
+        background-repeat: repeat-x;
+        background-position: top center;
+        background-size: auto 68px;
+        pointer-events: none;
+        z-index: 120;
+      }
+      @media (max-width: 989px) {
+        #header.wt-header,
+        .page-header.wt-header--inline,
+        .page-header.wt-header--inova {
+          padding-top: 28px !important;
+        }
+        #header.wt-header::before,
+        .page-header.wt-header--inline::before,
+        .page-header.wt-header--inova::before {
+          height: 44px;
+          background-size: auto 44px;
+        }
+      }
+      body.template-product #gallery-loader {
+        display: none !important;
+      }
+      body.template-product .wt-product__gallery.loading [data-gallery] {
+        opacity: 1 !important;
+      }
+      body.template-product .wt-product__gallery.loading [data-swiper-slide]:not(:first-child),
+      body.template-product .wt-product__gallery.loading .swiper-button-next,
+      body.template-product .wt-product__gallery.loading .swiper-button-prev,
+      body.template-product .wt-product__gallery.loading .swiper-scrollbar,
+      body.template-product .wt-product__gallery.loading .swiper-pagination {
+        display: none !important;
+      }
+    </style>
+    <script>
+      (function() {
+        function upgradeWordmark() {
+          var nodes = document.querySelectorAll('.wt-header__logo__text, .wt-drawer__logo-text');
+          var upgraded = false;
+          nodes.forEach(function(el) {
+            if (!el.querySelector('.tk-wordmark-devanagari') && /timber|inova/i.test(el.textContent || '')) {
+              el.setAttribute('aria-label', 'TIMBERकला');
+              el.innerHTML = '<span class="tk-wordmark-latin">TIMBER</span><span class="tk-wordmark-devanagari" lang="hi">कला</span>';
+              upgraded = true;
+            }
+          });
+          return upgraded;
+        }
+        if (typeof MutationObserver === 'function') {
+          var obs = new MutationObserver(function() {
+            if (upgradeWordmark()) obs.disconnect();
+          });
+          obs.observe(document.documentElement, { childList: true, subtree: true });
+          document.addEventListener('DOMContentLoaded', function() {
+            upgradeWordmark();
+            obs.disconnect();
+          }, { once: true });
+        }
+      })();
+    </script>
 
     {{ content_for_header }}
 
@@ -2002,7 +2087,6 @@
       <script src="{{ 'low-power-video.js' | asset_url }}" defer="defer"></script>
       <script src="{{ 'video-controls.js' | asset_url }}" defer="defer"></script>
       <script type="module" src="{{ 'pdp.js' | asset_url }}" defer="defer"></script>
-      <script type="module" src="{{ 'gallery.js' | asset_url }}" defer="defer"></script>
     {% endif %}
   
 

@@ -3,7 +3,15 @@
   transition: max-height 2s, min-height 2s;
 }
 .wt-product__gallery.loading [data-gallery] {
-  opacity: 0;
+  opacity: 1;
+}
+.wt-product__gallery.loading [data-swiper-slide]:not(:first-child),
+.wt-product__gallery.loading [data-collage-slide]:not(:first-child),
+.wt-product__gallery.loading .swiper-button-next,
+.wt-product__gallery.loading .swiper-button-prev,
+.wt-product__gallery.loading .swiper-scrollbar,
+.wt-product__gallery.loading .swiper-pagination {
+  display: none;
 }
 .wt-product__gallery img {
   display: block;
@@ -132,7 +140,7 @@
   justify-content: center;
   position: absolute;
   inset: 0;
-  display: none;
+  display: none !important;
 }
 .wt-product__gallery__loader .spinner-ring {
   position: sticky;

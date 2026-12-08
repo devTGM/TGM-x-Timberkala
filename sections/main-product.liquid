@@ -263,10 +263,13 @@
                     {%- if featured_media.preview_image.width >= 4096 -%}{{ featured_media.preview_image | image_url: width: 4096 }} 4096w{%- endif -%}
                   "
                                             sizes="100vw"
-                                            src="{{ featured_media.preview_image | image_url: width: 500 }}"
+                                            src="{{ featured_media.preview_image | image_url: width: 900 }}"
                                             alt="{{ featured_media.preview_image.alt | default: product.title | escape }}"
                                             width="1100"
                                             height="{{ 1100 | divided_by: featured_media.preview_image.aspect_ratio | ceil }}"
+                                            loading="eager"
+                                            fetchpriority="high"
+                                            decoding="sync"
                                             data-media-id="{{ featured_media.id }}"
                                             class="wt-product__img {% if section.settings.enable-image-zoom %} wt-product__img--zoom-cursor {% endif %}"
                                     >
@@ -305,7 +308,7 @@
                       {%- if media.preview_image.width >= 4096 -%}{{ media.preview_image | image_url: width: 4096 }} 4096w{%- endif -%}
                     "
                                                 sizes="100vw"
-                                                src="{{ media.preview_image | image_url: width: 600 }}"
+                                                src="{{ media.preview_image | image_url: width: 900 }}"
                                                 alt="{{ media.preview_image.alt | default: product.title | escape }}"
                                                 width="1100"
                                                 height="{{ 1100 | divided_by: media.preview_image.aspect_ratio | ceil }}"
@@ -313,6 +316,9 @@
                                                 class="wt-product__img  {% if section.settings.enable-image-zoom %} wt-product__img--zoom-cursor {% endif %}"
                                                 {% if forloop.index > 1 %}
                                                     loading="lazy"
+                                                {% else %}
+                                                    loading="eager"
+                                                    fetchpriority="high"
                                                 {% endif %}
                                         >
                                         {% if section.settings['enable-image-zoom'] %}</a>{% endif %}

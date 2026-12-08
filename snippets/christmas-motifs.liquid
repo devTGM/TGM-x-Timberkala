@@ -33,7 +33,7 @@
     box-shadow: 0 4px 20px rgba(22, 48, 32, 0.05) !important;
   }
 
-  /* Lush Studio Pine & Gold Tinsel Garland */
+  /* Twinkle Sparks Overlay Layer over ::before Tinsel Garland */
   .tk-holiday-garland {
     position: absolute;
     top: 0;
@@ -42,12 +42,9 @@
     height: 68px;
     border-top-left-radius: inherit;
     border-top-right-radius: inherit;
-    background-image: url("{{ 'timberkala-tinsel-garland.webp' | asset_url }}");
-    background-repeat: repeat-x;
-    background-position: top center;
-    background-size: auto 68px;
+    background: transparent !important;
     pointer-events: none;
-    z-index: 120;
+    z-index: 121;
     overflow: hidden;
   }
 
@@ -79,7 +76,6 @@
     }
     .tk-holiday-garland {
       height: 44px;
-      background-size: auto 44px;
     }
     .tk-tinsel-spark {
       width: 10px;

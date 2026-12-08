@@ -219,8 +219,42 @@
       transition: bottom 0.3s ease;
     }
 
+    /* Keep clear of PDP product titles and sticky Add-to-Cart bar */
     body.template-product .tk-sound-widget {
-      bottom: 76px;
+      top: 158px;
+      right: 12px;
+      bottom: auto;
+      left: auto;
+    }
+
+    body.template-product .tk-sound-btn {
+      width: 38px;
+      height: 38px;
+    }
+
+    body.template-product .tk-sound-tooltip {
+      left: auto;
+      right: calc(100% + 10px);
+      transform: translateY(-50%) translateX(6px);
+    }
+
+    body.template-product .tk-sound-tooltip::before {
+      right: auto;
+      left: 100%;
+      border-color: transparent transparent transparent #1a1a1a;
+    }
+
+    body.template-product .tk-sound-widget.tk-show-hint .tk-sound-tooltip {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    body.template-product .tk-sound-btn:hover .tk-sound-tooltip,
+    body.template-product .tk-sound-btn:focus-visible .tk-sound-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(-50%) translateX(0);
     }
 
     .tk-sound-btn {
