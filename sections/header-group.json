@@ -83,13 +83,13 @@
           "type": "image",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Frame_33_1.jpg",
-            "mobile_image": "shopify://shop_images/Frame_32.jpg",
+            "image": "shopify://shop_images/t.desktop_10.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_5.jpg",
             "hide_overlay_mobile": true,
             "hide_overlay_desktop": true,
             "heading": "",
             "button_label": "",
-            "button_link": "shopify://collections/all",
+            "button_link": "shopify://collections/ducks",
             "video_url": ""
           }
         },
