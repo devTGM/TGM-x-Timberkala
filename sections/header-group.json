@@ -92,6 +92,19 @@
             "video_url": ""
           }
         },
+        "image_k4FdCV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.desktop_16.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_6.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Playful Lines and Elegant Comfort",
+            "button_label": "Shop sofas",
+            "button_link": "shopify://collections/quackmas-day",
+            "video_url": ""
+          }
+        },
         "image_cP7hLc": {
           "type": "image",
           "disabled": true,
@@ -165,6 +178,7 @@
         "video_comfort",
         "image_playful",
         "image_ease",
+        "image_k4FdCV",
         "image_cP7hLc",
         "image_jkUWgw",
         "image_9LtAEW",
