@@ -86,6 +86,7 @@
 {% endif %}
 
 <div data-section-id="{{ section.id }}" class="{{ section_variant }}">
+  {% render 'quackmas-collection-banner' %}
   <collection-section
     class="collection{% if section.settings.filter_position == "always" %} collection--with-aside{% endif %}"
     data-filter-position="{{ section.settings.filter_position }}"
