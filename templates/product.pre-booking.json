@@ -80,9 +80,9 @@
         },
         "custom_liquid_H8nd4C": {
           "type": "custom_liquid",
-          "disabled": true,
+          "name": "Quackmas Day Sale Banner",
           "settings": {
-            "custom_liquid": "{% render 'festive-promo-banner' %}"
+            "custom_liquid": "{% render 'quackmas-sale-banner' %}"
           }
         },
         "custom_liquid_DBtjDA": {
