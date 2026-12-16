@@ -438,9 +438,16 @@ class MegaMenuSection extends HTMLElement {
           e.preventDefault();
           this.toggleSubmenuMob(link);
         } else {
+          // On desktop inside a full-width multi-column mega menu, keep columns expanded in-flow
+          const parentLi = link.closest(".wt-page-nav-mega__sublist--parent");
+          if (parentLi && parentLi.closest(".wt-page-nav-mega__item--mega")) {
+            if (link.getAttribute("href") === "#") {
+              e.preventDefault();
+            }
+            return;
+          }
           // On desktop, if the arrow icon specifically is clicked, toggle the flyout
           const isArrowClick = e.target.closest(".svg-icon--arrow-right") || e.target.closest(".svg-icon--plus");
-          const parentLi = link.closest(".wt-page-nav-mega__sublist--parent");
           if (isArrowClick && parentLi && parentLi.querySelector(".wt-page-nav-mega__sublist--nested")) {
             e.preventDefault();
             e.stopPropagation();
@@ -569,9 +576,10 @@ class MegaMenuSection extends HTMLElement {
       });
     }
 
-    // Level 2 Submenu Parents (Wall Decor, Table Decor, Figurines, Furniture, Hangings)
+    // Level 2 Submenu Parents (flyouts for --simple dropdowns; --mega uses multi-column grid)
     if (submenuParents && !this.isDrawerNav()) {
       submenuParents.forEach((parent) => {
+        if (parent.closest(".wt-page-nav-mega__item--mega")) return;
         let leaveTimer;
         const showFlyout = () => {
           if (this.isMobileMenu()) return;

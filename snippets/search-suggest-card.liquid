@@ -1,0 +1,39 @@
+{%- comment -%}
+  Renders a single circular suggestion card in the predictive search top drawer.
+  Expects: item (Shopify link object)
+{%- endcomment -%}
+{%- assign card_img = blank -%}
+{%- if item.type == 'collection_link' and item.object != blank -%}
+  {%- assign card_img = item.object.image | default: item.object.featured_image | default: item.object.products.first.featured_image -%}
+{%- elsif item.type == 'product_link' and item.object != blank -%}
+  {%- assign card_img = item.object.featured_image | default: item.object.featured_media.preview_image -%}
+{%- else -%}
+  {%- assign col_handle = item.url | split: '/collections/' | last | split: '?' | first | split: '/' | first | url_decode -%}
+  {%- if collections[col_handle] != blank -%}
+    {%- assign card_img = collections[col_handle].image | default: collections[col_handle].featured_image | default: collections[col_handle].products.first.featured_image -%}
+  {%- endif -%}
+{%- endif -%}
+
+<li class="search-result-top__item">
+  <a class="search-suggest-card" href="{{ item.url }}" title="{{ item.title | escape }}">
+    <div class="search-suggest-card__avatar">
+      {%- if card_img != blank -%}
+        <img
+          src="{{ card_img | image_url: width: 140, height: 140, crop: 'center' }}"
+          srcset="{{ card_img | image_url: width: 80, height: 80, crop: 'center' }} 80w, {{ card_img | image_url: width: 140, height: 140, crop: 'center' }} 140w"
+          sizes="(max-width: 640px) 56px, 64px"
+          alt="{{ item.title | escape }}"
+          width="64"
+          height="64"
+          loading="lazy"
+          class="search-suggest-card__img"
+        >
+      {%- else -%}
+        <div class="search-suggest-card__placeholder">
+          <span>{{ item.title | slice: 0, 1 | upcase }}</span>
+        </div>
+      {%- endif -%}
+    </div>
+    <span class="search-suggest-card__title">{{ item.title }}</span>
+  </a>
+</li>

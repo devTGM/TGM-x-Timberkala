@@ -12,88 +12,31 @@
 
   {%- if section.settings.suggestions_menu != blank and section.settings.suggestions_menu.links.size > 0 -%}
     {%- for link in section.settings.suggestions_menu.links -%}
+      {%- if rendered_count >= 12 -%}{%- break -%}{%- endif -%}
       {%- if link.links.size > 0 -%}
         {%- for sublink in link.links -%}
-          {%- assign rendered_count = rendered_count | plus: 1 -%}
-          {%- assign card_img = blank -%}
-          {%- if sublink.type == 'collection_link' and sublink.object != blank -%}
-            {%- assign card_img = sublink.object.image | default: sublink.object.featured_image | default: sublink.object.products.first.featured_image -%}
-          {%- elsif sublink.type == 'product_link' and sublink.object != blank -%}
-            {%- assign card_img = sublink.object.featured_image | default: sublink.object.featured_media.preview_image -%}
-          {%- else -%}
-            {%- assign col_handle = sublink.url | split: '/collections/' | last | split: '?' | first | split: '/' | first -%}
-            {%- if collections[col_handle] != blank -%}
-              {%- assign card_img = collections[col_handle].image | default: collections[col_handle].featured_image | default: collections[col_handle].products.first.featured_image -%}
-            {%- endif -%}
+          {%- if rendered_count >= 12 -%}{%- break -%}{%- endif -%}
+          {%- if sublink.links.size > 0 -%}
+            {%- for grandlink in sublink.links -%}
+              {%- if rendered_count >= 12 -%}{%- break -%}{%- endif -%}
+              {%- if grandlink.url == '#' or grandlink.url == blank -%}{%- continue -%}{%- endif -%}
+              {%- assign rendered_count = rendered_count | plus: 1 -%}
+              {%- render 'search-suggest-card', item: grandlink -%}
+            {%- endfor -%}
+          {%- elsif sublink.url != '#' and sublink.url != blank -%}
+            {%- assign rendered_count = rendered_count | plus: 1 -%}
+            {%- render 'search-suggest-card', item: sublink -%}
           {%- endif -%}
-
-          <li class="search-result-top__item">
-            <a class="search-suggest-card" href="{{ sublink.url }}" title="{{ sublink.title | escape }}">
-              <div class="search-suggest-card__avatar">
-                {%- if card_img != blank -%}
-                  <img
-                    src="{{ card_img | image_url: width: 140, height: 140, crop: 'center' }}"
-                    srcset="{{ card_img | image_url: width: 80, height: 80, crop: 'center' }} 80w, {{ card_img | image_url: width: 140, height: 140, crop: 'center' }} 140w"
-                    sizes="(max-width: 640px) 56px, 64px"
-                    alt="{{ sublink.title | escape }}"
-                    width="64"
-                    height="64"
-                    loading="lazy"
-                    class="search-suggest-card__img"
-                  >
-                {%- else -%}
-                  <div class="search-suggest-card__placeholder">
-                    <span>{{ sublink.title | slice: 0, 1 | upcase }}</span>
-                  </div>
-                {%- endif -%}
-              </div>
-              <span class="search-suggest-card__title">{{ sublink.title }}</span>
-            </a>
-          </li>
         {%- endfor -%}
-      {%- else -%}
+      {%- elsif link.url != '#' and link.url != blank -%}
         {%- assign rendered_count = rendered_count | plus: 1 -%}
-        {%- assign card_img = blank -%}
-        {%- if link.type == 'collection_link' and link.object != blank -%}
-          {%- assign card_img = link.object.image | default: link.object.featured_image | default: link.object.products.first.featured_image -%}
-        {%- elsif link.type == 'product_link' and link.object != blank -%}
-          {%- assign card_img = link.object.featured_image | default: link.object.featured_media.preview_image -%}
-        {%- else -%}
-          {%- assign col_handle = link.url | split: '/collections/' | last | split: '?' | first | split: '/' | first -%}
-          {%- if collections[col_handle] != blank -%}
-            {%- assign card_img = collections[col_handle].image | default: collections[col_handle].featured_image | default: collections[col_handle].products.first.featured_image -%}
-          {%- endif -%}
-        {%- endif -%}
-
-        <li class="search-result-top__item">
-          <a class="search-suggest-card" href="{{ link.url }}" title="{{ link.title | escape }}">
-            <div class="search-suggest-card__avatar">
-              {%- if card_img != blank -%}
-                <img
-                  src="{{ card_img | image_url: width: 140, height: 140, crop: 'center' }}"
-                  srcset="{{ card_img | image_url: width: 80, height: 80, crop: 'center' }} 80w, {{ card_img | image_url: width: 140, height: 140, crop: 'center' }} 140w"
-                  sizes="(max-width: 640px) 56px, 64px"
-                  alt="{{ link.title | escape }}"
-                  width="64"
-                  height="64"
-                  loading="lazy"
-                  class="search-suggest-card__img"
-                >
-              {%- else -%}
-                <div class="search-suggest-card__placeholder">
-                  <span>{{ link.title | slice: 0, 1 | upcase }}</span>
-                </div>
-              {%- endif -%}
-            </div>
-            <span class="search-suggest-card__title">{{ link.title }}</span>
-          </a>
-        </li>
+        {%- render 'search-suggest-card', item: link -%}
       {%- endif -%}
     {%- endfor -%}
   {%- endif -%}
 
   {%- if rendered_count == 0 -%}
-    {%- assign fallback_handles = 'all-products,wall-accents,animal-and-bird-figurines,furniture,table-decor,mini-masterpieces,gifting,accessories,wind-chimes,festive-collection,combo-collection' | split: ',' -%}
+    {%- assign fallback_handles = '🌿-wall-accents,🌿-glass-on-wood,🌿-animal-bird-figurines,🌿-swagger-ducks,🌿-buddha-ganesha,🌿-wind-chimes-hangings,🌿-mini-masterpieces,🌿-new-arrivals,🌿-housewarming-gifts,🌿-desk-decor' | split: ',' -%}
     {%- for handle in fallback_handles -%}
       {%- assign col = collections[handle] -%}
       {%- if col != blank -%}

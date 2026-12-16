@@ -5,6 +5,17 @@
     {% assign menu_class = '--simple' %}
     {% assign show_mega = false %}
     {% assign promo_blocks = false %}
+    {% assign has_nested_columns = false %}
+
+    {% for childlink in link.links %}
+      {% if childlink.links != blank %}
+        {% assign has_nested_columns = true %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+    {% if has_nested_columns %}
+      {% assign menu_class = '--mega' %}
+    {% endif %}
 
     {% if blocks.size > 0 %}
       {% for block in blocks %}
