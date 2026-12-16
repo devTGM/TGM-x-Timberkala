@@ -5227,7 +5227,7 @@ body.menu-drawer-overlay-on > drawer-nav {
     display: flex !important;
   }
 
-  /* Drawer Internal Scrolling Container */
+  /* Drawer Internal Container — keep header pinned outside scrolling body */
   .wt-drawer--nav .wt-drawer__content,
   .wt-drawer--mobile-nav .wt-drawer__content {
     display: flex !important;
@@ -5235,11 +5235,7 @@ body.menu-drawer-overlay-on > drawer-nav {
     height: 100% !important;
     max-height: 100vh !important;
     max-height: 100dvh !important;
-    overflow-y: auto !important;
-    overflow-x: hidden !important;
-    -webkit-overflow-scrolling: touch !important;
-    touch-action: pan-y !important;
-    overscroll-behavior-y: contain !important;
+    overflow: hidden !important;
     background: #ffffff !important;
     padding: 0 !important;
   }
@@ -5253,12 +5249,13 @@ body.menu-drawer-overlay-on > drawer-nav {
     padding: 16px 20px !important;
     border-bottom: 1px solid #eeebe6 !important;
     background: #faf8f5 !important;
+    flex: 0 0 auto !important;
     flex-shrink: 0 !important;
     min-height: 56px !important;
     box-sizing: border-box !important;
-    position: sticky !important;
-    top: 0 !important;
-    z-index: 10 !important;
+    position: relative !important;
+    top: auto !important;
+    z-index: 50 !important;
   }
 
   .wt-drawer--nav .wt-drawer__title__text {
@@ -5291,11 +5288,22 @@ body.menu-drawer-overlay-on > drawer-nav {
   .wt-drawer--nav .mega-menu {
     display: flex !important;
     flex-direction: column !important;
-    flex: 1 0 auto !important;
+    position: relative !important;
+    z-index: 1 !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: 100% !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    touch-action: pan-y !important;
+    overscroll-behavior-y: contain !important;
   }
 
   .wt-drawer--nav .wt-page-nav-mega {
     display: block !important;
+    flex: 0 0 auto !important;
     padding: 8px 0 24px !important;
     border: none !important;
     box-shadow: none !important;
@@ -6447,12 +6455,13 @@ search-drawer:not([results]):not([loading]) .search-top-suggestions-wrapper {
   padding: 12px 20px !important;
   border-bottom: 1px solid #eeebe6 !important;
   background: #faf8f5 !important;
+  flex: 0 0 auto !important;
   flex-shrink: 0 !important;
   min-height: 56px !important;
   box-sizing: border-box !important;
-  position: sticky !important;
-  top: 0 !important;
-  z-index: 10 !important;
+  position: relative !important;
+  top: auto !important;
+  z-index: 50 !important;
 }
 
 .wt-drawer__logo-link {
