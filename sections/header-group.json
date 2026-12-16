@@ -108,8 +108,8 @@
         "image_8brmCh": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/t.desktop_12.jpg",
-            "mobile_image": "shopify://shop_images/t._mobile_7.jpg",
+            "image": "shopify://shop_images/t.desktop_12_c59b2195-cc78-45a9-b78a-f82a013e44ff.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_7_86b33ffb-fcba-48b3-a835-7ef9294a5470.jpg",
             "hide_overlay_mobile": true,
             "hide_overlay_desktop": true,
             "heading": "Playful Lines and Elegant Comfort",
