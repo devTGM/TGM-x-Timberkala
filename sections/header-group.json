@@ -69,8 +69,8 @@
         "image_playful": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/t.desktop_13.jpg",
-            "mobile_image": "shopify://shop_images/t._mobile_8.jpg",
+            "image": "shopify://shop_images/t.desktop_13_b9f5f664-408e-4f58-92cd-abcd200fb571.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_8_855287ad-10d7-470a-9e39-72d9083da176.jpg",
             "hide_overlay_mobile": true,
             "hide_overlay_desktop": true,
             "heading": "",
