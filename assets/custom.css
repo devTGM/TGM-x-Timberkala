@@ -2342,14 +2342,40 @@ body {
     position: relative !important;
   }
 
-  /* Level 2 Wrapper & Container: Unrestricted height and visible overflow */
-  html body:not(.mobile-nav) #shopify-section-header .wt-header .wt-page-nav-mega__item--parent .wt-page-nav-mega__sublist__wrapper,
-  html body:not(.mobile-nav) [id*="__header"] .wt-header .wt-page-nav-mega__item--parent .wt-page-nav-mega__sublist__wrapper,
-  html body:not(.mobile-nav) .page-header .wt-header .wt-page-nav-mega__item--parent .wt-page-nav-mega__sublist__wrapper,
-  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent .wt-page-nav-mega__sublist__wrapper,
-  html body:not(.mobile-nav) .wt-page-nav-mega__item--parent .wt-page-nav-mega__sublist__wrapper,
-  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__sublist__wrapper--simple,
-  html body:not(.mobile-nav) .wt-page-nav-mega__sublist__wrapper--simple {
+  /* Level 2 Wrapper & Container: Only expand/unclip while parent item is hovered/opened */
+  html body:not(.mobile-nav) #shopify-section-header .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) [id*="__header"] .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .page-header .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper *,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper::before,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist--parent::after,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist--nested::before {
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+
+  html body:not(.mobile-nav) #shopify-section-header .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) [id*="__header"] .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .page-header .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:not(:hover):not(.dropdown-opened) .wt-page-nav-mega__sublist__wrapper {
+    opacity: 0 !important;
+    max-height: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    border-width: 0 !important;
+  }
+
+  html body:not(.mobile-nav) #shopify-section-header .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) #shopify-section-header .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) [id*="__header"] .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) [id*="__header"] .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .page-header .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .page-header .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist__wrapper,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist__wrapper {
     overflow: visible !important;
     overflow-x: visible !important;
     overflow-y: visible !important;
@@ -2513,7 +2539,7 @@ body {
     z-index: 10005 !important;
   }
 
-  /* Invisible hover bridge between parent row and flyout card */
+  /* Invisible hover bridge between parent row and flyout card (active only when open) */
   html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__sublist--parent::after {
     content: '' !important;
     position: absolute !important;
@@ -2522,7 +2548,7 @@ body {
     right: -25px !important;
     width: 30px !important;
     background: transparent !important;
-    pointer-events: auto !important;
+    pointer-events: none !important;
     z-index: 10002 !important;
   }
 
@@ -2534,6 +2560,15 @@ body {
     left: -25px !important;
     width: 30px !important;
     background: transparent !important;
+    pointer-events: none !important;
+  }
+
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist--parent::after,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist--parent::after,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist--parent:hover > .wt-page-nav-mega__sublist--nested::before,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent:hover .wt-page-nav-mega__sublist--parent.submenu-opened > .wt-page-nav-mega__sublist--nested::before,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist--parent:hover > .wt-page-nav-mega__sublist--nested::before,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--parent.dropdown-opened .wt-page-nav-mega__sublist--parent.submenu-opened > .wt-page-nav-mega__sublist--nested::before {
     pointer-events: auto !important;
   }
 
@@ -6677,8 +6712,32 @@ search-drawer[results] .inova-search__quick-chips {
     border: 1px solid #eeebe6 !important;
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.05) !important;
     padding: 0 !important;
-    overflow: visible !important;
+    max-height: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
     z-index: 1000 !important;
+  }
+
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega:hover .wt-page-nav-mega__sublist__wrapper--mega,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega.dropdown-opened .wt-page-nav-mega__sublist__wrapper--mega {
+    max-height: 85vh !important;
+    height: auto !important;
+    overflow: visible !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  /* Bridge the padding gap between top nav link and full-width mega panel only while open */
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega:hover .wt-page-nav-mega__sublist__wrapper--mega::before,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega.dropdown-opened .wt-page-nav-mega__sublist__wrapper--mega::before {
+    top: -28px !important;
+    height: 28px !important;
+    pointer-events: auto !important;
+    visibility: visible !important;
   }
 
   html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega .wt-page-nav-mega__sublist__wrapper--mega > .wt-page-nav-mega__sublist {
@@ -6746,15 +6805,22 @@ search-drawer[results] .inova-search__quick-chips {
     box-shadow: none !important;
     padding: 0 !important;
     margin: 0 !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    pointer-events: auto !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
     transform: none !important;
     display: flex !important;
     flex-direction: column !important;
     gap: 2px !important;
     max-height: none !important;
     overflow: visible !important;
+  }
+
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega:hover .wt-page-nav-mega__sublist--nested,
+  html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega.dropdown-opened .wt-page-nav-mega__sublist--nested {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
   }
 
   html body:not(.mobile-nav) .wt-header .wt-page-nav-mega__item--mega .wt-page-nav-mega__sublist--nested .wt-page-nav-mega__sublist__link {

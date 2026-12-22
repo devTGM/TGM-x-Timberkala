@@ -555,6 +555,11 @@ class MegaMenuSection extends HTMLElement {
 
           item.classList.remove(leftSubmenuClass);
 
+          item.querySelectorAll(".wt-page-nav-mega__sublist__wrapper, .wt-page-nav-mega__sublist").forEach((el) => {
+            el.style.removeProperty("overflow");
+            el.style.removeProperty("max-height");
+            el.style.removeProperty("height");
+          });
           item.querySelectorAll(".submenu-opened").forEach((sub) => {
             sub.classList.remove("submenu-opened");
           });
