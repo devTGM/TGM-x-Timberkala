@@ -70,6 +70,12 @@
             "size_text_mobile": 130
           }
         },
+        "custom_liquid_m9dbi7": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\ntk-quackmas-clock {\n  box-sizing:border-box; display:flex; align-items:center;\n  justify-content:center; gap:7px; flex-wrap:wrap;\n  width:100%; max-width:320px; margin:7px 0;\n  padding:4px 8px; border:1px solid #c8a05f; border-radius:7px;\n  background:#123e33; color:#fff5db; font:600 11px/1.2 Arial,sans-serif;\n  letter-spacing:normal; text-transform:none;\n}\ntk-quackmas-clock b {font:700 11px/1.2 Georgia,serif;letter-spacing:.15px;color:#ffe2a0}\ntk-quackmas-clock span {white-space:nowrap}\ntk-quackmas-clock time {background:#801e2b;color:#fff9e9;border-radius:4px;\n  padding:3px 6px;font:700 13px/1.1 monospace;letter-spacing:.3px}\n@media(max-width:395px){\n  tk-quackmas-clock {gap:4px;padding-inline:4px;font-size:10px}\n  tk-quackmas-clock b {font-size:10px;letter-spacing:.2px}\n}\n</style>\n<tk-quackmas-clock>\n  <svg width=\"23\" height=\"23\" viewBox=\"0 0 32 32\" aria-hidden=\"true\">\n    <path fill=\"#ffce67\" d=\"M2 15q6 5 13 2a8 8 0 1 1 11 3Q27 30 15 30T2 15\"/>\n    <path fill=\"#f18b36\" d=\"M25 14l7 2-7 3z\"/>\n    <circle cx=\"22\" cy=\"13\" r=\"1.5\" fill=\"#392316\"/>\n    <path fill=\"#d33937\" d=\"M13 10Q9 0 5 5Q15-5 26 8Z\"/>\n    <path stroke=\"#fff8e5\" stroke-width=\"4\" stroke-linecap=\"round\" d=\"M13 10l13-2\"/>\n    <circle cx=\"5\" cy=\"5\" r=\"2.6\" fill=\"#fff8e5\"/>\n    <path fill=\"#df942c\" d=\"M7 21q6 1 11-1-3 10-11 1\"/>\n  </svg>\n  <b>QUACKMAS 10% OFF</b>\n  <span>Ending in</span>\n  <time role=\"timer\" aria-label=\"Time until midnight in India\">--:--:--</time>\n</tk-quackmas-clock>\n<script>\nif (!customElements.get('tk-quackmas-clock')) {\n  customElements.define('tk-quackmas-clock', class extends HTMLElement {\n    connectedCallback() {\n      const tick = () => {\n        const ist = Math.floor(Date.now()/1000) + 19800;\n        const left = 86400 - ist % 86400;\n        const clock = this.querySelector('time');\n        if (clock) clock.textContent = [Math.floor(left/3600), Math.floor(left/60)%60, left%60]\n          .map(n => String(n).padStart(2,'0')).join(':');\n      };\n      tick();\n      this.timer = setInterval(tick,1000);\n    }\n    disconnectedCallback() {clearInterval(this.timer);}\n  });\n}\n</script>"
+          }
+        },
         "custom_liquid_8QEYdX": {
           "type": "custom_liquid",
           "disabled": true,
@@ -347,6 +353,7 @@
         "custom_liquid_WYCNRB",
         "variant_picker",
         "price",
+        "custom_liquid_m9dbi7",
         "custom_liquid_8QEYdX",
         "buy_buttons",
         "custom_liquid_H8nd4C",
