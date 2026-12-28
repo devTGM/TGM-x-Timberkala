@@ -89,3 +89,36 @@ This portfolio delivers 5 authoritative, high-ranking editorial guides engineere
    - Set **URL and handle** to the target slug above.
 8. Set **Author** to `Master Woodcraft Atelier` and **Blog** to `Blogs` (or `Journal`).
 9. Click **Save** and **Publish**.
+
+---
+
+## 5. Automated Daily Publishing & Weekly Drafting Pipeline
+
+Posts `01–05` are now live on `https://www.timberkala.com/blogs/blogs/...`, and an automated pipeline handles posts `06–90` through the Shopify Admin GraphQL API (`2025-10`).
+
+### Key Files
+- **Writing Specification:** `content/blogs/BLOG_PLAYBOOK.md` — binding HTML, AEO/GEO, internal linking, and anti-spam rules.
+- **90-Day Editorial Calendar:** `content/blogs/editorial-calendar.json` (source of truth) and `content/blogs/EDITORIAL_CALENDAR.md` (human-readable schedule).
+- **Shopify & QA CLI Tools:**
+  - `content/blogs/tools/shopify_blog.py` — GraphQL publisher (`list-blogs`, `list-collections`, `list-articles`, `authorize`, `migrate-token`, `publish`, `publish-next`), configured via git-ignored `content/blogs/.env` with expiring offline OAuth tokens + automatic `refresh_token` rotation and forced IPv4 (`SHOPIFY_FORCE_IPV4=1`) for the app's IP allowlist (`122.161.77.20/32`).
+  - `content/blogs/tools/qa_check.py` — validates word count, direct-answer length, FAQ count, live collection/product handles (`content/blogs/tools/collections.json`), meta lengths, slug uniqueness, and placeholders.
+- **Logs & Review Queue:**
+  - `content/blogs/queue/` — weekly drafted HTML posts awaiting review or scheduled publishing.
+  - `content/blogs/REVIEW_THIS_WEEK.md` — weekly summary of the 7 drafted articles for human review.
+  - `content/blogs/publish-log.md` — append-only log of published articles, flags, and any API errors.
+
+### Scheduled Automations (`Asia/Kolkata`)
+1. **Timberkala Weekly Blog Drafts** (`CRON_TZ=Asia/Kolkata 0 10 * * 0` — Sundays at 10:00 IST):
+   - Drafts the next 7 `planned` calendar entries into `content/blogs/queue/<id>-<slug>.html` following `BLOG_PLAYBOOK.md`.
+   - Interlinks to at least 2 already-published Timberkala posts and 3+ live collections/products.
+   - Runs `qa_check.py` and fixes any issues before marking entries `drafted` and generating `content/blogs/REVIEW_THIS_WEEK.md`.
+2. **Timberkala Daily Blog Publish** (`CRON_TZ=Asia/Kolkata 0 12 * * *` — Daily at 12:00 IST):
+   - Runs `python3 content/blogs/tools/shopify_blog.py publish-next` to publish the earliest `approved` entry with `date <= today`.
+   - **Review & Fallback Workflow:**
+     - **Preferred:** Review `content/blogs/REVIEW_THIS_WEEK.md` each week and set approved entries from `"drafted"` to `"approved"` in `content/blogs/editorial-calendar.json` (or ask the agent `"approve all"`).
+     - **Fallback 1:** If no `approved` post is due, `publish-next` automatically runs `qa_check.py` on today's `drafted` entry and publishes it with the `auto_published_unreviewed` flag.
+     - **Fallback 2:** If `publish-next` exits with code `3` (`NEEDS_DRAFT`), the daily agent writes today's entry per `BLOG_PLAYBOOK.md`, passes `qa_check.py`, and publishes it with `auto_published_unreviewed`.
+
+### Operational Notes
+- **Keep Mac Awake:** Because both automations run locally via Antigravity, ensure this Mac is powered on, awake (via Energy settings or `pmset schedule wake`), and Antigravity is running before `12:00 IST` daily.
+- **Static IP Allowlist:** If your ISP changes your static IPv4 (`122.161.77.20/32`), update the allowlist in the Shopify Dev Dashboard under `TK-Publisher` → Settings → IP restrictions.

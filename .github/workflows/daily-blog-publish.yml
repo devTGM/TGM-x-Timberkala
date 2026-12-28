@@ -1,0 +1,105 @@
+name: Timberkala Daily Blog Publish
+
+on:
+  schedule:
+    # 12:00 PM IST (UTC+5:30) every day
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode: daily single post, catch-up backlog, or specific ID"
+        required: true
+        default: "publish-next"
+        type: choice
+        options:
+          - publish-next
+          - catch-up
+          - publish-id
+      max_posts:
+        description: "Max posts to publish when mode=catch-up"
+        required: false
+        default: "10"
+        type: string
+      post_id:
+        description: "Calendar entry ID when mode=publish-id"
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "Validate payload without publishing to Shopify"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: timberkala-blog-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyNaCl for GitHub secret rotation sync
+        run: python3 -m pip install --quiet pynacl
+
+      - name: Publish scheduled Timberkala blog post
+        env:
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_BLOG_ID: ${{ secrets.SHOPIFY_BLOG_ID }}
+          SHOPIFY_API_VERSION: ${{ secrets.SHOPIFY_API_VERSION }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+          SHOPIFY_REFRESH_TOKEN: ${{ secrets.SHOPIFY_REFRESH_TOKEN }}
+          SHOPIFY_TOKEN_EXPIRES_AT: ${{ secrets.SHOPIFY_TOKEN_EXPIRES_AT }}
+          SHOPIFY_FORCE_IPV4: "0"
+          REPO_SECRETS_TOKEN: ${{ secrets.REPO_SECRETS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_MAX_POSTS: ${{ inputs.max_posts }}
+          INPUT_POST_ID: ${{ inputs.post_id }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--mode "${INPUT_MODE:-publish-next}")
+          if [ -n "${INPUT_MAX_POSTS}" ]; then
+            ARGS+=(--max-posts "${INPUT_MAX_POSTS}")
+          fi
+          if [ -n "${INPUT_POST_ID}" ]; then
+            ARGS+=(--post-id "${INPUT_POST_ID}")
+          fi
+          if [ "${INPUT_DRY_RUN}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python3 content/blogs/tools/cloud_publish.py "${ARGS[@]}"
+
+      - name: Remove temporary .env if left behind
+        if: always()
+        run: rm -f content/blogs/.env
+
+      - name: Commit updated calendar, publish log, and drafts
+        if: ${{ !cancelled() && inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/blogs/editorial-calendar.json content/blogs/publish-log.md content/blogs/tools/collections.json content/blogs/queue/
+          if git diff --cached --quiet; then
+            echo "No calendar or log updates to commit."
+            exit 0
+          fi
+          git commit -m "Update blog publish log and editorial calendar"
+          git pull --rebase origin main
+          git push origin HEAD:main

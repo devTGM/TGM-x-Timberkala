@@ -1,0 +1,9 @@
+# Timberkala Blog Publish Log
+
+| Timestamp | ID | Title | URL | Flags | Note |
+|---|---|---|---|---|---|
+| 2026-12-11 13:15:39 IST | 06 | Handmade Wooden Christmas Decor Ideas for Indian Homes | https://www.timberkala.com/blogs/blogs/handmade-wooden-christmas-decor-ideas-india | - | created_and_published |
+| 2026-12-15 11:30:42 IST | 07 | How to Style Wooden Decor in a Compact Indian Living Room | https://www.timberkala.com/blogs/blogs/style-wooden-decor-small-living-room-india | - | created_and_published |
+| 2026-12-15 11:30:59 IST | 08 | Why Reclaimed Teak Root Decor Is Zero-Deforestation Luxury | https://www.timberkala.com/blogs/blogs/why-reclaimed-teak-root-decor-is-sustainable | - | created_and_published |
+| 2026-12-15 11:31:02 IST | 09 | Best Handcrafted Wooden Housewarming Gifts in India (2027) | https://www.timberkala.com/blogs/blogs/best-handcrafted-wooden-housewarming-gifts-india-2027 | - | created_and_published |
+| 2026-12-15 11:31:05 IST | 10 | Best Vastu Direction for a Wooden Buddha Statue at Home | https://www.timberkala.com/blogs/blogs/best-vastu-direction-wooden-buddha-statue-home | - | created_and_published |

@@ -1,0 +1,2038 @@
+{
+  "source": "shopify_admin_graphql",
+  "synced_at": "2026-12-16T18:57:54.111379+05:30",
+  "collections": [
+    {
+      "handle": "frontpage",
+      "title": "Home page",
+      "id": "gid://shopify/Collection/502659907889"
+    },
+    {
+      "handle": "featured-collection",
+      "title": "Featured collection",
+      "id": "gid://shopify/Collection/508369666353"
+    },
+    {
+      "handle": "wall-accents",
+      "title": "WALL ACCENTS",
+      "id": "gid://shopify/Collection/508419506481"
+    },
+    {
+      "handle": "buddha",
+      "title": "BUDDHA",
+      "id": "gid://shopify/Collection/508419539249"
+    },
+    {
+      "handle": "bamboo-plates",
+      "title": "BAMBOO PLATES",
+      "id": "gid://shopify/Collection/508419572017"
+    },
+    {
+      "handle": "wooden-plates",
+      "title": "WOODEN PLATES",
+      "id": "gid://shopify/Collection/508419604785"
+    },
+    {
+      "handle": "animal-and-birds",
+      "title": "ANIMAL AND BIRDS",
+      "id": "gid://shopify/Collection/508419637553"
+    },
+    {
+      "handle": "masks",
+      "title": "MASKS",
+      "id": "gid://shopify/Collection/508419670321"
+    },
+    {
+      "handle": "table-decor",
+      "title": "TABLE DECOR",
+      "id": "gid://shopify/Collection/508419703089"
+    },
+    {
+      "handle": "artifacts",
+      "title": "ARTIFACTS",
+      "id": "gid://shopify/Collection/508419735857"
+    },
+    {
+      "handle": "bowls",
+      "title": "BOWLS",
+      "id": "gid://shopify/Collection/508419768625"
+    },
+    {
+      "handle": "glass-on-wood",
+      "title": "GLASS ON WOOD",
+      "id": "gid://shopify/Collection/508419801393"
+    },
+    {
+      "handle": "animal-and-bird-figurines",
+      "title": "ANIMAL AND BIRD FIGURINES",
+      "id": "gid://shopify/Collection/508419834161"
+    },
+    {
+      "handle": "bobble-heads",
+      "title": "BOBBLE HEADS",
+      "id": "gid://shopify/Collection/508419866929"
+    },
+    {
+      "handle": "animal-figurines",
+      "title": "EXCLUSIVE FINDS",
+      "id": "gid://shopify/Collection/508419899697"
+    },
+    {
+      "handle": "bird-figurines",
+      "title": "BIRD FIGURINES",
+      "id": "gid://shopify/Collection/508419965233"
+    },
+    {
+      "handle": "furniture",
+      "title": "FURNITURE",
+      "id": "gid://shopify/Collection/508420063537"
+    },
+    {
+      "handle": "tables",
+      "title": "TABLES",
+      "id": "gid://shopify/Collection/508420096305"
+    },
+    {
+      "handle": "storage",
+      "title": "STORAGE",
+      "id": "gid://shopify/Collection/508420129073"
+    },
+    {
+      "handle": "bar",
+      "title": "BAR",
+      "id": "gid://shopify/Collection/508420161841"
+    },
+    {
+      "handle": "hangings-1",
+      "title": "HANGINGS",
+      "id": "gid://shopify/Collection/508420227377"
+    },
+    {
+      "handle": "accessories",
+      "title": "ACCESSORIES",
+      "id": "gid://shopify/Collection/509325279537"
+    },
+    {
+      "handle": "wind-chimes",
+      "title": "WIND CHIMES",
+      "id": "gid://shopify/Collection/509327671601"
+    },
+    {
+      "handle": "sale-1",
+      "title": "Sale",
+      "id": "gid://shopify/Collection/509690773809"
+    },
+    {
+      "handle": "gifting",
+      "title": "Gifting",
+      "id": "gid://shopify/Collection/509690806577"
+    },
+    {
+      "handle": "mini-masterpieces",
+      "title": "Mini Masterpieces",
+      "id": "gid://shopify/Collection/509690904881"
+    },
+    {
+      "handle": "candles",
+      "title": "Candles",
+      "id": "gid://shopify/Collection/509711286577"
+    },
+    {
+      "handle": "ropes",
+      "title": "Ropes",
+      "id": "gid://shopify/Collection/509902291249"
+    },
+    {
+      "handle": "top-rated",
+      "title": "Prices Like Never Before",
+      "id": "gid://shopify/Collection/510917280049"
+    },
+    {
+      "handle": "handpicked-for-you",
+      "title": "Handpicked for you",
+      "id": "gid://shopify/Collection/512740786481"
+    },
+    {
+      "handle": "avada-best-sellers",
+      "title": "AVADA - Best Sellers",
+      "id": "gid://shopify/Collection/517523341617"
+    },
+    {
+      "handle": "all-products",
+      "title": "All Products",
+      "id": "gid://shopify/Collection/519487619377"
+    },
+    {
+      "handle": "best-seller",
+      "title": "Best Seller",
+      "id": "gid://shopify/Collection/519584907569"
+    },
+    {
+      "handle": "bird-houses",
+      "title": "Bird Houses",
+      "id": "gid://shopify/Collection/519598506289"
+    },
+    {
+      "handle": "wooble-heads",
+      "title": "Wooble heads",
+      "id": "gid://shopify/Collection/519795999025"
+    },
+    {
+      "handle": "flash-sale",
+      "title": "Flash sale",
+      "id": "gid://shopify/Collection/519927824689"
+    },
+    {
+      "handle": "candle-stands",
+      "title": "Candle Stands",
+      "id": "gid://shopify/Collection/520298758449"
+    },
+    {
+      "handle": "playmates",
+      "title": "Playmates",
+      "id": "gid://shopify/Collection/520298922289"
+    },
+    {
+      "handle": "bottle-buddy",
+      "title": "Bottle Buddy",
+      "id": "gid://shopify/Collection/520299086129"
+    },
+    {
+      "handle": "houses",
+      "title": "HOUSES",
+      "id": "gid://shopify/Collection/520299184433"
+    },
+    {
+      "handle": "bird-fishes",
+      "title": "BIRD & FISHES",
+      "id": "gid://shopify/Collection/520299741489"
+    },
+    {
+      "handle": "light-houses",
+      "title": "LIGHT HOUSES",
+      "id": "gid://shopify/Collection/520299807025"
+    },
+    {
+      "handle": "new-arrivals-1",
+      "title": "New Arrivals",
+      "id": "gid://shopify/Collection/520540291377"
+    },
+    {
+      "handle": "new-drops",
+      "title": "New Drops",
+      "id": "gid://shopify/Collection/520567128369"
+    },
+    {
+      "handle": "best-seller-under-1699",
+      "title": "Under 1699",
+      "id": "gid://shopify/Collection/520596029745"
+    },
+    {
+      "handle": "best-seller-under-2999",
+      "title": "Under 2999",
+      "id": "gid://shopify/Collection/520596586801"
+    },
+    {
+      "handle": "best-seller-under-4999",
+      "title": "Under 4999",
+      "id": "gid://shopify/Collection/520596717873"
+    },
+    {
+      "handle": "birds-fishes",
+      "title": "Birds & Fishes",
+      "id": "gid://shopify/Collection/520950448433"
+    },
+    {
+      "handle": "just-weekend-sales",
+      "title": "Just Weekend sales",
+      "id": "gid://shopify/Collection/521336848689"
+    },
+    {
+      "handle": "flash-deals",
+      "title": "Flash Deals",
+      "id": "gid://shopify/Collection/521657024817"
+    },
+    {
+      "handle": "lightning-deals",
+      "title": "Lightning Deals",
+      "id": "gid://shopify/Collection/521722265905"
+    },
+    {
+      "handle": "ducks",
+      "title": "WHAT THE DUCKS",
+      "id": "gid://shopify/Collection/522044473649"
+    },
+    {
+      "handle": "birds",
+      "title": "BIRDS",
+      "id": "gid://shopify/Collection/522044735793"
+    },
+    {
+      "handle": "jai-ganesha",
+      "title": "JAI GANESHA",
+      "id": "gid://shopify/Collection/522044834097"
+    },
+    {
+      "handle": "animals",
+      "title": "ANIMALS",
+      "id": "gid://shopify/Collection/522044899633"
+    },
+    {
+      "handle": "buy-2-get-1-free",
+      "title": "Buy 2 Get 1 Free",
+      "id": "gid://shopify/Collection/522926162225"
+    },
+    {
+      "handle": "products-under-1000",
+      "title": "Products under 1000",
+      "id": "gid://shopify/Collection/523849924913"
+    },
+    {
+      "handle": "products-under-2000",
+      "title": "Products under 2000",
+      "id": "gid://shopify/Collection/523850645809"
+    },
+    {
+      "handle": "products-under-3000",
+      "title": "Products under 3000",
+      "id": "gid://shopify/Collection/523850678577"
+    },
+    {
+      "handle": "products-under-4000",
+      "title": "Products under 4000",
+      "id": "gid://shopify/Collection/523850809649"
+    },
+    {
+      "handle": "products-under-5000",
+      "title": "Products under 5000",
+      "id": "gid://shopify/Collection/523851039025"
+    },
+    {
+      "handle": "products-under-6000",
+      "title": "Products under 6000",
+      "id": "gid://shopify/Collection/523851071793"
+    },
+    {
+      "handle": "products-under-7000",
+      "title": "Products under 7000",
+      "id": "gid://shopify/Collection/523851104561"
+    },
+    {
+      "handle": "products-under-8000",
+      "title": "Products under 8000",
+      "id": "gid://shopify/Collection/523851170097"
+    },
+    {
+      "handle": "products-under-9000",
+      "title": "Products under 9000",
+      "id": "gid://shopify/Collection/523851235633"
+    },
+    {
+      "handle": "products-under-10000",
+      "title": "Products under 10000",
+      "id": "gid://shopify/Collection/523851301169"
+    },
+    {
+      "handle": "featured-collection-copy",
+      "title": "Xmas Collection",
+      "id": "gid://shopify/Collection/523853627697"
+    },
+    {
+      "handle": "clearance-sale-online-2026",
+      "title": "TimberKala Clearance Sale Online 2026",
+      "id": "gid://shopify/Collection/523897635121"
+    },
+    {
+      "handle": "animal-figurines-online",
+      "title": "Animal figurines",
+      "id": "gid://shopify/Collection/524404785457"
+    },
+    {
+      "handle": "timberkala-rustic-rounds-vintage-table-decor-online",
+      "title": "Timberkala Rustic Rounds Vintage Table Decor Online",
+      "id": "gid://shopify/Collection/524655231281"
+    },
+    {
+      "handle": "republic-day-sale",
+      "title": "Republic day sale",
+      "id": "gid://shopify/Collection/525871481137"
+    },
+    {
+      "handle": "fash-10",
+      "title": "Flash 10",
+      "id": "gid://shopify/Collection/525913325873"
+    },
+    {
+      "handle": "buddha-glass-on-wood",
+      "title": "Buddha & Glass on wood",
+      "id": "gid://shopify/Collection/526326759729"
+    },
+    {
+      "handle": "special-sale",
+      "title": "Special Sale",
+      "id": "gid://shopify/Collection/526389477681"
+    },
+    {
+      "handle": "timberkala-zebra-collection",
+      "title": "Timberkala Zebra Collection",
+      "id": "gid://shopify/Collection/527136096561"
+    },
+    {
+      "handle": "table-decor-items",
+      "title": "Table Decor Items",
+      "id": "gid://shopify/Collection/527470494001"
+    },
+    {
+      "handle": "wall-decor",
+      "title": "Wall Decor",
+      "id": "gid://shopify/Collection/527482388785"
+    },
+    {
+      "handle": "hanging-decor",
+      "title": "Hanging Decor",
+      "id": "gid://shopify/Collection/527482421553"
+    },
+    {
+      "handle": "exclusive-pieces",
+      "title": "Exclusive Pieces",
+      "id": "gid://shopify/Collection/527529607473"
+    },
+    {
+      "handle": "anniversary-gifts",
+      "title": "Anniversary Gifts",
+      "id": "gid://shopify/Collection/527530230065"
+    },
+    {
+      "handle": "wedding-gifts",
+      "title": "Wedding Gifts",
+      "id": "gid://shopify/Collection/527530426673"
+    },
+    {
+      "handle": "wind-chimes-outdoor",
+      "title": "Wind Chimes Outdoor",
+      "id": "gid://shopify/Collection/527662416177"
+    },
+    {
+      "handle": "wedding-gifts-1",
+      "title": "Wedding Gifts",
+      "id": "gid://shopify/Collection/527662612785"
+    },
+    {
+      "handle": "housewarming-gifts",
+      "title": "Housewarming Gifts",
+      "id": "gid://shopify/Collection/527662678321"
+    },
+    {
+      "handle": "farewell-gifts",
+      "title": "Farewell Gifts",
+      "id": "gid://shopify/Collection/527662711089"
+    },
+    {
+      "handle": "birthday-gifts",
+      "title": "Birthday Gifts",
+      "id": "gid://shopify/Collection/527662842161"
+    },
+    {
+      "handle": "house-party-gifts",
+      "title": "House Party Gifts",
+      "id": "gid://shopify/Collection/527662940465"
+    },
+    {
+      "handle": "christmas-gifts",
+      "title": "Christmas Gifts",
+      "id": "gid://shopify/Collection/527662973233"
+    },
+    {
+      "handle": "new-year-gifts-for-corporates",
+      "title": "New Year Gifts For Corporates",
+      "id": "gid://shopify/Collection/527684632881"
+    },
+    {
+      "handle": "christmas-gifts-1",
+      "title": "Christmas Gifts",
+      "id": "gid://shopify/Collection/527684862257"
+    },
+    {
+      "handle": "diwali-gifts",
+      "title": "Diwali Gifts",
+      "id": "gid://shopify/Collection/527685058865"
+    },
+    {
+      "handle": "valentine-s-day-gifts",
+      "title": "Valentine\u2019s Day Gifts",
+      "id": "gid://shopify/Collection/527685124401"
+    },
+    {
+      "handle": "gifts-for-wife",
+      "title": "Gifts for Wife",
+      "id": "gid://shopify/Collection/527685714225"
+    },
+    {
+      "handle": "gifts-for-husband",
+      "title": "Gifts for Husband",
+      "id": "gid://shopify/Collection/527687188785"
+    },
+    {
+      "handle": "gifts-for-sister",
+      "title": "Gifts for Sister",
+      "id": "gid://shopify/Collection/527687287089"
+    },
+    {
+      "handle": "gifts-for-brother",
+      "title": "Gifts for Brother",
+      "id": "gid://shopify/Collection/527687483697"
+    },
+    {
+      "handle": "gifts-for-friends",
+      "title": "Gifts for Friends",
+      "id": "gid://shopify/Collection/527687680305"
+    },
+    {
+      "handle": "gifts-for-mother",
+      "title": "Gifts for Mother",
+      "id": "gid://shopify/Collection/527687844145"
+    },
+    {
+      "handle": "gifts-for-father",
+      "title": "Gifts for Father",
+      "id": "gid://shopify/Collection/527687975217"
+    },
+    {
+      "handle": "gifts-for-girlfriend",
+      "title": "Gifts for Girlfriend",
+      "id": "gid://shopify/Collection/527688139057"
+    },
+    {
+      "handle": "new-year-gifts-for-family",
+      "title": "New Year Gifts For Family",
+      "id": "gid://shopify/Collection/527688204593"
+    },
+    {
+      "handle": "new-year-gifts-for-her",
+      "title": "New Year Gifts For Her",
+      "id": "gid://shopify/Collection/527688237361"
+    },
+    {
+      "handle": "new-year-gifts-for-him",
+      "title": "New Year Gifts For Him",
+      "id": "gid://shopify/Collection/527688433969"
+    },
+    {
+      "handle": "valentines-day-gifts-for-boyfriend",
+      "title": "Valentine's Day Gifts For Boyfriend",
+      "id": "gid://shopify/Collection/527688499505"
+    },
+    {
+      "handle": "valentines-day-gifts-for-friends",
+      "title": "Valentine's Day Gifts For Friends",
+      "id": "gid://shopify/Collection/527688597809"
+    },
+    {
+      "handle": "valentines-day-gifts-for-girlfriend",
+      "title": "Valentine's Day Gifts For Girlfriend",
+      "id": "gid://shopify/Collection/527688696113"
+    },
+    {
+      "handle": "valentines-day-gifts-for-husband",
+      "title": "Valentine's Day Gifts For Husband",
+      "id": "gid://shopify/Collection/527688761649"
+    },
+    {
+      "handle": "valentines-day-gifts-for-wife",
+      "title": "Valentine's Day Gifts For Wife",
+      "id": "gid://shopify/Collection/527688859953"
+    },
+    {
+      "handle": "humming-bird-timberkala",
+      "title": "Humming Bird Timberkala",
+      "id": "gid://shopify/Collection/527721824561"
+    },
+    {
+      "handle": "last-day-sale",
+      "title": "Last day sale",
+      "id": "gid://shopify/Collection/530410996017"
+    },
+    {
+      "handle": "ganesha",
+      "title": "GANESHA",
+      "id": "gid://shopify/Collection/532784316721"
+    },
+    {
+      "handle": "glass-on-wood-1",
+      "title": "glass on wood",
+      "id": "gid://shopify/Collection/537539346737"
+    },
+    {
+      "handle": "birds-1",
+      "title": "BIRDS",
+      "id": "gid://shopify/Collection/537539576113"
+    },
+    {
+      "handle": "timber\u0915\u0932\u093e-songs-of-the-wind",
+      "title": "TIMBER\u0915\u0932\u093e \u2014 Songs of the Wind",
+      "id": "gid://shopify/Collection/537540133169"
+    },
+    {
+      "handle": "timber\u0915\u0932\u093e-the-gentle-wild",
+      "title": "TIMBER\u0915\u0932\u093e \u2014 The Gentle Wild",
+      "id": "gid://shopify/Collection/537540329777"
+    },
+    {
+      "handle": "combo-collection",
+      "title": "BUY THE LOOK",
+      "id": "gid://shopify/Collection/537841303857"
+    },
+    {
+      "handle": "animal-figurines-1",
+      "title": "ANIMAL FIGURINES \ud83e\udd92",
+      "id": "gid://shopify/Collection/538558136625"
+    },
+    {
+      "handle": "bird-figurines-1",
+      "title": "BIRD FIGURINES \ud83e\udda9",
+      "id": "gid://shopify/Collection/538559578417"
+    },
+    {
+      "handle": "festive-collection",
+      "title": "FESTIVE COLLECTION \ud83e\ude94",
+      "id": "gid://shopify/Collection/538659684657"
+    },
+    {
+      "handle": "pre-booking",
+      "title": "PRE BOOKING",
+      "id": "gid://shopify/Collection/541222797617"
+    },
+    {
+      "handle": "\ud83c\udf3f-wall-accents",
+      "title": "\ud83c\udf3f Wall Accents",
+      "id": "gid://shopify/Collection/543944737073"
+    },
+    {
+      "handle": "\ud83c\udf3f-centre-table-decor",
+      "title": "\ud83c\udf3f Centre Table D\u00e9cor",
+      "id": "gid://shopify/Collection/543944802609"
+    },
+    {
+      "handle": "\ud83c\udf3f-dining-table-decor",
+      "title": "\ud83c\udf3f Dining Table D\u00e9cor",
+      "id": "gid://shopify/Collection/543944835377"
+    },
+    {
+      "handle": "\ud83c\udf3f-console-entryway-decor",
+      "title": "\ud83c\udf3f Console & Entryway D\u00e9cor",
+      "id": "gid://shopify/Collection/543944868145"
+    },
+    {
+      "handle": "\ud83c\udf3f-floor-corner-decor",
+      "title": "\ud83c\udf3f Floor & Corner D\u00e9cor",
+      "id": "gid://shopify/Collection/543944900913"
+    },
+    {
+      "handle": "\ud83c\udf3f-balcony-verandah-decor",
+      "title": "\ud83c\udf3f Balcony & Verandah D\u00e9cor",
+      "id": "gid://shopify/Collection/543944933681"
+    },
+    {
+      "handle": "\ud83c\udf3f-shelf-bookshelf-decor",
+      "title": "\ud83c\udf3f Shelf & Bookshelf D\u00e9cor",
+      "id": "gid://shopify/Collection/543944966449"
+    },
+    {
+      "handle": "\ud83c\udf3f-wall-plates-art-masks",
+      "title": "\ud83c\udf3f Wall Plates, Art & Masks",
+      "id": "gid://shopify/Collection/543944999217"
+    },
+    {
+      "handle": "\ud83c\udf3f-bowls-vases-table-accents",
+      "title": "\ud83c\udf3f Bowls, Vases & Table Accents",
+      "id": "gid://shopify/Collection/543945031985"
+    },
+    {
+      "handle": "\ud83c\udf3f-candles-lanterns-candle-sets",
+      "title": "\ud83c\udf3f Candles, Lanterns & Candle Sets",
+      "id": "gid://shopify/Collection/543945064753"
+    },
+    {
+      "handle": "\ud83c\udf3f-animal-bird-figurines",
+      "title": "\ud83c\udf3f Animal & Bird Figurines",
+      "id": "gid://shopify/Collection/543945097521"
+    },
+    {
+      "handle": "\ud83c\udf3f-wind-chimes-hangings",
+      "title": "\ud83c\udf3f Wind Chimes & Hangings",
+      "id": "gid://shopify/Collection/543945130289"
+    },
+    {
+      "handle": "\ud83c\udf3f-furniture-storage-accessories",
+      "title": "\ud83c\udf3f Furniture, Storage & Accessories",
+      "id": "gid://shopify/Collection/543945163057"
+    },
+    {
+      "handle": "\ud83c\udf3f-glass-on-wood",
+      "title": "\ud83c\udf3f Glass on Wood",
+      "id": "gid://shopify/Collection/543945195825"
+    },
+    {
+      "handle": "\ud83c\udf3f-swagger-ducks",
+      "title": "\ud83c\udf3f Swagger Ducks",
+      "id": "gid://shopify/Collection/543945228593"
+    },
+    {
+      "handle": "\ud83c\udf3f-buddha-ganesha",
+      "title": "\ud83c\udf3f Buddha & Ganesha",
+      "id": "gid://shopify/Collection/543945261361"
+    },
+    {
+      "handle": "\ud83c\udf3f-hummingbirds-woodland-birds",
+      "title": "\ud83c\udf3f Hummingbirds & Woodland Birds",
+      "id": "gid://shopify/Collection/543945294129"
+    },
+    {
+      "handle": "\ud83c\udf3f-mini-masterpieces",
+      "title": "\ud83c\udf3f Mini Masterpieces",
+      "id": "gid://shopify/Collection/543945326897"
+    },
+    {
+      "handle": "\ud83c\udf3f-new-arrivals",
+      "title": "\ud83c\udf3f New Arrivals",
+      "id": "gid://shopify/Collection/543945359665"
+    },
+    {
+      "handle": "\ud83c\udf3f-desk-decor",
+      "title": "\ud83c\udf3f Desk D\u00e9cor",
+      "id": "gid://shopify/Collection/543945392433"
+    },
+    {
+      "handle": "\ud83c\udf3f-bookshelf-study-decor",
+      "title": "\ud83c\udf3f Bookshelf & Study D\u00e9cor",
+      "id": "gid://shopify/Collection/543945425201"
+    },
+    {
+      "handle": "\ud83c\udf3f-reception-office-console-decor",
+      "title": "\ud83c\udf3f Reception & Office Console D\u00e9cor",
+      "id": "gid://shopify/Collection/543945457969"
+    },
+    {
+      "handle": "\ud83c\udf3f-housewarming-gifts",
+      "title": "\ud83c\udf3f Housewarming Gifts",
+      "id": "gid://shopify/Collection/543945490737"
+    },
+    {
+      "handle": "\ud83c\udf3f-host-dinner-party-gifts",
+      "title": "\ud83c\udf3f Host & Dinner Party Gifts",
+      "id": "gid://shopify/Collection/543945523505"
+    },
+    {
+      "handle": "\ud83c\udf3f-wedding-anniversary-gifts",
+      "title": "\ud83c\udf3f Wedding & Anniversary Gifts",
+      "id": "gid://shopify/Collection/543945556273"
+    },
+    {
+      "handle": "\ud83c\udf3f-birthday-hobby-gifts",
+      "title": "\ud83c\udf3f Birthday & Hobby Gifts",
+      "id": "gid://shopify/Collection/543945589041"
+    },
+    {
+      "handle": "\ud83c\udf3f-farewell-colleague-gifts",
+      "title": "\ud83c\udf3f Farewell & Colleague Gifts",
+      "id": "gid://shopify/Collection/543945621809"
+    },
+    {
+      "handle": "\ud83c\udf3f-festive-gifts",
+      "title": "\ud83c\udf3f Festive Gifts",
+      "id": "gid://shopify/Collection/543945654577"
+    },
+    {
+      "handle": "\ud83c\udf3f-corporate-bulk-gift-ideas",
+      "title": "\ud83c\udf3f Corporate & Bulk Gift Ideas",
+      "id": "gid://shopify/Collection/543945687345"
+    },
+    {
+      "handle": "\ud83c\udf3f-gifts-under-3-000",
+      "title": "\ud83c\udf3f Gifts Under \u20b93,000",
+      "id": "gid://shopify/Collection/543945752881"
+    },
+    {
+      "handle": "\ud83c\udf3f-gifts-under-5-000",
+      "title": "\ud83c\udf3f Gifts Under \u20b95,000",
+      "id": "gid://shopify/Collection/543945785649"
+    },
+    {
+      "handle": "\ud83c\udf3f-console-entryway-sets",
+      "title": "\ud83c\udf3f Console & Entryway Sets",
+      "id": "gid://shopify/Collection/543945818417"
+    },
+    {
+      "handle": "\ud83c\udf3f-table-shelf-sets",
+      "title": "\ud83c\udf3f Table & Shelf Sets",
+      "id": "gid://shopify/Collection/543945851185"
+    },
+    {
+      "handle": "\ud83c\udf3f-corner-balcony-wall-sets",
+      "title": "\ud83c\udf3f Corner, Balcony & Wall Sets",
+      "id": "gid://shopify/Collection/543945883953"
+    },
+    {
+      "handle": "\ud83c\udf3f-coastal-marine-sculptures",
+      "title": "\ud83c\udf3f Coastal & Marine Sculptures",
+      "id": "gid://shopify/Collection/543945916721"
+    },
+    {
+      "handle": "\ud83c\udf3f-festive-styling-gift-add-ons",
+      "title": "\ud83c\udf3f Festive Styling & Gift Add-ons",
+      "id": "gid://shopify/Collection/543945949489"
+    },
+    {
+      "handle": "\ud83c\udf3f-characters-collectibles",
+      "title": "\ud83c\udf3f Characters & Collectibles",
+      "id": "gid://shopify/Collection/543945982257"
+    }
+  ],
+  "products": [
+    {
+      "handle": "timber-kala-s-giraffe-tall-tracks",
+      "title": "TIMBER KALA\u2019S GIRAFFE TALLER TRACKS",
+      "id": "gid://shopify/Product/10165979480369"
+    },
+    {
+      "handle": "timber-kala-s-grasswood-fusion-for-decor",
+      "title": "TIMBER KALA\u2019S LARGE GRASSWOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10165984264497"
+    },
+    {
+      "handle": "untitled-feb3_19-24",
+      "title": "TIMBER KALA'S SMALL WOODEN SHEEP FOR DECOR",
+      "id": "gid://shopify/Product/10167767335217"
+    },
+    {
+      "handle": "timber-kalas-ganesha-s-echo-for-decor",
+      "title": "TIMBER KALA'S GANESHA\u2019S ECHO MEDIUM FOR DECOR",
+      "id": "gid://shopify/Product/10167771038001"
+    },
+    {
+      "handle": "timber-kalas-ganesha-s-elephant-small-shell-echo-for-decor-copy",
+      "title": "TIMBER KALA'S GANESHA\u2019S  SMALL ECHO FOR DECOR",
+      "id": "gid://shopify/Product/10167778050353"
+    },
+    {
+      "handle": "timberkalas-giraffe-spring",
+      "title": "TIMBERKALA'S WOBBLY GIRAFFE FOR DECOR",
+      "id": "gid://shopify/Product/10189879804209"
+    },
+    {
+      "handle": "timberkalas-camel-spring",
+      "title": "TIMBERKALA'S WOBBLY CAMEL FOR DECOR",
+      "id": "gid://shopify/Product/10189880885553"
+    },
+    {
+      "handle": "timberkalas-dhyana-buddha-face",
+      "title": "TIMBER KALA'S DHYANA BUDDHA FACE for Decor",
+      "id": "gid://shopify/Product/10189882392881"
+    },
+    {
+      "handle": "timberkalas-samsara-buddha-face-for-decor",
+      "title": "TIMBER KALA'S SAMSARA BUDDHA FACE for Decor",
+      "id": "gid://shopify/Product/10189883769137"
+    },
+    {
+      "handle": "timber-kalas-beaded-bliss-for-decor",
+      "title": "TIMBER KALA'S BEADED BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10189884621105"
+    },
+    {
+      "handle": "timber-kalas-swagger-duck-for-decor",
+      "title": "TIMBER KALA'S MEDIUM SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10189888848177"
+    },
+    {
+      "handle": "timber-kala-s-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S CELESTIAL FISH STEEL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10189910704433"
+    },
+    {
+      "handle": "timber-kala-s-owl-big-with-owlets-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S OWL BIG WITH OWLETS CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190038434097"
+    },
+    {
+      "handle": "timber-kala-s-owls-3-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S OWLS 3 CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190039515441"
+    },
+    {
+      "handle": "timber-kala-s-owls-single-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S OWLS SINGLE CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190039712049"
+    },
+    {
+      "handle": "timber-kala-s-pelican-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S PELICAN CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190041088305"
+    },
+    {
+      "handle": "timber-kala-s-elephant-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S ELEPHANT CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190041383217"
+    },
+    {
+      "handle": "timber-kala-s-fish-celestial-chimes-for-outdoors",
+      "title": "TIMBER KALA\u2019S FISH CELESTIAL CHIMES FOR OUTDOORS",
+      "id": "gid://shopify/Product/10190041514289"
+    },
+    {
+      "handle": "timber-kalas-yin-yan-accent-for-decor",
+      "title": "TIMBER KALA'S YIN YAN ACCENT FOR DECOR -SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190042923313"
+    },
+    {
+      "handle": "timber-kalas-butterfly-timber-wings-for-decor",
+      "title": "TIMBER KALA'S SET OF 4 BUTTERFLY TIMBER WINGS FOR DECOR",
+      "id": "gid://shopify/Product/10190044594481"
+    },
+    {
+      "handle": "timber-kalas-wall-trays-mandala-bamboo-nature-s-mandala-for-decor",
+      "title": "TIMBER KALA'S NATURE\u2019S MANDALA FOR DECOR - SET OF 5 PCS",
+      "id": "gid://shopify/Product/10190047084849"
+    },
+    {
+      "handle": "timber-kalas-trunk-table-for-decor",
+      "title": "TIMBER KALA'S TRUNK TABLE FOR DECOR",
+      "id": "gid://shopify/Product/10190049378609"
+    },
+    {
+      "handle": "timber-kalas-mariners-bar-for-decor-1",
+      "title": "TIMBER KALA'S BOAT WITH WINE RACK MARINERS BAR FOR DECOR",
+      "id": "gid://shopify/Product/10190050951473"
+    },
+    {
+      "handle": "timber-kalas-pyramid-drawers-for-decor",
+      "title": "TIMBER KALA'S PYRAMID DRAWERS FOR DECOR",
+      "id": "gid://shopify/Product/10190052032817"
+    },
+    {
+      "handle": "timber-kalas-mariner-s-rack-for-decor",
+      "title": "TIMBER KALA'S MARINER\u2019S RACK SET OF 3 FOR DECOR",
+      "id": "gid://shopify/Product/10190052524337"
+    },
+    {
+      "handle": "timber-kalas-wooden-twist-for-decor",
+      "title": "TIMBER KALA'S WOODEN  TWIST FOR DECOR",
+      "id": "gid://shopify/Product/10190052589873"
+    },
+    {
+      "handle": "timber-kala-s-rustic-rounds-bamboo-design-for-decor",
+      "title": "TIMBER KALA\u2019S RUSTIC ROUNDS BAMBOO DESIGN FOR DECOR",
+      "id": "gid://shopify/Product/10190053572913"
+    },
+    {
+      "handle": "timber-kala-s-rustic-rounds-donut-design-for-decor",
+      "title": "TIMBER KALA\u2019S RUSTIC ROUNDS DONUT DESIGN FOR DECOR",
+      "id": "gid://shopify/Product/10190054031665"
+    },
+    {
+      "handle": "timber-kalas-mukha-buddha-for-decor-1",
+      "title": "TIMBER KALA'S MUKHA BUDDHA FOR DECOR",
+      "id": "gid://shopify/Product/10190055604529"
+    },
+    {
+      "handle": "timber-kalas-wooden-anjali-for-decor",
+      "title": "TIMBER KALA'S WOODEN ANJALI FOR DECOR",
+      "id": "gid://shopify/Product/10190055735601"
+    },
+    {
+      "handle": "timber-kalas-school-of-fish-fish-pomfret-for-decor",
+      "title": "TIMBER KALA'S SCHOOL OF FISH - FISH POMFRET FOR DECOR",
+      "id": "gid://shopify/Product/10190056980785"
+    },
+    {
+      "handle": "timber-kalas-school-of-fish-fish-long-for-decor",
+      "title": "TIMBER KALA'S SCHOOL OF FISH LONG FOR DECOR",
+      "id": "gid://shopify/Product/10190057374001"
+    },
+    {
+      "handle": "timber-kalas-school-of-fish-fish-for-decor",
+      "title": "TIMBER KALA'S SCHOOL OF FISH  FOR DECOR",
+      "id": "gid://shopify/Product/10190057439537"
+    },
+    {
+      "handle": "timber-kalas-flock-of-birds",
+      "title": "TIMBER KALA'S FLOCK OF BIRDS",
+      "id": "gid://shopify/Product/10190058684721"
+    },
+    {
+      "handle": "timber-kalas-flock-of-birds-bird",
+      "title": "TIMBER KALA'S FLOCK OF BIRDS",
+      "id": "gid://shopify/Product/10190058914097"
+    },
+    {
+      "handle": "timber-kalas-nest-of-turtles",
+      "title": "TIMBER KALA'S NEST OF TURTLES",
+      "id": "gid://shopify/Product/10190059405617"
+    },
+    {
+      "handle": "timber-kala-s-bull-face-horn-of-strength-for-decor",
+      "title": "TIMBER KALA\u2019S BULL FACE HORN OF STRENGTH FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190063403313"
+    },
+    {
+      "handle": "timber-kala-s-wings-set-of-three-wooden-wings-for-decor",
+      "title": "TIMBER KALA\u2019S WINGS SET OF THREE WOODEN WINGS FOR DECOR",
+      "id": "gid://shopify/Product/10190064222513"
+    },
+    {
+      "handle": "timber-kalas-seahorse-for-decor",
+      "title": "TIMBER KALA'S SEAHORSE FOR DECOR",
+      "id": "gid://shopify/Product/10190065008945"
+    },
+    {
+      "handle": "timber-kalas-timber-kittens-for-decor",
+      "title": "TIMBER KALA'S TIMBER KITTENS FOR DECOR - SET OF 3PCS",
+      "id": "gid://shopify/Product/10190065860913"
+    },
+    {
+      "handle": "timber-kalas-pink-flamingo-fusion-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S PINK FLAMINGO FUSION FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190067663153"
+    },
+    {
+      "handle": "timber-kala-s-zebra-herd-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA\u2019S ZEBRA HERD FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190069334321"
+    },
+    {
+      "handle": "timber-kalas-resting-zebra-herd-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S RESTING ZEBRA HERD FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190070087985"
+    },
+    {
+      "handle": "timber-kalas-camel-caravan-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S CAMEL CARAVAN FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190071136561"
+    },
+    {
+      "handle": "timber-kala-s-camel-caravan-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA\u2019S CAMEL CARAVAN FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10190073069873"
+    },
+    {
+      "handle": "timber-kala-s-giraffe-tall-tracks-for-decor",
+      "title": "TIMBER KALA\u2019S GIRAFFE TALL TRACKS FOR DECOR",
+      "id": "gid://shopify/Product/10190073168177"
+    },
+    {
+      "handle": "timber-kala-s-heart-hanging-breezy-beads-for-decor",
+      "title": "TIMBER KALA\u2019S HEART BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191392047409"
+    },
+    {
+      "handle": "timber-kala-s-heart-hanging-breezy-beads-for-decor-copy",
+      "title": "TIMBER KALA\u2019S STAR BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191392244017"
+    },
+    {
+      "handle": "timber-kala-s-star-breezy-beads-for-decor-copy",
+      "title": "TIMBER KALA\u2019S FISH BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191392768305"
+    },
+    {
+      "handle": "timber-kala-s-bird-big-breezy-beads-for-decor",
+      "title": "TIMBER KALA\u2019S BIG BIRD BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191393947953"
+    },
+    {
+      "handle": "timber-kala-s-small-fish-breezy-beads-for-decor",
+      "title": "TIMBER KALA\u2019S SMALL FISH BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191394144561"
+    },
+    {
+      "handle": "timber-kala-s-sea-hanging-breezy-beads-for-decor",
+      "title": "TIMBER KALA\u2019S SEA  BREEZY BEADS FOR DECOR",
+      "id": "gid://shopify/Product/10191394767153"
+    },
+    {
+      "handle": "timber-kalas-medium-wooden-sheep-for-decor",
+      "title": "TIMBER KALA'S MEDIUM WOODEN SHEEP FOR DECOR",
+      "id": "gid://shopify/Product/10191396569393"
+    },
+    {
+      "handle": "timber-kalas-diamond-bamboo-bliss-for-decor",
+      "title": "TIMBER KALA'S DIAMOND BAMBOO BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10191399452977"
+    },
+    {
+      "handle": "timber-kalas-flower-bamboo-bliss-for-decor",
+      "title": "TIMBER KALA'S FLOWER BAMBOO BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10191399846193"
+    },
+    {
+      "handle": "timber-kalas-flower-inside-bamboo-bliss-for-decor",
+      "title": "TIMBER KALA'S FLOWER INSIDE BAMBOO BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10191400894769"
+    },
+    {
+      "handle": "timber-kalas-star-inside-bamboo-bliss-for-decor",
+      "title": "TIMBER KALA'S STAR INSIDE BAMBOO BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10191401156913"
+    },
+    {
+      "handle": "timber-kala-s-medium-grasswood-fusion-for-decor",
+      "title": "TIMBER KALA\u2019S MEDIUM GRASSWOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10191404892465"
+    },
+    {
+      "handle": "timber-kalas-wooden-tree-of-life-for-decor",
+      "title": "TIMBER KALA'S WOODEN TREE OF LIFE FOR DECOR",
+      "id": "gid://shopify/Product/10191405842737"
+    },
+    {
+      "handle": "timber-kalas-wooden-tree-of-life-for-decor-1",
+      "title": "TIMBER KALA'S WOODEN TREE OF LIFE FOR DECOR",
+      "id": "gid://shopify/Product/10191406891313"
+    },
+    {
+      "handle": "timber-kalas-zebra-bookends-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S ZEBRA BOOKENDS FOR DECOR",
+      "id": "gid://shopify/Product/10191490810161"
+    },
+    {
+      "handle": "timber-kalas-cat-bookends-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S CAT BOOKENDS FOR DECOR",
+      "id": "gid://shopify/Product/10191491006769"
+    },
+    {
+      "handle": "timber-kalas-owl-bookends-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA'S OWL BOOKENDS FOR DECOR",
+      "id": "gid://shopify/Product/10191491596593"
+    },
+    {
+      "handle": "timber-kalas-3-glass-triangle-woodfire-for-decor",
+      "title": "TIMBER KALA'S 3 GLASS TRIANGLE WOODFIRE FOR DECOR",
+      "id": "gid://shopify/Product/10191495037233"
+    },
+    {
+      "handle": "timber-kalas-3-glass-straight-woodfire-for-decor",
+      "title": "TIMBER KALA'S 3 GLASS STRAIGHT WOODFIRE FOR DECOR",
+      "id": "gid://shopify/Product/10191495266609"
+    },
+    {
+      "handle": "timber-kalas-2-glass-woodfire-for-decor",
+      "title": "TIMBER KALA'S  2 GLASS WOODFIRE FOR DECOR",
+      "id": "gid://shopify/Product/10191495725361"
+    },
+    {
+      "handle": "timber-kalas-glass-roots-for-decor",
+      "title": "TIMBER KALA'S STICK GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10191496315185"
+    },
+    {
+      "handle": "timber-kalas-flower-vase-flower-glass-roots-for-decor",
+      "title": "TIMBER KALA'S FLOWER VASE FLOWER GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10191497920817"
+    },
+    {
+      "handle": "timber-kalas-valley-vase-v-glass-roots-for-decor",
+      "title": "TIMBER KALA'S VALLEY VASE V GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10191499460913"
+    },
+    {
+      "handle": "timber-kalas-valley-curve-glass-roots-for-decor",
+      "title": "TIMBER KALA'S SMALL VALLEY CURVE GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10191500968241"
+    },
+    {
+      "handle": "timber-kalas-blue-line-glass-roots-for-decor",
+      "title": "TIMBER KALA'S BLUE LINE GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10191501885745"
+    },
+    {
+      "handle": "timber-kalas-candle-trunk-table-for-decor",
+      "title": "TIMBER KALA'S LOG LANTERN FOR DECOR",
+      "id": "gid://shopify/Product/10193685381425"
+    },
+    {
+      "handle": "timber-kalas-school-of-fish-fish-blue-stripes-fish-for-decor",
+      "title": "TIMBER KALA'S SCHOOL OF FISH  BLUE STRIPES  FOR DECOR",
+      "id": "gid://shopify/Product/10194492883249"
+    },
+    {
+      "handle": "timber-kalas-school-of-fish-fish-blue-stripes-40-cm-fish-for-decor",
+      "title": "TIMBER KALA'S SCHOOL OF BLUE STRIPES FISH FOR DECOR",
+      "id": "gid://shopify/Product/10194499502385"
+    },
+    {
+      "handle": "timber-kalas-fish-kids-room-school-of-fish-fish-for-decor",
+      "title": "TIMBER KALA'S FISH KIDS ROOM SCHOOL OF FISH FOR DECOR",
+      "id": "gid://shopify/Product/10194501402929"
+    },
+    {
+      "handle": "timber-kalas-medium-valley-curve-glass-roots-for-decor",
+      "title": "TIMBER KALA'S MEDIUM VALLEY CURVE GLASS ROOTS FOR DECOR",
+      "id": "gid://shopify/Product/10194516082993"
+    },
+    {
+      "handle": "timber-kala-s-mask-giraffe-spotted-splendor-for-decor-set-of-3-pcs",
+      "title": "TIMBER KALA\u2019S MASK ZEBRA STRIPED SPLENDOR FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10194578899249"
+    },
+    {
+      "handle": "timber-kala-s-mask-giraffe-spotted-splendor-for-decor-set-of-3-pcs-1",
+      "title": "TIMBER KALA\u2019S MASK GIRAFFE SPOTTED SPLENDOR FOR DECOR - SET OF 3 PC'S",
+      "id": "gid://shopify/Product/10194586534193"
+    },
+    {
+      "handle": "timber-kalas-medium-swagger-duck-for-decor-copy",
+      "title": "TIMBER KALA'S LARGE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10194601115953"
+    },
+    {
+      "handle": "timber-kala-s-rustic-rounds-donut-design-for-decor-1",
+      "title": "TIMBER KALA\u2019S RUSTIC ROUNDS DONUT DESIGN FOR DECOR",
+      "id": "gid://shopify/Product/10195218661681"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-earth-bowl-with-handle-for-decor-1",
+      "title": "TIMBER KALA'S HANDCRAFTED EARTH BOWL WITH HANDLE FOR DECOR",
+      "id": "gid://shopify/Product/10195394101553"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-earth-bowl-with-handle-for-decor-2",
+      "title": "TIMBER KALA'S HANDCRAFTED EARTH BOWL WITH HANDLE FOR DECOR",
+      "id": "gid://shopify/Product/10195395412273"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-earth-bowl-with-handle-for-decor-3",
+      "title": "TIMBER KALA'S HANDCRAFTED EARTH BOWL WITH HANDLE FOR DECOR",
+      "id": "gid://shopify/Product/10195396100401"
+    },
+    {
+      "handle": "timber-kalas-fish-white-face-tail-school-of-fish-for-decor",
+      "title": "TIMBER KALA'S FISH WHITE FACE TAIL SCHOOL OF FISH  FOR DECOR",
+      "id": "gid://shopify/Product/10198963487025"
+    },
+    {
+      "handle": "timber-kalas-desk-bird-for-decor",
+      "title": "TIMBER KALA'S DESK BIRD FOR DECOR",
+      "id": "gid://shopify/Product/10292269416753"
+    },
+    {
+      "handle": "timber-kalas-seagull-hanging-for-decor",
+      "title": "TIMBER KALA'S SEAGULL HANGING FOR DECOR",
+      "id": "gid://shopify/Product/10367461687601"
+    },
+    {
+      "handle": "timber-kalas-pair-of-curtain-ties",
+      "title": "TIMBER KALA'S PAIR OF CURTAIN TIES",
+      "id": "gid://shopify/Product/10367613763889"
+    },
+    {
+      "handle": "timber-kalas-dreamcatcher-for-decor",
+      "title": "TIMBER KALA'S DREAMCATCHER FOR DECOR",
+      "id": "gid://shopify/Product/10367649087793"
+    },
+    {
+      "handle": "bird-house",
+      "title": "TIMBER KALA\u2019S  BIRD HOUSE FOR DECOR",
+      "id": "gid://shopify/Product/10376386117937"
+    },
+    {
+      "handle": "double-roof-wall-mounting-bird-house",
+      "title": "TIMBER KALA\u2019S DOUBLE ROOF WALL MOUNTING  BIRD HOUSE FOR DECOR",
+      "id": "gid://shopify/Product/10376391524657"
+    },
+    {
+      "handle": "bird-house-double-opening",
+      "title": "TIMBER KALA\u2019S DOUBLE ROOF BIRD HOUSE FOR DECOR",
+      "id": "gid://shopify/Product/10376391557425"
+    },
+    {
+      "handle": "timber-kalas-butterfly-timber-wings-for-decor-copy",
+      "title": "TIMBER KALA'S BUTTERFLY TIMBER WINGS FOR DECOR",
+      "id": "gid://shopify/Product/10378756784433"
+    },
+    {
+      "handle": "timber-kala-s-double-roof-bird-house-for-decor",
+      "title": "TIMBER KALA\u2019S DOUBLE SLOT BIRD HOUSE FOR DECOR",
+      "id": "gid://shopify/Product/10379416174897"
+    },
+    {
+      "handle": "timber-kalas-tassel-for-decor",
+      "title": "TIMBER KALA'S TASSEL FOR DECOR",
+      "id": "gid://shopify/Product/10380920226097"
+    },
+    {
+      "handle": "timber-kalas-shubh-mayur-for-decor",
+      "title": "TIMBER KALA'S SHUBH MAYUR FOR DECOR",
+      "id": "gid://shopify/Product/10380923502897"
+    },
+    {
+      "handle": "timber-kalas-wall-flamingo-for-decor",
+      "title": "TIMBER KALA'S WALL FLAMINGO FOR DECOR",
+      "id": "gid://shopify/Product/10380931170609"
+    },
+    {
+      "handle": "timber-kalas-set-of-three-auspicious-eyes",
+      "title": "TIMBER KALA'S SET OF THREE AUSPICIOUS EYES",
+      "id": "gid://shopify/Product/10380936249649"
+    },
+    {
+      "handle": "timber-kalas-laughing-buddha-for-decor",
+      "title": "TIMBER KALA'S LAUGHING BUDDHA FOR DECOR",
+      "id": "gid://shopify/Product/10380954632497"
+    },
+    {
+      "handle": "timber-kalas-samsara-buddha-with-base-for-decor",
+      "title": "TIMBER KALA'S SAMSARA BUDDHA WITH BASE FOR DECOR",
+      "id": "gid://shopify/Product/10380958564657"
+    },
+    {
+      "handle": "timber-kalas-owl-table-for-decor",
+      "title": "TIMBER KALA'S OWL TABLE FOR DECOR",
+      "id": "gid://shopify/Product/10382755987761"
+    },
+    {
+      "handle": "timber-kalas-pyramid-drawers-for-decor-copy",
+      "title": "TIMBERKALA\u2019S PYRAMID FOR DECOR",
+      "id": "gid://shopify/Product/10382757265713"
+    },
+    {
+      "handle": "timber-kalas-puppy-pal-for-decor",
+      "title": "TIMBER KALA'S PUPPY PAL FOR DECOR",
+      "id": "gid://shopify/Product/10408348057905"
+    },
+    {
+      "handle": "timber-kalas-shantanam-buddha",
+      "title": "TIMBER KALA'S SHANTANAM BUDDHA",
+      "id": "gid://shopify/Product/10408360542513"
+    },
+    {
+      "handle": "timber-kalas-carved-crown",
+      "title": "TIMBER KALA'S CARVED CROWN",
+      "id": "gid://shopify/Product/10408361492785"
+    },
+    {
+      "handle": "timber-kalas-orientalwhite-eye-bird-for-decor",
+      "title": "TIMBER KALA'S ORIENTALWHITE EYE BIRD FOR DECOR",
+      "id": "gid://shopify/Product/10408367489329"
+    },
+    {
+      "handle": "timber-kalas-rosalind-wheeler-for-decor",
+      "title": "TIMBER KALA'S ROSALIND WHEELER FOR DECOR",
+      "id": "gid://shopify/Product/10408367522097"
+    },
+    {
+      "handle": "timber-kalas-gold-finch-bird-for-decor",
+      "title": "TIMBER KALA'S GOLD FINCH BIRD FOR DECOR",
+      "id": "gid://shopify/Product/10408367685937"
+    },
+    {
+      "handle": "timber-kalas-tufted-titmouse-bird-for-decor",
+      "title": "TIMBER KALA'S TUFTED TITMOUSE BIRD FOR DECOR",
+      "id": "gid://shopify/Product/10408367751473"
+    },
+    {
+      "handle": "timber-kalas-tree-of-life-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S TREE OF LIFE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408368800049"
+    },
+    {
+      "handle": "timber-kalas-dancing-crane-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S DANCING CRANE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408373518641"
+    },
+    {
+      "handle": "timber-kalas-yin-yan-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S YIN YAN CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408373649713"
+    },
+    {
+      "handle": "timber-kalas-chinese-house-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S CHINESE HOUSE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408373715249"
+    },
+    {
+      "handle": "timber-kalas-bird-house-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S BIRD HOUSE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408373846321"
+    },
+    {
+      "handle": "timber-kalas-cottage-celestial-chimes-for-decor",
+      "title": "TIMBER KALA'S COTTAGE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10408373977393"
+    },
+    {
+      "handle": "timber-kalas-teeny-tall-track-for-decor",
+      "title": "TIMBER KALA'S TEENY TALL TRACK FOR DECOR",
+      "id": "gid://shopify/Product/10408374239537"
+    },
+    {
+      "handle": "timber-kalas-wooden-sparrow-for-decor",
+      "title": "TIMBER KALA'S  SINGLE WOODEN SPARROW FOR DECOR",
+      "id": "gid://shopify/Product/10408378040625"
+    },
+    {
+      "handle": "timber-kalas-wooden-fish-for-decor",
+      "title": "TIMBER KALA'S  SINGLE WOODEN FISH FOR DECOR",
+      "id": "gid://shopify/Product/10408379187505"
+    },
+    {
+      "handle": "timber-kalas-school-of-angel-fish-for-decor",
+      "title": "TIMBER KALA'S LONG SCHOOL OF ANGEL FISH FOR DECOR",
+      "id": "gid://shopify/Product/10410841702705"
+    },
+    {
+      "handle": "timber-kalas-pleated-pillar-for-candles",
+      "title": "TIMBER KALA'S PLEATED PILLAR FOR CANDLES",
+      "id": "gid://shopify/Product/10413172359473"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-heroes-for-decor-1",
+      "title": "TIMBER KALA'S SHAWN THE SHEEP HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10413186122033"
+    },
+    {
+      "handle": "timber-kalas-tipsy-duck-for-decor",
+      "title": "TIMBER KALA'S TIPSY DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10413188546865"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-treasure-jars-for-decor",
+      "title": "TIMBER KALA'S HANDCRAFTED TREASURE JARS FOR DECOR",
+      "id": "gid://shopify/Product/10413191954737"
+    },
+    {
+      "handle": "timber-kalas-handcrafted-pot-set-for-decor",
+      "title": "TIMBER KALA'S HANDCRAFTED POT SET FOR DECOR",
+      "id": "gid://shopify/Product/10413193462065"
+    },
+    {
+      "handle": "timber-kalas-driftwood-coastal-dwelling-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD COASTAL DWELLING FOR DECOR",
+      "id": "gid://shopify/Product/10413195886897"
+    },
+    {
+      "handle": "timber-kalas-driftwood-twin-dwellings-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD TWIN DWELLINGS FOR DECOR",
+      "id": "gid://shopify/Product/10413199687985"
+    },
+    {
+      "handle": "timber-kalas-driftwood-village-dwellings-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD VILLAGE DWELLINGS FOR DECOR",
+      "id": "gid://shopify/Product/10413207847217"
+    },
+    {
+      "handle": "timber-kalas-driftwood-wooden-house-with-roof-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD WOODEN HOUSE WITH ROOF FOR DECOR",
+      "id": "gid://shopify/Product/10413209059633"
+    },
+    {
+      "handle": "timber-kalas-driftwood-wooden-house-with-patio-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD WOODEN HOUSE WITH PATIO FOR DECOR",
+      "id": "gid://shopify/Product/10413209420081"
+    },
+    {
+      "handle": "timber-kalas-house-hangings-for-decor",
+      "title": "TIMBER KALA'S HOUSE HANGINGS FOR DECOR",
+      "id": "gid://shopify/Product/10413209846065"
+    },
+    {
+      "handle": "timber-kalas-owl-hangings-for-decor",
+      "title": "TIMBER KALA'S OWL HANGINGS FOR DECOR",
+      "id": "gid://shopify/Product/10413210140977"
+    },
+    {
+      "handle": "timber-kalas-single-owl-hangings-for-decor",
+      "title": "TIMBER KALA'S SINGLE OWL HANGINGS FOR DECOR",
+      "id": "gid://shopify/Product/10413210566961"
+    },
+    {
+      "handle": "timber-kalas-driftwood-dolphins-pod-for-decor",
+      "title": "TIMBER KALA'S DRIFTWOOD DOLPHINS POD FOR DECOR",
+      "id": "gid://shopify/Product/10413211189553"
+    },
+    {
+      "handle": "timber-kalas-starfish-set-of-three-for-decor",
+      "title": "TIMBER KALA'S STARFISH SET OF THREE FOR DECOR",
+      "id": "gid://shopify/Product/10413211648305"
+    },
+    {
+      "handle": "timber-kalas-humming-bird-trio-on-wood-for-decor",
+      "title": "TIMBER KALA'S HUMMING BIRD TRIO ON WOOD FOR DECOR",
+      "id": "gid://shopify/Product/10413212041521"
+    },
+    {
+      "handle": "timber-kalas-lighthouse-for-decor",
+      "title": "TIMBER KALA'S LIGHTHOUSE FOR DECOR",
+      "id": "gid://shopify/Product/10413212205361"
+    },
+    {
+      "handle": "timber-kalas-fishy-trio-for-decor",
+      "title": "TIMBER KALA'S FISHY TRIO FOR DECOR",
+      "id": "gid://shopify/Product/10413212303665"
+    },
+    {
+      "handle": "timber-kalas-ganeshas-head-on-stand-for-decor",
+      "title": "TIMBER KALA'S GANESHA'S HEAD ON STAND FOR DECOR",
+      "id": "gid://shopify/Product/10413212795185"
+    },
+    {
+      "handle": "timber-kalas-ganeshas-echo-on-stand-for-decor",
+      "title": "TIMBER KALA'S GANESHA'S ECHO ON STAND FOR DECOR",
+      "id": "gid://shopify/Product/10413213090097"
+    },
+    {
+      "handle": "timber-kalas-perched-wisdom-for-decor",
+      "title": "TIMBER KALA'S PERCHED WISDOM FOR DECOR",
+      "id": "gid://shopify/Product/10424647745841"
+    },
+    {
+      "handle": "timber-kalas-humming-bird-on-flower-for-decor",
+      "title": "TIMBER KALA'S HUMMING BIRD ON FLOWER FOR DECOR",
+      "id": "gid://shopify/Product/10424651645233"
+    },
+    {
+      "handle": "timber-kalas-humming-bird-on-driftwood-for-decor",
+      "title": "TIMBER KALA'S HUMMING BIRD ON DRIFTWOOD FOR DECOR",
+      "id": "gid://shopify/Product/10424657477937"
+    },
+    {
+      "handle": "timber-kalas-double-humming-bird-on-driftwood-for-decor",
+      "title": "TIMBER KALA'S DOUBLE HUMMING BIRD ON DRIFTWOOD FOR DECOR",
+      "id": "gid://shopify/Product/10424662327601"
+    },
+    {
+      "handle": "timber-kalas-humming-bird-hanging-for-decor",
+      "title": "TIMBER KALA'S HUMMING BIRD HANGING FOR DECOR",
+      "id": "gid://shopify/Product/10424666390833"
+    },
+    {
+      "handle": "timber-kalas-natural-dolphin-pod-for-decor",
+      "title": "TIMBER KALA'S NATURAL DOLPHIN POD FOR DECOR",
+      "id": "gid://shopify/Product/10424667472177"
+    },
+    {
+      "handle": "timber-kalas-drift-wood-bowl-for-decor",
+      "title": "TIMBER KALA'S DRIFT WOOD BOWL FOR DECOR",
+      "id": "gid://shopify/Product/10424669798705"
+    },
+    {
+      "handle": "timber-kalas-ganesha-on-stand-for-decor",
+      "title": "TIMBER KALA'S GANESHA ON STAND FOR DECOR",
+      "id": "gid://shopify/Product/10424672780593"
+    },
+    {
+      "handle": "timber-kalas-beach-huts-key-holder-for-decor",
+      "title": "TIMBER KALA'S BEACH HUTS KEY HOLDER FOR DECOR",
+      "id": "gid://shopify/Product/10424678318385"
+    },
+    {
+      "handle": "timber-kalas-mario-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S MARIO HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440173715761"
+    },
+    {
+      "handle": "timber-kalas-spongebob-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S SPONGEBOB HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440175550769"
+    },
+    {
+      "handle": "timber-kalas-peppa-pig-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S PEPPA PIG HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440178467121"
+    },
+    {
+      "handle": "timber-kalas-pokemon-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S POKEMON HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440179220785"
+    },
+    {
+      "handle": "timber-kalas-monkey-d-luffy-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S MONKEY D LUFFY HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440181940529"
+    },
+    {
+      "handle": "timber-kalas-set-of-three-one-piece-characters-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S SET OF THREE ONE PIECE CHARACTERS HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440186331441"
+    },
+    {
+      "handle": "timber-kalas-squid-game-characters-set-of-three-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S SQUID GAME CHARACTERS SET OF THREE HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440190918961"
+    },
+    {
+      "handle": "timber-kalas-groot-handcrafted-heroes-for-decor",
+      "title": "TIMBER KALA'S GROOT HANDCRAFTED HEROES FOR DECOR",
+      "id": "gid://shopify/Product/10440194392369"
+    },
+    {
+      "handle": "timber-kala-s-oval-santa-duck-for-decor",
+      "title": "TIMBER KALA\u2019S OVAL SANTA DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10468443029809"
+    },
+    {
+      "handle": "timber-kala-s-small-santa-duck-for-decor",
+      "title": "TIMBER KALA\u2019S SMALL SANTA DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10468445258033"
+    },
+    {
+      "handle": "timber-kala-s-medium-santa-duck-for-decor",
+      "title": "TIMBER KALA\u2019S MEDIUM SANTA DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10468447060273"
+    },
+    {
+      "handle": "beautiful-christmas-decorative-item",
+      "title": "Christmas Vibes !",
+      "id": "gid://shopify/Product/10489102369073"
+    },
+    {
+      "handle": "timber-kalas-small-beach-purple-swagger-ducks-for-decor",
+      "title": "TIMBER KALA'S SMALL BEACH PURPLE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10523080196401"
+    },
+    {
+      "handle": "timber-kalas-small-beach-red-swagger-ducks-for-decor",
+      "title": "TIMBER KALA'S SMALL BEACH RED SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10523083047217"
+    },
+    {
+      "handle": "timber-kalas-small-elvis-presley-swagger-ducks-for-decor",
+      "title": "TIMBER KALA'S SMALL ELVIS PRESLEY SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524175434033"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy",
+      "title": "TIMBER KALA'S SMALL SPIDERMAN SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524176482609"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-1",
+      "title": "TIMBER KALA'S SMALL FISHERMAN SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524189950257"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-2",
+      "title": "TIMBER KALA'S SMALL BICYCLE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524196733233"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-3",
+      "title": "TIMBER KALA'S SMALL BATMAN SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524198666545"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-4",
+      "title": "TIMBER KALA'S SMALL KNIGHT PINK WHITE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524200403249"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-5",
+      "title": "TIMBER KALA'S SMALL KNIGHT BLUE PINK SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524201451825"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-6",
+      "title": "TIMBER KALA'S SMALL KNIGHT PURPLE YELLOW SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524202991921"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-7",
+      "title": "TIMBER KALA'S SMALL GRADUATION SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524204925233"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-8",
+      "title": "TIMBER KALA'S SMALL GOLFER SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524205744433"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-9",
+      "title": "TIMBER KALA'S SMALL SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524206956849"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-10",
+      "title": "TIMBER KALA'S SMALL KNIGHT BLUE WHITE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524207710513"
+    },
+    {
+      "handle": "timber-kalas-small-swagger-ducks-for-decor-copy-11",
+      "title": "TIMBER KALA'S SMALL KNIGHT YELLOW BLUE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10524211151153"
+    },
+    {
+      "handle": "timber-kalas-set-of-four-grass-wood-fusions-for-decor",
+      "title": "TIMBER KALA'S SET OF FOUR GRASS WOOD FUSIONS FOR DECOR",
+      "id": "gid://shopify/Product/10775469064497"
+    },
+    {
+      "handle": "timber-kalas-ganesha-with-grass-wood-fusion-for-decor",
+      "title": "TIMBER KALA'S GANESHA WITH GRASS WOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10819042410801"
+    },
+    {
+      "handle": "timber-kalas-ganesha-on-stand-with-grass-wood-fusion",
+      "title": "TIMBER KALA'S GANESHA ON STAND WITH GRASS WOOD FUSION",
+      "id": "gid://shopify/Product/10819090350385"
+    },
+    {
+      "handle": "timber-kalas-samsara-buddha-with-mandala-for-decor",
+      "title": "TIMBER KALA'S SAMSARA BUDDHA WITH MANDALA FOR DECOR",
+      "id": "gid://shopify/Product/10819090972977"
+    },
+    {
+      "handle": "timber-kalas-seahorses-with-grass-wood-fusion-for-decor",
+      "title": "TIMBER KALA'S SEAHORSES WITH GRASS WOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10819106668849"
+    },
+    {
+      "handle": "timber-kalas-set-of-three-dhyana-buddha-face-for-decor",
+      "title": "TIMBER KALA'S SET OF THREE DHYANA BUDDHA FACE FOR DECOR",
+      "id": "gid://shopify/Product/10819111813425"
+    },
+    {
+      "handle": "timber-kalas-resting-zebra-with-grass-wood-fusion-for-decor",
+      "title": "TIMBER KALA'S RESTING ZEBRA WITH GRASS WOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10819149726001"
+    },
+    {
+      "handle": "timber-kalas-beach-hut-key-holder-with-3-single-birds",
+      "title": "TIMBER KALA'S BEACH HUT KEY HOLDER WITH 3 SINGLE BIRDS",
+      "id": "gid://shopify/Product/10821377818929"
+    },
+    {
+      "handle": "timber-kalas-wall-mounting-bird-house-with-3-single-birds",
+      "title": "TIMBER KALA'S WALL MOUNTING BIRD HOUSE WITH 3 SINGLE BIRDS",
+      "id": "gid://shopify/Product/10821393580337"
+    },
+    {
+      "handle": "timber-kalas-giraffe-taller-tracks-with-yin-yan-bamboo-plates",
+      "title": "TIMBER KALA'S GIRAFFE TALLER TRACKS WITH YIN YAN BAMBOO PLATES",
+      "id": "gid://shopify/Product/10821526585649"
+    },
+    {
+      "handle": "timber-kalas-giraffe-taller-tracks-with-yin-yan-accent",
+      "title": "TIMBER KALA'S GIRAFFE TALLER TRACKS WITH YIN YAN ACCENT",
+      "id": "gid://shopify/Product/10822846611761"
+    },
+    {
+      "handle": "set-of-three-timber-kalas-small-bird-houses",
+      "title": "SET OF THREE TIMBER KALA'S SMALL BIRD HOUSES",
+      "id": "gid://shopify/Product/10828368871729"
+    },
+    {
+      "handle": "timberkalas-guitarist-swagger-duck-for-decor-1",
+      "title": "TIMBERKALA'S GUITARIST SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847378735409"
+    },
+    {
+      "handle": "timberkalas-doctor-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S DOCTOR SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847481692465"
+    },
+    {
+      "handle": "timberkalas-racquet-boy-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S RACQUET BOY SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847487000881"
+    },
+    {
+      "handle": "timberkalas-raccquet-girl-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S RACCQUET GIRL SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847491031345"
+    },
+    {
+      "handle": "timberkalas-chelsea-football-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S CHELSEA FOOTBALL SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847521505585"
+    },
+    {
+      "handle": "timberkalas-manchester-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S MANCHESTER SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847532089649"
+    },
+    {
+      "handle": "timberkalas-cricketer-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S CRICKETER SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/10847543198001"
+    },
+    {
+      "handle": "timberkalas-baller-swagger-duck-for-decor",
+      "title": "TIMBERKALA'S BALLER SWAGGER DUCK  FOR DECOR",
+      "id": "gid://shopify/Product/10847555879217"
+    },
+    {
+      "handle": "timberkalas-single-dancing-crane-celestial-chimes-for-decor",
+      "title": "TIMBERKALA'S SINGLE DANCING CRANE CELESTIAL CHIMES FOR DECOR",
+      "id": "gid://shopify/Product/10847578620209"
+    },
+    {
+      "handle": "timberkalas-rainbow-tall-tracks-for-decor",
+      "title": "TIMBERKALA'S RAINBOW TALL TRACKS FOR DECOR",
+      "id": "gid://shopify/Product/10847595430193"
+    },
+    {
+      "handle": "timberkalas-3-english-house-for-decor",
+      "title": "TIMBERKALA'S 3 ENGLISH HOUSE  FOR DECOR",
+      "id": "gid://shopify/Product/10847622168881"
+    },
+    {
+      "handle": "timberkalas-big-fish-hanging-for-decor",
+      "title": "TIMBERKALA'S BIG FISH HANGING FOR DECOR",
+      "id": "gid://shopify/Product/10847627575601"
+    },
+    {
+      "handle": "timberkalas-thread-bliss-set-of-three-for-decor",
+      "title": "TIMBERKALA'S THREAD BLISS SET OF THREE FOR DECOR",
+      "id": "gid://shopify/Product/10847756517681"
+    },
+    {
+      "handle": "timberkalas-angel-school-of-fish-round-for-decor",
+      "title": "TIMBERKALA'S ANGEL SCHOOL OF FISH ROUND FOR DECOR",
+      "id": "gid://shopify/Product/10847988908337"
+    },
+    {
+      "handle": "timberkalas-brown-line-glass-woodfire-for-decor",
+      "title": "TIMBERKALA'S BROWN LINE GLASS WOODFIRE FOR DECOR",
+      "id": "gid://shopify/Product/10847989563697"
+    },
+    {
+      "handle": "timberkalas-dhyaana-buddha-for-decor",
+      "title": "TIMBERKALA'S DHYAANA BUDDHA FOR DECOR",
+      "id": "gid://shopify/Product/10847990808881"
+    },
+    {
+      "handle": "timber-kalas-glass-on-wood-bowl-with-grass-wood-fusion-for-decor",
+      "title": "TIMBER KALA'S GLASS ON WOOD BOWL WITH GRASS WOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10851573334321"
+    },
+    {
+      "handle": "timber-kalas-dhyaana-buddha-with-grasswood-fusion-for",
+      "title": "TIMBER KALA'S DHYAANA BUDDHA WITH GRASSWOOD FUSION FOR DECOR",
+      "id": "gid://shopify/Product/10851573498161"
+    },
+    {
+      "handle": "timber-kalas-rainbow-giraffe-with-bamboo-bliss-for-decor",
+      "title": "TIMBER KALA'S RAINBOW GIRAFFE WITH BAMBOO BLISS FOR DECOR",
+      "id": "gid://shopify/Product/10851575071025"
+    },
+    {
+      "handle": "timber-kalas-team-of-swagger-ducks-for-decor",
+      "title": "TIMBER KALA'S TEAM OF SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10851600728369"
+    },
+    {
+      "handle": "timber-kalas-four-birdies-for-decor",
+      "title": "TIMBER KALA'S FOUR BIRDIES FOR DECOR",
+      "id": "gid://shopify/Product/10854790463793"
+    },
+    {
+      "handle": "timber-kalas-balcony-makeover-kit-of-three-wind-chimes",
+      "title": "TIMBER KALA'S BALCONY MAKEOVER KIT OF THREE WIND CHIMES",
+      "id": "gid://shopify/Product/10856685273393"
+    },
+    {
+      "handle": "timber-kalas-packs-of-three-glass-wood-fire-for-gifting",
+      "title": "TIMBER KALA'S PACKS OF THREE GLASS WOOD FIRE FOR GIFTING",
+      "id": "gid://shopify/Product/10860135153969"
+    },
+    {
+      "handle": "timber-kalas-packs-of-three-glass-straight-wood-fire-for-gifting",
+      "title": "TIMBER KALA'S PACKS OF THREE GLASS STRAIGHT WOOD FIRE FOR GIFTING",
+      "id": "gid://shopify/Product/10860156944689"
+    },
+    {
+      "handle": "timber-kalas-pack-of-glass-woodfire-for-decor",
+      "title": "TIMBER KALA'S PACK OF GLASS WOODFIRE FOR DECOR",
+      "id": "gid://shopify/Product/10860164514097"
+    },
+    {
+      "handle": "white-dry-wooden-flower-for-decoration",
+      "title": "5 WHITE DRY WOODEN FLOWER FOR DECORATION",
+      "id": "gid://shopify/Product/10884042096945"
+    },
+    {
+      "handle": "5-orange-dry-wooden-flower-for-decor",
+      "title": "5 ORANGE DRY WOODEN FLOWER FOR DECOR",
+      "id": "gid://shopify/Product/10884045275441"
+    },
+    {
+      "handle": "5-purple-dry-wooden-flower-for-decor",
+      "title": "5 PURPLE DRY WOODEN FLOWER FOR DECOR",
+      "id": "gid://shopify/Product/10884215832881"
+    },
+    {
+      "handle": "5-orange-dry-wooden-flower-for-decor-1",
+      "title": "5 RED DRY WOODEN FLOWER FOR DECOR",
+      "id": "gid://shopify/Product/10884216619313"
+    },
+    {
+      "handle": "5-yellow-dry-wooden-flower-for-decor",
+      "title": "5 YELLOW DRY WOODEN FLOWER FOR DECOR",
+      "id": "gid://shopify/Product/10884217176369"
+    },
+    {
+      "handle": "pair-of-star-hangings-for-decor",
+      "title": "PAIR OF STAR HANGINGS FOR DECOR",
+      "id": "gid://shopify/Product/10888084488497"
+    },
+    {
+      "handle": "the-racquet-couple-swagger-ducks-for-decor",
+      "title": "THE RACQUET COUPLE SWAGGER DUCKS FOR DECOR",
+      "id": "gid://shopify/Product/10888084980017"
+    },
+    {
+      "handle": "seagull-pair-of-hangings-for-balconies",
+      "title": "SEAGULL PAIR OF HANGINGS FOR BALCONIES",
+      "id": "gid://shopify/Product/10888089141553"
+    },
+    {
+      "handle": "sola-wood-flower-hanging-for-diwali-decor",
+      "title": "SOLA WOOD FLOWER HANGING FOR DIWALI DECOR",
+      "id": "gid://shopify/Product/10888245608753"
+    },
+    {
+      "handle": "grass-wood-fusion-with-rustic-rounds-for-decor",
+      "title": "GRASS WOOD FUSION WITH RUSTIC ROUNDS FOR DECOR",
+      "id": "gid://shopify/Product/10888479506737"
+    },
+    {
+      "handle": "small-birds-on-log-gifting-add-ons",
+      "title": "SMALL BIRDS ON LOG GIFTING ADD ONS",
+      "id": "gid://shopify/Product/10904347935025"
+    },
+    {
+      "handle": "timber-kalas-australian-sandalwood-jewellery-for-women",
+      "title": "TIMBER KALA'S AUSTRALIAN SANDALWOOD ROSE JEWELLERY FOR WOMEN",
+      "id": "gid://shopify/Product/10964607795505"
+    },
+    {
+      "handle": "timber-kalas-do-it-yourself-swagger-duck-for-decor",
+      "title": "TIMBER KALA'S DO IT YOURSELF SWAGGER DUCK FOR DECOR",
+      "id": "gid://shopify/Product/11007016206641"
+    },
+    {
+      "handle": "timber-kalas-bloom-bird-glass-vase-set-for-decor",
+      "title": "TIMBER KALA'S BLOOM & BIRD GLASS VASE SET FOR DECOR",
+      "id": "gid://shopify/Product/11028392018225"
+    },
+    {
+      "handle": "timber-kalas-firehouse-duck-duo-with-wooden-beads-for-decor",
+      "title": "TIMBER KALA'S FIREHOUSE DUCK DUO WITH WOODEN BEADS FOR DECOR",
+      "id": "gid://shopify/Product/11028400668977"
+    },
+    {
+      "handle": "timber-kalas-harbour-window-cottage-lighthouse-set-for-decor",
+      "title": "TIMBER KALA'S HARBOUR WINDOW COTTAGE & LIGHTHOUSE SET FOR DECOR",
+      "id": "gid://shopify/Product/11028411744561"
+    },
+    {
+      "handle": "timber-kalas-matchday-swagger-duck-trio-for-decor",
+      "title": "TIMBER KALA'S MATCHDAY SWAGGER DUCK TRIO FOR DECOR",
+      "id": "gid://shopify/Product/11028420722993"
+    },
+    {
+      "handle": "timber-kalas-garden-window-birdhouse-hummingbird-set-for-decor",
+      "title": "TIMBER KALA'S GARDEN WINDOW BIRDHOUSE & HUMMINGBIRD SET FOR DECOR",
+      "id": "gid://shopify/Product/11028527776049"
+    },
+    {
+      "handle": "timber-kalas-woodland-birds-amber-glass-reading-nook-set-for-decor",
+      "title": "TIMBER KALA'S WOODLAND BIRDS & AMBER GLASS READING NOOK SET FOR DECOR",
+      "id": "gid://shopify/Product/11028532527409"
+    },
+    {
+      "handle": "timber-kalas-ganesha-anjali-floral-welcome-set-for-decor",
+      "title": "TIMBER KALA'S GANESHA & ANJALI FLORAL WELCOME SET FOR DECOR",
+      "id": "gid://shopify/Product/11028546093361"
+    },
+    {
+      "handle": "the-sunday-supper-table",
+      "title": "TIMBER KALA'S THE SUNDAY SUPPER TABLE FOR DECOR",
+      "id": "gid://shopify/Product/11030078849329"
+    },
+    {
+      "handle": "shell-tide-living-room-corner",
+      "title": "TIMBER KALA'S SHELL & TIDE LIVING ROOM CORNER FOR DECOR",
+      "id": "gid://shopify/Product/11030078882097"
+    },
+    {
+      "handle": "the-courtyard-birdsong-balcony",
+      "title": "TIMBER KALA'S THE COURTYARD BIRDSONG BALCONY FOR DECOR",
+      "id": "gid://shopify/Product/11030078914865"
+    },
+    {
+      "handle": "petals-at-dusk-dining-set",
+      "title": "TIMBER KALA'S PETALS AT DUSK DINING SET FOR DECOR",
+      "id": "gid://shopify/Product/11030078947633"
+    },
+    {
+      "handle": "marigold-mandala-welcome",
+      "title": "TIMBER KALA'S MARIGOLD MANDALA WELCOME FOR DECOR",
+      "id": "gid://shopify/Product/11030078980401"
+    },
+    {
+      "handle": "timber-kalas-the-carved-crown-console-for-decor",
+      "title": "TIMBER KALA'S THE CARVED CROWN CONSOLE FOR DECOR",
+      "id": "gid://shopify/Product/11031646503217"
+    },
+    {
+      "handle": "timber-kalas-the-admiral-s-library-for-decor",
+      "title": "TIMBER KALA'S THE ADMIRAL\u2019S LIBRARY FOR DECOR",
+      "id": "gid://shopify/Product/11031646535985"
+    },
+    {
+      "handle": "timber-kalas-hummingbird-veranda-for-decor",
+      "title": "TIMBER KALA'S HUMMINGBIRD VERANDA FOR DECOR",
+      "id": "gid://shopify/Product/11031646568753"
+    },
+    {
+      "handle": "timber-kalas-blush-window-seat-for-decor",
+      "title": "TIMBER KALA'S BLUSH WINDOW SEAT FOR DECOR",
+      "id": "gid://shopify/Product/11031646601521"
+    },
+    {
+      "handle": "timber-kalas-monochrome-gallery-wall-for-decor",
+      "title": "TIMBER KALA'S MONOCHROME GALLERY WALL FOR DECOR",
+      "id": "gid://shopify/Product/11031646634289"
+    },
+    {
+      "handle": "timber-kalas-the-collector-s-mantel-for-decor",
+      "title": "TIMBER KALA'S THE COLLECTOR\u2019S MANTEL FOR DECOR",
+      "id": "gid://shopify/Product/11031646667057"
+    },
+    {
+      "handle": "timber-kalas-mandala-welcome-console-for-decor",
+      "title": "TIMBER KALA'S MANDALA WELCOME CONSOLE FOR DECOR",
+      "id": "gid://shopify/Product/11031646699825"
+    },
+    {
+      "handle": "timber-kalas-christmas-forest-bowl-for-decor",
+      "title": "TIMBER KALA\u2019S CHRISTMAS FOREST BOWL FOR DECOR",
+      "id": "gid://shopify/Product/11041779056945"
+    },
+    {
+      "handle": "timber-kalas-santas-woodland-trio-for-decor",
+      "title": "TIMBER KALA\u2019S SANTA\u2019S WOODLAND TRIO FOR DECOR",
+      "id": "gid://shopify/Product/11041779089713"
+    },
+    {
+      "handle": "timber-kalas-christmas-eve-table-runner-for-decor",
+      "title": "TIMBER KALA\u2019S CHRISTMAS EVE TABLE RUNNER FOR DECOR",
+      "id": "gid://shopify/Product/11041779122481"
+    },
+    {
+      "handle": "timber-kala-christmas-packing-sets",
+      "title": "Christmas packing sets",
+      "id": "gid://shopify/Product/11041779319089"
+    },
+    {
+      "handle": "timber-kalas-santa-duck-family-trio-for-decor",
+      "title": "TIMBER KALA\u2019S SANTA DUCK FAMILY TRIO FOR DECOR",
+      "id": "gid://shopify/Product/11041827684657"
+    },
+    {
+      "handle": "timber-kalas-santa-duck-duo-for-decor",
+      "title": "TIMBER KALA\u2019S SANTA DUCK DUO FOR DECOR",
+      "id": "gid://shopify/Product/11041827750193"
+    }
+  ]
+}
