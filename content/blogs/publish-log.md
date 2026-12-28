@@ -7,3 +7,4 @@
 | 2026-12-15 11:30:59 IST | 08 | Why Reclaimed Teak Root Decor Is Zero-Deforestation Luxury | https://www.timberkala.com/blogs/blogs/why-reclaimed-teak-root-decor-is-sustainable | - | created_and_published |
 | 2026-12-15 11:31:02 IST | 09 | Best Handcrafted Wooden Housewarming Gifts in India (2027) | https://www.timberkala.com/blogs/blogs/best-handcrafted-wooden-housewarming-gifts-india-2027 | - | created_and_published |
 | 2026-12-15 11:31:05 IST | 10 | Best Vastu Direction for a Wooden Buddha Statue at Home | https://www.timberkala.com/blogs/blogs/best-vastu-direction-wooden-buddha-statue-home | - | created_and_published |
+| 2026-12-28 14:41:27 IST | 11 | Thoughtful Handmade Wooden Christmas & Holiday Gifts in India | https://www.timberkala.com/blogs/blogs/thoughtful-handmade-wooden-christmas-gifts-india | - | created_and_published |
