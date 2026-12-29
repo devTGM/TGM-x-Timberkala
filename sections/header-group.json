@@ -66,8 +66,61 @@
             "button_link": "shopify://collections/all-products"
           }
         },
+        "image_smaller": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.banner_1.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_1_531f377e-e178-41ae-b1eb-f92256fc7c89.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Smaller Things and Subtle Accents",
+            "button_label": "Shop decor",
+            "button_link": "shopify://collections/all-products",
+            "video_url": ""
+          }
+        },
+        "image_cP7hLc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.banner_2.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_2_39798bdb-825b-4c7c-a744-6f8c8272c7af.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Playful Lines and Elegant Comfort",
+            "button_label": "Shop sofas",
+            "button_link": "shopify://collections/animal-figurines-1",
+            "video_url": ""
+          }
+        },
+        "image_jkUWgw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.banner_5.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_9.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Playful Lines and Elegant Comfort",
+            "button_label": "Shop sofas",
+            "button_link": "shopify://collections/animal-and-bird-figurines",
+            "video_url": ""
+          }
+        },
+        "image_9LtAEW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/t.banner_3.jpg",
+            "mobile_image": "shopify://shop_images/t._mobile_3_fdbb6a43-af8d-4b82-aa0c-b133c0b4ff38.jpg",
+            "hide_overlay_mobile": true,
+            "hide_overlay_desktop": true,
+            "heading": "Playful Lines and Elegant Comfort",
+            "button_label": "Shop sofas",
+            "button_link": "shopify://collections/ducks",
+            "video_url": ""
+          }
+        },
         "image_playful": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_13_b9f5f664-408e-4f58-92cd-abcd200fb571.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_8_855287ad-10d7-470a-9e39-72d9083da176.jpg",
@@ -81,6 +134,7 @@
         },
         "image_ease": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_10_00da5fbe-0c77-43b7-9cb5-d216446e101c.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_5_22bc1218-d716-4f16-aab5-d1639aba0a46.jpg",
@@ -94,6 +148,7 @@
         },
         "image_k4FdCV": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_16_900af0fb-bed6-47cf-be4f-f1b920308538.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_6_6d015f96-9c46-4ff5-b1e9-812f989437cc.jpg",
@@ -107,6 +162,7 @@
         },
         "image_8brmCh": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/t.desktop_12_c59b2195-cc78-45a9-b78a-f82a013e44ff.jpg",
             "mobile_image": "shopify://shop_images/t._mobile_7_86b33ffb-fcba-48b3-a835-7ef9294a5470.jpg",
@@ -115,48 +171,6 @@
             "heading": "Playful Lines and Elegant Comfort",
             "button_label": "Shop sofas",
             "button_link": "shopify://collections/combo-collection",
-            "video_url": ""
-          }
-        },
-        "image_cP7hLc": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/t.desktop_1.jpg",
-            "mobile_image": "shopify://shop_images/t._mobile_1.jpg",
-            "hide_overlay_mobile": true,
-            "hide_overlay_desktop": true,
-            "heading": "Playful Lines and Elegant Comfort",
-            "button_label": "Shop sofas",
-            "button_link": "shopify://collections/animal-figurines-1",
-            "video_url": ""
-          }
-        },
-        "image_jkUWgw": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/t.desktop_2.jpg",
-            "mobile_image": "shopify://shop_images/t._mobile_2.jpg",
-            "hide_overlay_mobile": true,
-            "hide_overlay_desktop": true,
-            "heading": "Playful Lines and Elegant Comfort",
-            "button_label": "Shop sofas",
-            "button_link": "shopify://collections/animal-and-bird-figurines",
-            "video_url": ""
-          }
-        },
-        "image_9LtAEW": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/t.desktop_4.jpg",
-            "mobile_image": "shopify://shop_images/t._mobile_3.jpg",
-            "hide_overlay_mobile": true,
-            "hide_overlay_desktop": true,
-            "heading": "Playful Lines and Elegant Comfort",
-            "button_label": "Shop sofas",
-            "button_link": "shopify://collections/ducks",
             "video_url": ""
           }
         },
@@ -173,31 +187,19 @@
             "button_link": "shopify://collections/wall-decor",
             "video_url": ""
           }
-        },
-        "image_smaller": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "hide_overlay_mobile": false,
-            "hide_overlay_desktop": false,
-            "heading": "Smaller Things and Subtle Accents",
-            "button_label": "Shop decor",
-            "button_link": "shopify://collections/all-products",
-            "video_url": ""
-          }
         }
       },
       "block_order": [
         "video_comfort",
+        "image_smaller",
+        "image_cP7hLc",
+        "image_jkUWgw",
+        "image_9LtAEW",
         "image_playful",
         "image_ease",
         "image_k4FdCV",
         "image_8brmCh",
-        "image_cP7hLc",
-        "image_jkUWgw",
-        "image_9LtAEW",
-        "image_WK47rt",
-        "image_smaller"
+        "image_WK47rt"
       ],
       "settings": {
         "brand_watermark": "TIMBERKALA",
