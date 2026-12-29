@@ -43,7 +43,6 @@
     <!-- Concept (Inova) Design System Typography: Jost & Devanagari Brand Wordmark (non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="{{ 'timberkala-tinsel-garland.webp' | asset_url }}" fetchpriority="high">
     {% if template.name == 'product' %}
       <link rel="modulepreload" href="{{ 'gallery.js' | asset_url }}">
       <link rel="modulepreload" href="{{ 'swiper-bundle.esm.browser.min.js' | asset_url }}">
@@ -120,13 +119,12 @@
     <script src="{{ 'model_element.js' | asset_url }}" defer="defer"></script>
     <script type="module" src="{{ 'gallery.js' | asset_url }}" defer="defer"></script>
 
-    <!-- Zero-flicker critical header garland, PDP gallery paint, and instant dual-script wordmark -->
+    <!-- Zero-flicker critical header New Year framing, PDP gallery paint, and instant dual-script wordmark -->
     <style>
       #header.wt-header,
       .page-header.wt-header--inline,
       .page-header.wt-header--inova {
         position: relative !important;
-        padding-top: 42px !important;
       }
       #header.wt-header::before,
       .page-header.wt-header--inline::before,
@@ -136,28 +134,12 @@
         top: 0;
         left: 0;
         right: 0;
-        height: 68px;
+        height: 3px;
         border-top-left-radius: inherit;
         border-top-right-radius: inherit;
-        background-image: url("{{ 'timberkala-tinsel-garland.webp' | asset_url }}");
-        background-repeat: repeat-x;
-        background-position: top center;
-        background-size: auto 68px;
+        background: linear-gradient(90deg, #14161f 0%, #d4af37 25%, #f7e2a8 50%, #d4af37 75%, #14161f 100%);
         pointer-events: none;
         z-index: 120;
-      }
-      @media (max-width: 989px) {
-        #header.wt-header,
-        .page-header.wt-header--inline,
-        .page-header.wt-header--inova {
-          padding-top: 28px !important;
-        }
-        #header.wt-header::before,
-        .page-header.wt-header--inline::before,
-        .page-header.wt-header--inova::before {
-          height: 44px;
-          background-size: auto 44px;
-        }
       }
       body.template-product #gallery-loader {
         display: none !important;
@@ -2570,6 +2552,6 @@ btn.addEventListener("click", () => {
   })();
 </script>
 
-{% render 'christmas-motifs' %}
+{% render 'new-year-motifs' %}
 </body>
 </html>

@@ -1,11 +1,11 @@
 {% comment %}
-  Timberkala — Quackmas Day Collection Banner
-  Displays the festive Quackmas banner image exclusively on the Quackmas Day collection page.
+  Timberkala — New Year 2027 Collection Banner
+  Displays a luxury New Year 2027 editorial banner on the seasonal collection page (/collections/quackmas-day).
 {% endcomment %}
 
 {%- assign qm_handle = collection.handle | downcase -%}
 {%- assign qm_title = collection.title | downcase -%}
-{%- if qm_handle == 'quackmas-day' or qm_title contains 'quackmas' -%}
+{%- if qm_handle == 'quackmas-day' or qm_title contains 'quackmas' or qm_handle == 'new-year' -%}
   <style>
     .tk-qm-col-banner {
       box-sizing: border-box;
@@ -29,49 +29,164 @@
       }
     }
 
-    .tk-qm-col-banner__frame {
+    .tk-ny-col-hero {
       position: relative;
-      width: 100%;
-      aspect-ratio: 2 / 1;
-      margin: 0;
-      overflow: hidden;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 30px 38px;
       border-radius: 14px;
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      box-shadow: 0 10px 28px rgba(15, 44, 30, 0.12);
-      background-color: #f5efe6;
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      background:
+        radial-gradient(ellipse at 14% 20%, rgba(247, 226, 168, 0.14) 0%, transparent 52%),
+        radial-gradient(ellipse at 86% 80%, rgba(212, 175, 55, 0.16) 0%, transparent 54%),
+        linear-gradient(135deg, #11131b 0%, #1d202d 55%, #0e1017 100%);
+      box-shadow: 0 12px 30px rgba(14, 16, 23, 0.2), inset 0 1px 0 rgba(255, 248, 234, 0.14);
+      color: #fff8ea;
+      font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
     }
 
-    .tk-qm-col-banner__img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
+    .tk-ny-col-hero::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px dashed rgba(212, 175, 55, 0.36);
+      border-radius: 10px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .tk-ny-col-hero__left {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      min-width: 0;
+    }
+
+    .tk-ny-col-hero__crest {
+      flex-shrink: 0;
+      width: 74px;
+      height: 74px;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+    }
+
+    .tk-ny-col-hero__eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #f0cf7b;
+      margin-bottom: 6px;
+    }
+
+    .tk-ny-col-hero__title {
+      margin: 0 0 6px;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(22px, 2.8vw, 34px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #fff8ea;
+      letter-spacing: 0.02em;
+    }
+
+    .tk-ny-col-hero__sub {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(255, 248, 234, 0.82);
+      line-height: 1.45;
+    }
+
+    .tk-ny-col-hero__offer {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      text-align: right;
+    }
+
+    .tk-ny-col-hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c69935 0%, #9b7320 100%);
+      border: 1px solid rgba(255, 240, 195, 0.65);
+      color: #fffaf0;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .tk-ny-col-hero__code {
+      font-size: 12.5px;
+      color: rgba(255, 248, 234, 0.85);
+    }
+
+    .tk-ny-col-hero__code strong {
+      display: inline-block;
+      margin-left: 4px;
+      padding: 2px 8px;
+      border: 1px dashed #d4af37;
+      border-radius: 4px;
+      background: rgba(255, 248, 234, 0.1);
+      color: #f9e5a0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 0.04em;
     }
 
     @media (max-width: 749px) {
       .tk-qm-col-banner {
-        margin: 4px auto 2px;
+        margin: 4px auto 8px;
       }
 
-      .tk-qm-col-banner__frame {
+      .tk-ny-col-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 18px;
         border-radius: 10px;
+      }
+
+      .tk-ny-col-hero__left {
+        gap: 14px;
+      }
+
+      .tk-ny-col-hero__crest {
+        width: 54px;
+        height: 54px;
+      }
+
+      .tk-ny-col-hero__offer {
+        align-items: flex-start;
+        text-align: left;
       }
     }
   </style>
 
-  <div class="tk-qm-col-banner" role="region" aria-label="{{ collection.title | default: 'Quackmas Day' | escape }} Banner">
-    <figure class="tk-qm-col-banner__frame">
-      <img
-        class="tk-qm-col-banner__img"
-        src="{{ 'quackmas-day-banner.jpg' | asset_url }}"
-        alt="{{ collection.title | default: 'Quackmas Day' | escape }} — Timberkala"
-        width="1024"
-        height="512"
-        loading="eager"
-        fetchpriority="high"
-        decoding="sync"
-      >
-    </figure>
+  <div class="tk-qm-col-banner" role="region" aria-label="New Year 2027 Edit — Timberkala">
+    <div class="tk-ny-col-hero">
+      <div class="tk-ny-col-hero__left">
+        <svg class="tk-ny-col-hero__crest" viewBox="0 0 64 64" aria-hidden="true">
+          <use xlink:href="#tk-sculpted-ny2027" href="#tk-sculpted-ny2027"/>
+        </svg>
+        <div>
+          <span class="tk-ny-col-hero__eyebrow">✦ NEW YEAR 2027 COLLECTION ✦</span>
+          <h2 class="tk-ny-col-hero__title">Ring in 2027 with Handcrafted Wood</h2>
+          <p class="tk-ny-col-hero__sub">Curated reclaimed teak sculptures, molten glass pieces &amp; artisan keepsakes for a warm New Year home reset.</p>
+        </div>
+      </div>
+      <div class="tk-ny-col-hero__offer">
+        <span class="tk-ny-col-hero__badge">Flat 10% OFF</span>
+        <span class="tk-ny-col-hero__code">Use code <strong>NewYearSale</strong> at checkout</span>
+      </div>
+    </div>
   </div>
 {%- endif -%}

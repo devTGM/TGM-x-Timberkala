@@ -1,0 +1,589 @@
+{%- comment -%}
+  Timberkala Couture New Year Theme — New Year 2027 Edition
+  - Delicate champagne-gold starbursts, stardust & floating metallic confetti motes
+  - Champagne-gold New Year 2027 shimmer trail gliding across the Hero sky
+  - Sculpted Midnight Obsidian & Champagne-Gold 2027 Crest on Floating Dock + Hero corner seal
+  - Warm champagne-gold hairline framing & subtle starlight sparks on Header
+  - Burnished antique-gold & obsidian sale ribbons, starburst collection dividers, and warm footer glow
+{%- endcomment -%}
+
+<style>
+  /* ── 1. Announcement Bar & Header Couture New Year Framing ── */
+  [id*="__announcement-bar"],
+  .topbar-section,
+  .wt-announcement,
+  .wt-announcement__container {
+    background: linear-gradient(90deg, #11131a 0%, #1d202c 50%, #11131a 100%) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.55) !important;
+  }
+
+  .wt-announcement__text,
+  .wt-announcement__body {
+    color: #fdf6e6 !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  #header.wt-header,
+  .page-header.wt-header--inline,
+  .page-header.wt-header--inova {
+    position: relative !important;
+    border-bottom: 1px solid rgba(201, 162, 77, 0.45) !important;
+    background: linear-gradient(180deg, #fffdf8 0%, #ffffff 100%) !important;
+    box-shadow: 0 4px 20px rgba(17, 19, 26, 0.06) !important;
+  }
+
+  /* Subtle Champagne-Gold Twinkle Sparks Along Header Top Edge */
+  .tk-ny-header-shimmer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 22px;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+    background: transparent !important;
+    pointer-events: none;
+    z-index: 121;
+    overflow: hidden;
+  }
+
+  .tk-ny-spark {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(255, 250, 224, 0.95) 0%, rgba(232, 194, 96, 0.48) 40%, rgba(212, 175, 55, 0) 74%);
+    border-radius: 50%;
+    animation: tk-ny-twinkle 3.6s ease-in-out infinite;
+    will-change: transform, opacity;
+  }
+  .tk-ny-spark--b { animation-delay: 0.9s; animation-duration: 4.1s; }
+  .tk-ny-spark--c { animation-delay: 1.8s; animation-duration: 3.3s; }
+  .tk-ny-spark--d { animation-delay: 2.7s; animation-duration: 4.4s; }
+
+  @keyframes tk-ny-twinkle {
+    0%, 100% { opacity: 0.2; transform: translate(-50%, -50%) scale(0.75); }
+    50% { opacity: 0.92; transform: translate(-50%, -50%) scale(1.2); }
+  }
+
+  @media (max-width: 989px) {
+    .tk-ny-header-shimmer {
+      height: 16px;
+    }
+    .tk-ny-spark {
+      width: 8px;
+      height: 8px;
+    }
+  }
+
+  /* ── 2. Hero Sky: Champagne Stardust Trail + New Year 2027 Seal ── */
+  .inova-slideshow-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 4;
+    background: radial-gradient(ellipse at 50% 0%, rgba(247, 226, 168, 0.16) 0%, transparent 56%),
+                linear-gradient(180deg, rgba(17, 19, 26, 0.22) 0%, transparent 26%, transparent 78%, rgba(17, 19, 26, 0.24) 100%);
+  }
+
+  .tk-ny-comet-track {
+    position: absolute;
+    top: 10%;
+    left: 0;
+    right: 0;
+    height: 44px;
+    pointer-events: none;
+    z-index: 6;
+    overflow: hidden;
+  }
+
+  .tk-ny-comet {
+    position: absolute;
+    top: 2px;
+    left: -240px;
+    width: 210px;
+    height: 38px;
+    opacity: 0.9;
+    filter: drop-shadow(0 2px 10px rgba(247, 226, 168, 0.55));
+    animation: tk-ny-comet-glide 22s linear infinite;
+    will-change: transform;
+  }
+
+  @keyframes tk-ny-comet-glide {
+    0% { transform: translate3d(-40px, 6px, 0) rotate(-1deg); opacity: 0; }
+    8% { opacity: 0.9; }
+    50% { transform: translate3d(calc(50vw + 80px), -5px, 0) rotate(0.8deg); }
+    92% { opacity: 0.9; }
+    100% { transform: translate3d(calc(100vw + 260px), 4px, 0) rotate(-1deg); opacity: 0; }
+  }
+
+  @media (max-width: 767px) {
+    .tk-ny-comet-track { top: 6px; height: 30px; z-index: 3; }
+    .tk-ny-comet { width: 140px; height: 26px; animation-duration: 16s; }
+  }
+
+  /* Crafted Midnight & Gold 2027 Seal on Hero (Desktop top-right, Mobile bottom-right) */
+  .tk-ny-crest {
+    position: absolute;
+    top: 22px;
+    right: 26px;
+    z-index: 7;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 13px 6px 7px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(20, 22, 31, 0.9), rgba(12, 13, 19, 0.94));
+    border: 1px solid rgba(212, 175, 55, 0.72);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 240, 196, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    pointer-events: none;
+  }
+
+  .tk-ny-crest__svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+  }
+
+  .tk-ny-crest__text {
+    font-family: 'Jost', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #faeed4;
+    white-space: nowrap;
+  }
+
+  .tk-ny-crest__text em {
+    color: #f0cf7b;
+    font-style: normal;
+  }
+
+  @media (max-width: 767px) {
+    .tk-ny-crest {
+      top: auto;
+      bottom: 12px;
+      right: 12px;
+      padding: 4px 10px 4px 5px;
+      gap: 6px;
+    }
+    .tk-ny-crest__svg {
+      width: 22px;
+      height: 22px;
+    }
+    .tk-ny-crest__text {
+      font-size: 9px;
+      letter-spacing: 0.1em;
+    }
+  }
+
+  /* ── 3. Floating Dock: Sculpted 2027 Medallion + Midnight Gold Pill ── */
+  #inova-floating-dock.inova-floating-dock {
+    overflow: visible !important;
+    background: linear-gradient(180deg, #fffdf9 0%, #f6efe0 100%) !important;
+    border: 1.5px solid rgba(201, 162, 77, 0.68) !important;
+    box-shadow: 0 14px 38px rgba(17, 19, 26, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.78) inset !important;
+  }
+
+  .tk-ny-dock-crest {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    height: 44px;
+    pointer-events: none;
+    z-index: 99;
+    filter: drop-shadow(0 3px 8px rgba(17, 19, 26, 0.3));
+  }
+
+  #inova-floating-dock .inova-dock-icon {
+    color: #181b24 !important;
+  }
+
+  #inova-floating-dock .inova-dock-icon:hover {
+    color: #9b7320 !important;
+    background-color: rgba(212, 175, 55, 0.12) !important;
+  }
+
+  #inova-floating-dock .inova-dock-pill {
+    background: linear-gradient(180deg, #1b1e29 0%, #101218 100%) !important;
+    border: 1px solid rgba(226, 189, 102, 0.78) !important;
+    box-shadow: 0 4px 14px rgba(16, 18, 24, 0.3), inset 0 1px 0 rgba(255, 232, 178, 0.24) !important;
+  }
+
+  #inova-floating-dock .inova-dock-pill:hover {
+    background: linear-gradient(180deg, #9b7320 0%, #745312 100%) !important;
+  }
+
+  #inova-floating-dock .inova-dock-pill__text {
+    color: #fcf1d8 !important;
+    font-weight: 600 !important;
+  }
+
+  #inova-floating-dock .inova-dock-pill::before {
+    content: "✦";
+    display: block;
+    font-size: 10px;
+    color: #f0cf7b;
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+
+  /* Floating Sound Button */
+  .tk-sound-btn {
+    background: linear-gradient(145deg, #1b1e29, #101218) !important;
+    color: #faecd0 !important;
+    border: 1.5px solid rgba(212, 175, 55, 0.78) !important;
+    box-shadow: 0 6px 22px rgba(16, 18, 24, 0.32) !important;
+  }
+
+  .tk-sound-btn .tk-svg-note {
+    stroke: #faecd0 !important;
+  }
+
+  /* ── 4. Luxury Burnished Gold & Obsidian Ribbon Badges & Card Borders ── */
+  .card__badges .card__badge--sale,
+  .card__badges--item.card__badge--sale {
+    background: linear-gradient(135deg, #1e212d 0%, #11131a 100%) !important;
+    color: #faecc4 !important;
+    border: 1px solid rgba(226, 189, 102, 0.78) !important;
+    box-shadow: 0 3px 10px rgba(17, 19, 26, 0.26), inset 0 1px 0 rgba(255, 235, 190, 0.22) !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  .card__picture-container,
+  .inova-bento-card {
+    box-shadow: 0 4px 18px rgba(26, 20, 14, 0.06), 0 0 0 1px rgba(201, 162, 77, 0.34) !important;
+  }
+
+  /* ── 5. Ornate Metallic Gold Starburst Divider Under Headings ── */
+  html body .wt-featured-collection .headline h2.headline__title::after,
+  html body .wt-featured-collection .headline h2::after,
+  html body .collection__title .hero__title::after {
+    content: "" !important;
+    display: block !important;
+    width: 220px !important;
+    height: 20px !important;
+    margin: 10px auto 0 !important;
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 20'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='220' y2='0' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%23f7e2a8' stop-opacity='0'/%3E%3Cstop offset='50%25' stop-color='%23f7e2a8' stop-opacity='0.95'/%3E%3Cstop offset='100%25' stop-color='%23f7e2a8' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='10' y='9.4' width='76' height='1.3' fill='url(%23g)'/%3E%3Crect x='134' y='9.4' width='76' height='1.3' fill='url(%23g)'/%3E%3Cpath d='M110 1.2 L112.4 7.4 L118.8 10 L112.4 12.6 L110 18.8 L107.6 12.6 L101.2 10 L107.6 7.4 Z' fill='%23fae5a5' stroke='%236b4b12' stroke-width='0.5'/%3E%3Ccircle cx='110' cy='10' r='2' fill='%23181b24'/%3E%3Ccircle cx='93' cy='10' r='1.8' fill='%23d4af37'/%3E%3Ccircle cx='127' cy='10' r='1.8' fill='%23d4af37'/%3E%3C/svg%3E") center / contain no-repeat !important;
+  }
+
+  /* CTA Buttons */
+  .inova-view-all-btn {
+    background: linear-gradient(135deg, #1b1e29, #101218) !important;
+    color: #fdf6e6 !important;
+    border: 1px solid rgba(212, 175, 55, 0.68) !important;
+    box-shadow: 0 4px 14px rgba(16, 18, 24, 0.22) !important;
+  }
+
+  .inova-view-all-btn:hover {
+    background: linear-gradient(135deg, #9b7320, #745312) !important;
+    color: #ffffff !important;
+  }
+
+  /* ── 6. Footer Champagne-Gold & Midnight Glow ── */
+  .inova-footer {
+    border-top: 2px solid rgba(212, 175, 55, 0.58) !important;
+    background-image: radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.14), transparent 62%) !important;
+  }
+
+  /* ── 7. Delicate Champagne-Gold Starlight & Confetti Shimmer ── */
+  .tk-ny-shimmer-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 36;
+    overflow: hidden;
+  }
+
+  .tk-ny-mote {
+    position: absolute;
+    top: -32px;
+    will-change: transform, opacity;
+    animation: tk-ny-mote-fall linear infinite;
+    filter: drop-shadow(0 1px 4px rgba(20, 14, 8, 0.2)) drop-shadow(0 0 6px rgba(247, 226, 168, 0.45));
+  }
+
+  .tk-ny-mote svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  @keyframes tk-ny-mote-fall {
+    0% {
+      transform: translate3d(0, -32px, 0) rotate(0deg);
+      opacity: 0;
+    }
+    12% {
+      opacity: var(--tk-mote-alpha, 0.72);
+    }
+    50% {
+      transform: translate3d(var(--tk-mote-sway, 22px), 52vh, 0) rotate(var(--tk-mote-rot-mid, 130deg));
+    }
+    88% {
+      opacity: var(--tk-mote-alpha, 0.72);
+    }
+    100% {
+      transform: translate3d(calc(var(--tk-mote-sway, 22px) * -0.5), 108vh, 0) rotate(var(--tk-mote-rot-end, 260deg));
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tk-ny-shimmer-layer,
+    .tk-ny-comet {
+      display: none !important;
+    }
+    .tk-ny-spark {
+      animation: none !important;
+    }
+  }
+</style>
+
+<!-- Inline SVG Sprite for Champagne-Gold Starbursts & Sculpted 2027 Medallion -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+  <defs>
+    <!-- Mote 1: 4-Point Champagne Starburst -->
+    <symbol id="tk-ny-star-1" viewBox="0 0 48 48">
+      <path d="M24 3 L27.6 20.4 L45 24 L27.6 27.6 L24 45 L20.4 27.6 L3 24 L20.4 20.4 Z" fill="#f7e2a8" stroke="#b88924" stroke-width="1"/>
+      <circle cx="24" cy="24" r="2.6" fill="#ffffff"/>
+    </symbol>
+
+    <!-- Mote 2: Delicate Champagne Confetti Diamond & Sparkle -->
+    <symbol id="tk-ny-star-2" viewBox="0 0 48 48">
+      <polygon points="24,6 35,24 24,42 13,24" fill="none" stroke="#f5dfa4" stroke-width="1.8"/>
+      <polygon points="24,13 30,24 24,35 18,24" fill="#faecc4" opacity="0.85"/>
+      <circle cx="24" cy="24" r="2" fill="#d4af37"/>
+    </symbol>
+
+    <!-- Mote 3: Golden Champagne Foil Ribbon Spark -->
+    <symbol id="tk-ny-star-3" viewBox="0 0 48 48">
+      <path d="M18 8 C28 14 20 26 30 38" fill="none" stroke="#f7e2a8" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="16" cy="18" r="2.2" fill="#ffffff" opacity="0.9"/>
+      <circle cx="32" cy="22" r="1.8" fill="#d4af37"/>
+    </symbol>
+
+    <!-- Sculpted Midnight Obsidian & Champagne-Gold 2027 Medallion -->
+    <symbol id="tk-sculpted-ny2027" viewBox="0 0 64 64">
+      <defs>
+        <radialGradient id="tkNyBg" cx="38%" cy="30%" r="72%">
+          <stop offset="0%" stop-color="#262a3a"/>
+          <stop offset="100%" stop-color="#101219"/>
+        </radialGradient>
+        <linearGradient id="tkNyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fbf0c4"/>
+          <stop offset="50%" stop-color="#d4af37"/>
+          <stop offset="100%" stop-color="#8c671e"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Medallion Ring -->
+      <circle cx="32" cy="32" r="29" fill="url(#tkNyBg)" stroke="url(#tkNyGold)" stroke-width="2.4"/>
+      <circle cx="32" cy="32" r="25.2" fill="none" stroke="rgba(255,240,195,0.28)" stroke-width="0.8"/>
+      <!-- Top Starburst Crown -->
+      <path d="M32 9 L33.8 14.2 L39 16 L33.8 17.8 L32 23 L30.2 17.8 L25 16 L30.2 14.2 Z" fill="url(#tkNyGold)"/>
+      <circle cx="20" cy="18" r="1.2" fill="#f7e2a8" opacity="0.85"/>
+      <circle cx="44" cy="18" r="1.2" fill="#f7e2a8" opacity="0.85"/>
+      <!-- Crisp 2027 Monogram -->
+      <text x="32" y="40" text-anchor="middle" fill="url(#tkNyGold)" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" letter-spacing="0.8">2027</text>
+      <!-- Bottom Accent Rule -->
+      <line x1="18" y1="45.5" x2="46" y2="45.5" stroke="url(#tkNyGold)" stroke-width="1" opacity="0.75"/>
+      <circle cx="32" cy="50" r="1.6" fill="#fae5a5"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="tk-ny-shimmer-layer" id="tkNyShimmerLayer" aria-hidden="true"></div>
+
+<script>
+(function() {
+  /* 1. Decorate Header with Subtle Champagne-Gold Starlight Sparks */
+  function decorateHeaderShimmer() {
+    var headers = document.querySelectorAll('#header, .wt-header--inova, .wt-header--inline');
+    headers.forEach(function(header) {
+      if (header.querySelector('.tk-ny-header-shimmer')) return;
+
+      var wrap = document.createElement('div');
+      wrap.className = 'tk-ny-header-shimmer';
+      wrap.setAttribute('aria-hidden', 'true');
+
+      var mods = ['', 'tk-ny-spark--b', 'tk-ny-spark--c', 'tk-ny-spark--d'];
+      var sparks = '';
+      var count = 14;
+      for (var i = 0; i < count; i++) {
+        var leftPct = ((i + 0.5) / count) * 100;
+        var topPct = (i % 2 === 0) ? 28 : 52;
+        sparks += '<span class="tk-ny-spark ' + mods[i % 4] + '" style="left:' + leftPct.toFixed(2) + '%;top:' + topPct + '%;"></span>';
+      }
+
+      wrap.innerHTML = sparks;
+      header.insertBefore(wrap, header.firstChild);
+    });
+  }
+
+  /* 2. Decorate Hero Slideshow with Champagne Stardust Trail & New Year 2027 Seal */
+  function decorateHeroNewYear() {
+    var heroes = document.querySelectorAll('.inova-slideshow-wrapper');
+    heroes.forEach(function(hero) {
+      if (!hero.querySelector('.tk-ny-comet-track')) {
+        var track = document.createElement('div');
+        track.className = 'tk-ny-comet-track';
+        track.setAttribute('aria-hidden', 'true');
+        track.innerHTML =
+          '<svg class="tk-ny-comet" viewBox="0 0 240 44" fill="none">' +
+            '<defs>' +
+              '<linearGradient id="tkNyCometGold" x1="0%" y1="0%" x2="100%" y2="0%">' +
+                '<stop offset="0%" stop-color="#f8e39d" stop-opacity="0"/>' +
+                '<stop offset="55%" stop-color="#f7df94" stop-opacity="0.72"/>' +
+                '<stop offset="100%" stop-color="#fff8dc"/>' +
+              '</linearGradient>' +
+            '</defs>' +
+            '<path d="M12 24 Q95 16 206 20" stroke="url(#tkNyCometGold)" stroke-width="1.6" stroke-linecap="round"/>' +
+            '<circle cx="62" cy="18" r="1.4" fill="#ffebad" opacity="0.55"/>' +
+            '<circle cx="110" cy="24" r="1.7" fill="#ffebad" opacity="0.7"/>' +
+            '<circle cx="152" cy="17" r="1.5" fill="#fff4cc" opacity="0.8"/>' +
+            '<circle cx="184" cy="25" r="1.9" fill="#ffe79e" opacity="0.85"/>' +
+            '<path d="M214 8 L216.2 17.8 L226 20 L216.2 22.2 L214 32 L211.8 22.2 L202 20 L211.8 17.8 Z" fill="#fff6d1"/>' +
+            '<circle cx="214" cy="20" r="2.6" fill="#ffffff"/>' +
+          '</svg>';
+        hero.appendChild(track);
+      }
+
+      if (!hero.querySelector('.tk-ny-crest')) {
+        var crest = document.createElement('div');
+        crest.className = 'tk-ny-crest';
+        crest.setAttribute('aria-hidden', 'true');
+        crest.innerHTML =
+          '<svg class="tk-ny-crest__svg" viewBox="0 0 64 64"><use xlink:href="#tk-sculpted-ny2027" href="#tk-sculpted-ny2027"/></svg>' +
+          '<span class="tk-ny-crest__text"><em>✦</em> New Year 2027</span>';
+        hero.appendChild(crest);
+      }
+    });
+  }
+
+  /* 3. Crown Desktop Floating Dock with Sculpted 2027 Medallion */
+  function decorateFloatingDock() {
+    var dock = document.getElementById('inova-floating-dock');
+    if (dock && !dock.querySelector('.tk-ny-dock-crest')) {
+      var crest = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      crest.setAttribute('class', 'tk-ny-dock-crest');
+      crest.setAttribute('viewBox', '0 0 64 64');
+      crest.setAttribute('aria-hidden', 'true');
+      var use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+      use.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#tk-sculpted-ny2027');
+      use.setAttribute('href', '#tk-sculpted-ny2027');
+      crest.appendChild(use);
+      dock.insertBefore(crest, dock.firstChild);
+    }
+  }
+
+  /* 4. Gentle Champagne-Gold Starlight & Foil Confetti Shimmer */
+  function initNewYearShimmer() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var layer = document.getElementById('tkNyShimmerLayer');
+    if (!layer || layer.dataset.init) return;
+    layer.dataset.init = '1';
+
+    var isMobile = window.innerWidth < 768;
+    var count = isMobile ? 12 : 20;
+    var motes = ['tk-ny-star-1', 'tk-ny-star-2', 'tk-ny-star-3'];
+    var frag = document.createDocumentFragment();
+    var svgNS = 'http://www.w3.org/2000/svg';
+
+    for (var i = 0; i < count; i++) {
+      var id = motes[i % motes.length];
+      var wrap = document.createElement('div');
+      wrap.className = 'tk-ny-mote';
+
+      var size = isMobile ? 12 + (i % 8) : 14 + (i % 10);
+      var duration = 13 + (i % 6) * 2.1;
+      var delay = -(i * 1.4);
+      var left = 2 + ((i * 95) / count);
+      var sway = (i % 2 === 0 ? 1 : -1) * (16 + (i % 4) * 7);
+      var rotMid = (i % 2 === 0 ? 1 : -1) * (80 + (i % 3) * 28);
+      var rotEnd = (i % 2 === 0 ? 1 : -1) * (180 + (i % 3) * 40);
+
+      wrap.style.width = size + 'px';
+      wrap.style.height = size + 'px';
+      wrap.style.left = left.toFixed(1) + '%';
+      wrap.style.animationDuration = duration.toFixed(1) + 's';
+      wrap.style.animationDelay = delay.toFixed(1) + 's';
+      wrap.style.setProperty('--tk-mote-alpha', size >= 19 ? '0.78' : '0.56');
+      wrap.style.setProperty('--tk-mote-sway', sway + 'px');
+      wrap.style.setProperty('--tk-mote-rot-mid', rotMid + 'deg');
+      wrap.style.setProperty('--tk-mote-rot-end', rotEnd + 'deg');
+
+      var svg = document.createElementNS(svgNS, 'svg');
+      var use = document.createElementNS(svgNS, 'use');
+      use.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#' + id);
+      use.setAttribute('href', '#' + id);
+      svg.appendChild(use);
+      wrap.appendChild(svg);
+      frag.appendChild(wrap);
+    }
+    layer.appendChild(frag);
+  }
+
+  function applyTimberkalaWordmark() {
+    if (document.head && !document.querySelector('link[href*="Noto+Sans+Devanagari"]')) {
+      var fontLink = document.createElement('link');
+      fontLink.rel = 'stylesheet';
+      fontLink.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700&display=swap';
+      document.head.appendChild(fontLink);
+    }
+
+    var nodes = document.querySelectorAll('.wt-header__logo__text, .wt-drawer__logo-text');
+    nodes.forEach(function(el) {
+      if (el.querySelector('.tk-wordmark-devanagari')) return;
+      var txt = (el.textContent || '').trim();
+      if (/timber|inova/i.test(txt)) {
+        el.setAttribute('aria-label', 'TIMBERकला');
+        el.innerHTML = '<span class="tk-wordmark-latin">TIMBER</span><span class="tk-wordmark-devanagari" lang="hi">कला</span>';
+      }
+    });
+
+    document.querySelectorAll('.wt-header__logo__link').forEach(function(link) {
+      if (link.querySelector('img, .wt-header__logo__text')) return;
+      var txt = (link.textContent || '').trim();
+      if (/timber/i.test(txt)) {
+        link.innerHTML = '<span class="wt-header__logo__text" aria-label="TIMBERकला"><span class="tk-wordmark-latin">TIMBER</span><span class="tk-wordmark-devanagari" lang="hi">कला</span></span>';
+      }
+    });
+  }
+
+  function runImmediate() {
+    applyTimberkalaWordmark();
+    decorateHeaderShimmer();
+    decorateHeroNewYear();
+    decorateFloatingDock();
+  }
+
+  applyTimberkalaWordmark();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runImmediate);
+  } else {
+    runImmediate();
+  }
+
+  function scheduleShimmer() {
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(initNewYearShimmer, { timeout: 1500 });
+    } else {
+      setTimeout(initNewYearShimmer, 800);
+    }
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleShimmer();
+  } else {
+    window.addEventListener('load', scheduleShimmer, { once: true });
+  }
+})();
+</script>
