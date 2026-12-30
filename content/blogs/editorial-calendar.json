@@ -314,11 +314,13 @@
         "/collections/table-decor"
       ],
       "priority": "high",
-      "status": "drafted",
+      "status": "published",
       "file": "content/blogs/queue/13-japandi-wooden-decor-guide-indian-apartments.html",
-      "shopify_article_id": null,
-      "url": null,
-      "flags": []
+      "shopify_article_id": "gid://shopify/Article/621242351921",
+      "url": "https://www.timberkala.com/blogs/blogs/japandi-wooden-decor-guide-indian-apartments",
+      "flags": [
+        "auto_published_unreviewed"
+      ]
     },
     {
       "id": 14,
