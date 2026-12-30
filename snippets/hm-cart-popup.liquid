@@ -321,9 +321,47 @@
   }
   .hm-cart-promo__desc {
     margin: 0 !important;
-    font-size: 10px !important;
+    font-size: 10.5px !important;
     color: #6d4e2d !important;
-    line-height: 1.3 !important;
+    line-height: 1.35 !important;
+  }
+  .hm-cart-tiers {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 5px !important;
+    margin-top: 7px !important;
+  }
+  .hm-cart-tier {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 4px 5px !important;
+    border-radius: 6px !important;
+    border: 1px solid #e4d4b7 !important;
+    background: rgba(255, 255, 255, 0.7) !important;
+    font-size: 9.5px !important;
+    line-height: 1.2 !important;
+    color: #7c6244 !important;
+    text-align: center !important;
+    transition: all 0.2s ease !important;
+  }
+  .hm-cart-tier strong {
+    font-size: 10.5px !important;
+    font-weight: 800 !important;
+    color: #4a3520 !important;
+  }
+  .hm-cart-tier.is-unlocked {
+    border-color: #15803d !important;
+    background: #eaf6ed !important;
+    color: #166534 !important;
+  }
+  .hm-cart-tier.is-unlocked strong {
+    color: #14532d !important;
+  }
+  .hm-cart-tier.is-current {
+    border-color: #b8860b !important;
+    box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.45) !important;
   }
 
   /* Pricing Breakdown Table */
@@ -516,9 +554,23 @@
           </svg>
           NewYearSale
         </span>
-        <span class="hm-cart-promo__status">✓ 10% OFF NEW YEAR OFFER</span>
+        <span class="hm-cart-promo__status" id="HMCartPromoStatus">✓ 10% OFF NEW YEAR OFFER</span>
       </div>
-      <p class="hm-cart-promo__desc">New Year Special: 10% off is applied in Shopflo cart &amp; checkout.</p>
+      <p class="hm-cart-promo__desc" id="HMCartPromoDesc">New Year Special: 10% off is applied in Shopflo cart &amp; checkout.</p>
+      <div class="hm-cart-tiers" aria-label="Discount brackets">
+        <div class="hm-cart-tier is-unlocked is-current" data-tier="10">
+          <strong>10% OFF</strong>
+          <span>All Orders</span>
+        </div>
+        <div class="hm-cart-tier" data-tier="15">
+          <strong>15% OFF</strong>
+          <span>₹16,999+</span>
+        </div>
+        <div class="hm-cart-tier" data-tier="20">
+          <strong>20% OFF</strong>
+          <span>₹24,999+</span>
+        </div>
+      </div>
     </div>
 
     <!-- Pricing Breakdown Table -->
@@ -528,7 +580,7 @@
         <span id="HMCartSubtotalAmount">₹0</span>
       </div>
       <div class="hm-cart-price-row hm-cart-price-row--discount">
-        <span>New Year Savings (NewYearSale · 10% OFF)</span>
+        <span id="HMCartDiscountLabel">New Year Savings (NewYearSale · 10% OFF)</span>
         <span id="HMCartDiscountAmount">-₹0</span>
       </div>
       <div class="hm-cart-price-row">
@@ -585,11 +637,24 @@
     var shippingText = document.getElementById('HMCartShippingText');
     var subtotalCount = document.getElementById('HMCartSubtotalCount');
     var subtotalAmount = document.getElementById('HMCartSubtotalAmount');
+    var promoStatusEl = document.getElementById('HMCartPromoStatus');
+    var promoDescEl = document.getElementById('HMCartPromoDesc');
+    var discountLabelEl = document.getElementById('HMCartDiscountLabel');
     var discountAmountEl = document.getElementById('HMCartDiscountAmount');
     var finalAmountEl = document.getElementById('HMCartFinalAmount');
+    var savingsBadgeEl = document.getElementById('HMCartSavingsBadge');
     var savingsAmountEl = document.getElementById('HMCartSavingsAmount');
+    var tierNodes = popup ? popup.querySelectorAll('.hm-cart-tier') : [];
 
-    var DISCOUNT_RATE = 0.10; // NewYearSale: 10% OFF display in popup
+    function getDiscountTier(rupees) {
+      if (rupees >= 24999) {
+        return { rate: 0.20, pct: 20, nextThreshold: null, nextPct: null };
+      }
+      if (rupees >= 16999) {
+        return { rate: 0.15, pct: 15, nextThreshold: 24999, nextPct: 20 };
+      }
+      return { rate: 0.10, pct: 10, nextThreshold: 16999, nextPct: 15 };
+    }
 
     function ensureBodyPlacement() {
       if (overlay && overlay.parentElement !== document.body) {
@@ -709,9 +774,15 @@
         ? cart.original_total_price
         : (cart.total_price || 0);
       var baseRupees = Math.round(basePaise / 100);
-      var discountRupees = (cart.total_discount && cart.total_discount > 0)
+      var tier = getDiscountTier(baseRupees);
+      var tierDiscountRupees = Math.round(baseRupees * tier.rate);
+      var shopifyDiscountRupees = (cart.total_discount && cart.total_discount > 0)
         ? Math.round(cart.total_discount / 100)
-        : Math.round(baseRupees * DISCOUNT_RATE);
+        : 0;
+      var discountRupees = Math.max(shopifyDiscountRupees, tierDiscountRupees);
+      var effectivePct = baseRupees > 0 && shopifyDiscountRupees > tierDiscountRupees
+        ? Math.round((shopifyDiscountRupees / baseRupees) * 100)
+        : tier.pct;
       var finalRupees = Math.max(0, baseRupees - discountRupees);
 
       if (subtotalCount) {
@@ -720,13 +791,40 @@
       if (subtotalAmount) {
         subtotalAmount.textContent = formatRupees(baseRupees);
       }
+      if (promoStatusEl) {
+        promoStatusEl.textContent = '✓ ' + effectivePct + '% OFF NEW YEAR OFFER';
+      }
+      if (promoDescEl) {
+        if (tier.nextThreshold) {
+          var remaining = Math.max(0, tier.nextThreshold - baseRupees);
+          promoDescEl.innerHTML = 'Add <strong>' + formatRupees(remaining) + '</strong> more to unlock <strong>' + tier.nextPct + '% OFF</strong> in Shopflo cart &amp; checkout.';
+        } else {
+          promoDescEl.textContent = 'Max 20% OFF tier unlocked! Applied in Shopflo cart & checkout.';
+        }
+      }
+      if (tierNodes && tierNodes.length) {
+        tierNodes.forEach(function(node) {
+          var nodePct = parseInt(node.getAttribute('data-tier'), 10) || 10;
+          node.classList.toggle('is-unlocked', tier.pct >= nodePct);
+          node.classList.toggle('is-current', tier.pct === nodePct);
+        });
+      }
+      if (discountLabelEl) {
+        discountLabelEl.textContent = tier.pct > 10
+          ? 'New Year Tier Savings (' + effectivePct + '% OFF)'
+          : 'New Year Savings (NewYearSale · ' + effectivePct + '% OFF)';
+      }
       if (discountAmountEl) {
         discountAmountEl.textContent = '-' + formatRupees(discountRupees);
       }
       if (finalAmountEl) {
         finalAmountEl.textContent = formatRupees(finalRupees);
       }
-      if (savingsAmountEl) {
+      if (savingsBadgeEl) {
+        savingsBadgeEl.innerHTML = tier.pct > 10
+          ? 'You save <strong id="HMCartSavingsAmount">' + formatRupees(discountRupees) + '</strong> (' + effectivePct + '% OFF tier unlocked)!'
+          : 'You save <strong id="HMCartSavingsAmount">' + formatRupees(discountRupees) + '</strong> with code <strong>NewYearSale</strong>!';
+      } else if (savingsAmountEl) {
         savingsAmountEl.textContent = formatRupees(discountRupees);
       }
 
