@@ -341,11 +341,13 @@
         "/collections/masks"
       ],
       "priority": "high",
-      "status": "drafted",
+      "status": "published",
       "file": "content/blogs/queue/14-how-to-choose-wooden-wall-accents-home.html",
-      "shopify_article_id": null,
-      "url": null,
-      "flags": []
+      "shopify_article_id": "gid://shopify/Article/621254213937",
+      "url": "https://www.timberkala.com/blogs/blogs/how-to-choose-wooden-wall-accents-home",
+      "flags": [
+        "auto_published_unreviewed"
+      ]
     },
     {
       "id": 15,

@@ -10,3 +10,4 @@
 | 2026-12-28 14:41:27 IST | 11 | Thoughtful Handmade Wooden Christmas & Holiday Gifts in India | https://www.timberkala.com/blogs/blogs/thoughtful-handmade-wooden-christmas-gifts-india | - | created_and_published |
 | 2026-12-29 20:48:17 IST | 12 | What Is Albesia Wood? Why Artisans Love It for Sculptures | https://www.timberkala.com/blogs/blogs/what-is-albesia-wood-handcrafted-sculptures | - | created_and_published |
 | 2026-12-30 20:06:36 IST | 13 | Japandi Wooden Decor Guide for Modern Indian Apartments | https://www.timberkala.com/blogs/blogs/japandi-wooden-decor-guide-indian-apartments | auto_published_unreviewed | created_and_published |
+| 2026-12-31 20:17:47 IST | 14 | How to Choose Handcrafted Wooden Wall Accents for Your Home | https://www.timberkala.com/blogs/blogs/how-to-choose-wooden-wall-accents-home | auto_published_unreviewed | created_and_published |
