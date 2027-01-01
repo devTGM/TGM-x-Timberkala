@@ -367,11 +367,13 @@
         "/collections/glass-on-wood"
       ],
       "priority": "med",
-      "status": "drafted",
+      "status": "published",
       "file": "content/blogs/queue/15-protect-wooden-home-decor-cracks-ac-rooms.html",
-      "shopify_article_id": null,
-      "url": null,
-      "flags": []
+      "shopify_article_id": "gid://shopify/Article/621262897457",
+      "url": "https://www.timberkala.com/blogs/blogs/protect-wooden-home-decor-cracks-ac-rooms",
+      "flags": [
+        "auto_published_unreviewed"
+      ]
     },
     {
       "id": 16,
