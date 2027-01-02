@@ -12,3 +12,4 @@
 | 2026-12-30 20:06:36 IST | 13 | Japandi Wooden Decor Guide for Modern Indian Apartments | https://www.timberkala.com/blogs/blogs/japandi-wooden-decor-guide-indian-apartments | auto_published_unreviewed | created_and_published |
 | 2026-12-31 20:17:47 IST | 14 | How to Choose Handcrafted Wooden Wall Accents for Your Home | https://www.timberkala.com/blogs/blogs/how-to-choose-wooden-wall-accents-home | auto_published_unreviewed | created_and_published |
 | 2027-01-01 20:43:29 IST | 15 | How to Prevent Wooden Decor from Cracking in AC Rooms | https://www.timberkala.com/blogs/blogs/protect-wooden-home-decor-cracks-ac-rooms | auto_published_unreviewed | created_and_published |
+| 2027-01-02 19:27:30 IST | 16 | Entryway & Foyer Wooden Decor Ideas for Indian Homes | https://www.timberkala.com/blogs/blogs/entryway-foyer-wooden-decor-ideas-india | auto_published_unreviewed | created_and_published |

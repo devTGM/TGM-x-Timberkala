@@ -394,11 +394,13 @@
         "/collections/ganesha"
       ],
       "priority": "high",
-      "status": "drafted",
+      "status": "published",
       "file": "content/blogs/queue/16-entryway-foyer-wooden-decor-ideas-india.html",
-      "shopify_article_id": null,
-      "url": null,
-      "flags": []
+      "shopify_article_id": "gid://shopify/Article/621270761777",
+      "url": "https://www.timberkala.com/blogs/blogs/entryway-foyer-wooden-decor-ideas-india",
+      "flags": [
+        "auto_published_unreviewed"
+      ]
     },
     {
       "id": 17,
